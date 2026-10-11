@@ -1,0 +1,32 @@
+# Training artefacts: checkpoints, logs, eval JSON.  Derived, large, and not ours to distribute.
+runs/
+checkpoints/
+merged/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.log
+wandb/
+outputs/
+
+# Datasets are fetched, never committed (`gsm8k_rlvr.py --stage fetch` writes here).
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+
+# Environments and local secrets
+.venv/
+venv/
+env/
+.env
+.env.*
