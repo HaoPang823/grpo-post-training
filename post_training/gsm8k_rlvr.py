@@ -264,11 +264,18 @@ def load_tokenizer(model_name):
     tok = AutoTokenizer.from_pretrained(model_name)
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
-    # LEFT padding, not right.  A decoder-only model continues from the last token, so with right padding the
-    # first generated token follows a pad and the output is garbage -- which is how the first baseline in this
-    # file scored exactly 0.000 on 200 GSM8K questions.  That is the single most misleading failure mode here:
-    # it looks like "the model cannot do maths" rather than "the harness pads the wrong way", and it is only
-    # visible because a baseline was measured before training.
+    # LEFT padding, not right.  A decoder-only model continues from the last token, so a row that HAS a pad
+    # continues from the pad and emits word salad instead of a solution.  Measured, not assumed
+    # (`bench/pad_probe.py`, `runs/pad_probe/REPORT_ZERO_PASS.md`): right padding costs **28.0 pp**
+    # (0.3550 -> 0.0750 at 512 new tokens), and the damage is confined to the PADDED rows.
+    #
+    # It is NOT what produced the historical 0.000, which an earlier version of this comment claimed.  The
+    # longest row of each batch has no pad, so it is untouched: under either padding side its completion is
+    # byte-identical (25/25 batches at both 512 and 320 new tokens) and its first generated token is EOS in
+    # 0/25 rows.  With the `####`-only parser this file then had, accuracy was exactly 0.000 under LEFT
+    # padding too -- the zero was the parser, and it only moved once `\boxed{}` was accepted.  Three bugs were
+    # live at once; fixing the padding first changed nothing, which is the tell that it never caused the zero.
+    # A number that lands on exactly 0 is a pipeline bug, and one bug rarely pins it to exactly 0.
     tok.padding_side = "left"
     return tok
 

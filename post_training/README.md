@@ -16,8 +16,20 @@ orientation for the directory itself.
 | `gsm8k_rlvr.py` | Response-level RLVR on GSM8K (verifiable outcome reward, no reward model, no critic). | + GSM8K JSONL |
 | `train_rm.py` | Bradley-Terry reward model: scalar head on an SFT/base backbone, `-log sigmoid(r_chosen - r_rejected)`. | + preference pairs |
 | `io_utils.py` | `read_jsonl` / `write_json`. | `-` |
+| `pad_probe.py` | Re-runs the GSM8K baseline under each padding side and reports, per batch, what the **longest** (unpadded) row did -- plus a failure taxonomy. Written to settle a misattribution, see below. | + GSM8K JSONL |
+| `zero_pass_analysis.py` | Turns the two `pad_probe.py` runs into `REPORT_ZERO_PASS.md`: one knob at a time, so the attribution is causal rather than narrative. | `-` (reads the probe output) |
 | `tests/test_grpo_variants.py` | 31 tests -- one per difference between family members, so a variant that silently becomes another variant fails. | `pytest`, `torch` |
 | `tests/test_ppo_paper_fidelity.py` | 11 tests -- the PPO objective against Schulman et al. (2017), arXiv:1707.06347, including the `min()`'s asymmetry and the sign convention. | `pytest`, `torch` |
+
+### One corrected claim
+
+This project once read **exactly 0.000** on 200 GSM8K questions and blamed right padding. Re-running the
+original configuration separated the three bugs that were live at once: right padding costs **28.0 pp**
+(0.3550 → 0.0750), a 320-token cap costs **7.0 pp**, and a `####`-only parser -- the model answers with
+`\boxed{n}` -- gives **exactly 0.0000 under left padding too**. So the zero was the parser, not the padding;
+fixing the padding first moved nothing, which is the tell. The longest row of each batch has no pad and its
+completion is **byte-identical** under either side (25/25 batches), so padding never could have produced the
+zero. Numbers, method and the raw failure taxonomy: `REPORT_ZERO_PASS.md`.
 
 ## Run it
 
