@@ -1,7 +1,7 @@
-platform,algorithm,rounds,tok_per_gpu_s,accept_rate_pct,accept_length,mean_rollout_s,mean_step_s
-gpu,baseline,30,2208.2,,,223.4,426.0
-gpu,dspark,30,2935.9,36.3,3.538,168.7,401.8
-gpu,eagle3,30,2738.1,34.1,2.024,179.7,393.1
-npu,baseline,30,1031.7,,,480.5,640.9
-npu,dspark,30,1557.5,36.0,3.519,317.9,551.8
-npu,eagle3,30,1380.0,36.8,2.105,357.8,568.9
+platform,algorithm,rounds,tok_per_gpu_s,tpot_mean_ms,accept_rate_pct,accept_length,mean_rollout_s,mean_step_s
+gpu,baseline,30,2208.2,6.883,,,223.4,426.0
+gpu,dspark,30,2935.9,5.002,36.3,3.538,168.7,401.8
+gpu,eagle3,30,2738.1,5.421,34.1,2.024,179.7,393.1
+npu,baseline,30,1031.7,14.779,,,480.5,640.9
+npu,dspark,30,1557.5,9.314,36.0,3.519,317.9,551.8
+npu,eagle3,30,1380.0,nan,36.8,2.105,357.8,568.9
