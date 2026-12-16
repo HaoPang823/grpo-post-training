@@ -1,0 +1,28 @@
+结论：EAGLE3 的 --draft-train-steps-per-trigger 1 不是算法默认值，而是 2026-12-09 遇到多步卡死后留下的保守规避配置；而 30 轮实验里 DSpark 没写这个参数，用的是默认 10，所以两组对 draft 的训练量严重不对等。
+1. 参数来源
+- 参数定义：vime/utils/arguments.py:1822，--draft-train-steps-per-trigger 默认 10。
+- 语义：vime/speculative_training/draft_trainer.py:409-425，每次 draft 触发时执行 N 次 queue.take → forward → backward → optimizer.step，即每个 rollout 轮次对 draft 做 N 个优化步。
+- 30 轮脚本 run_train32_gpu.sh:130 在 eagle3 分支显式写了 --draft-train-steps-per-trigger 1；dspark 分支（145-159 行）没有该参数 → 默认 10。
+2. 当时为什么设成 1
+/workspace/work/eagle3_gsm8k_10r.stuck_4step.log 是直接证据：
+- 启动命令确认 --draft-train-steps-per-trigger 4（日志第 23 行）。
+- 第 1 次触发正常：successful_steps: 4, optimizer_steps: 4, loss 1.55, grad_norm 10.14（16 个样本重复训练 4 步）。
+- 第 1 轮 actor train 结束、第 2 次特征收集在 07:16:09 完成（target_weight_version: '2'）后，日志里再也没有出现 External Draft training。
+- 进程一直挂到 07:45:28 才收到用户 SIGTERM；栈显示阻塞在 ray::core::GetRequest::Wait() / pthread_cond_timedwait，GPU 利用率 0%，无 Python 异常。
+即 4 步并非每步都崩，而是后续触发点卡死在 Ray 取数据/同步路径上。改 1 步后同一套 GSM8K 10 轮跑通（accept 均值 2.15）。因此后续所有 EAGLE3 实验都沿用了 1。
+另外上游 PR 自带的脚本也全部用 1：
+- tests/test_qwen3_4B_eagle3_npu.py:153：--draft-train-steps-per-trigger 1，且 --draft-batch-size-per-gpu 1
+- scripts/bench-speculative.sh:60,75：eagle3/dspark 在线训练均为 1
+3. 这个 1 对 30 轮对比的影响（重要）
+30 轮日志里的实际训练量：
+组	steps/trigger	总 optimizer steps
+DSpark	10（默认）	300
+EAGLE3	1	30
+EAGLE3 的 draft 只见到约 1/17.5 的训练 token、1/10 的优化步。这解释了：
+- EAGLE3 draft loss 1.81 → 1.12，仍明显高于 DSpark 的 0.53 → 0.44；
+- EAGLE3 首末 accept 1.85 → 2.11，而 DSpark 3.27 → 3.64。
+所以现有 30 轮结果不能用来比较 EAGLE3 和 DSpark 的算法上限，只能说明“在当前配置下”的表现；EAGLE3 的低 draft loss 收敛不足至少部分来自训练量差异。
+4. 建议
+- 若要公平对比：两组都用相同 steps（都用 1，或都用 10）。
+- 若要发挥 EAGLE3：最新 PR632 的 draft_trainer.py 是重写的新文件，旧卡死路径可能已修复，值得先跑 3 轮 --draft-train-steps-per-trigger 10 验证；同时可把 --draft-batch-size-per-gpu 从默认 4 调到 8 或 16。
+- 在未验证前，不要直接把当前 accept length 差异归因于 EAGLE3 算法本身。
