@@ -1,0 +1,419 @@
+   10.200.0.3:51488 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51502 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51372 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51604 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51768 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51468 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  12%|█▎        | 32/256 [00:30<02:59,  1.25it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51792 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51734 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51786 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51756 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:15:09 [loggers.py:335] Engine 000: Avg prompt throughput: 32.8 tokens/s, Avg generation throughput: 5749.6 tokens/s, Running: 32 reqs, Waiting: 181 reqs, GPU KV cache usage: 10.1%, Prefix cache hit rate: 83.8%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:15:09 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.15, Accepted throughput: 3926.18 tokens/s, Drafted throughput: 12773.87 tokens/s, Accepted: 39276 tokens, Drafted: 127785 tokens, Per-position acceptance rate: 0.685, 0.470, 0.333, 0.245, 0.182, 0.136, 0.100, Avg Draft acceptance rate: 30.7%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51894 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51884 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51898 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51928 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51906 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51914 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51924 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51932 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  16%|█▌        | 40/256 [00:44<04:09,  1.15s/it]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51810 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51774 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51944 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  19%|█▉        | 48/256 [00:45<02:51,  1.22it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51816 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51852 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51856 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51952 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51936 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51808 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51846 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51830 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51950 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:15:19 [loggers.py:335] Engine 000: Avg prompt throughput: 28.7 tokens/s, Avg generation throughput: 5494.2 tokens/s, Running: 32 reqs, Waiting: 161 reqs, GPU KV cache usage: 6.5%, Prefix cache hit rate: 84.8%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:15:19 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.29, Accepted throughput: 3827.98 tokens/s, Drafted throughput: 11683.49 tokens/s, Accepted: 38292 tokens, Drafted: 116872 tokens, Per-position acceptance rate: 0.687, 0.490, 0.358, 0.270, 0.208, 0.160, 0.122, Avg Draft acceptance rate: 32.8%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51984 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51872 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51946 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  22%|██▏       | 56/256 [00:49<02:21,  1.42it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51992 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51972 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51998 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  25%|██▌       | 64/256 [00:50<01:43,  1.85it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52024 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:15:29 [loggers.py:335] Engine 000: Avg prompt throughput: 36.9 tokens/s, Avg generation throughput: 5880.5 tokens/s, Running: 32 reqs, Waiting: 154 reqs, GPU KV cache usage: 10.5%, Prefix cache hit rate: 84.1%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:15:29 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.21, Accepted throughput: 4047.29 tokens/s, Drafted throughput: 12844.27 tokens/s, Accepted: 40484 tokens, Drafted: 128478 tokens, Per-position acceptance rate: 0.702, 0.487, 0.345, 0.253, 0.188, 0.135, 0.095, Avg Draft acceptance rate: 31.5%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52034 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51974 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:51976 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52046 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52010 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52002 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52106 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52090 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52074 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52078 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52136 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52140 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52202 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52120 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52214 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52190 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52156 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:15:39 [loggers.py:335] Engine 000: Avg prompt throughput: 39.2 tokens/s, Avg generation throughput: 5157.5 tokens/s, Running: 32 reqs, Waiting: 136 reqs, GPU KV cache usage: 7.6%, Prefix cache hit rate: 85.3%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:15:39 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.05, Accepted throughput: 3466.00 tokens/s, Drafted throughput: 11862.54 tokens/s, Accepted: 34747 tokens, Drafted: 118923 tokens, Per-position acceptance rate: 0.691, 0.465, 0.319, 0.224, 0.159, 0.112, 0.076, Avg Draft acceptance rate: 29.2%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52166 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52188 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  28%|██▊       | 72/256 [01:08<03:14,  1.06s/it]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52038 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52148 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  31%|███▏      | 80/256 [01:09<02:14,  1.31it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52064 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52182 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52054 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  34%|███▍      | 88/256 [01:11<01:40,  1.67it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52216 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52226 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52234 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52252 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52242 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52400 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52254 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52250 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:15:49 [loggers.py:335] Engine 000: Avg prompt throughput: 32.9 tokens/s, Avg generation throughput: 5344.3 tokens/s, Running: 32 reqs, Waiting: 122 reqs, GPU KV cache usage: 7.4%, Prefix cache hit rate: 85.2%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:15:49 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 2.95, Accepted throughput: 3534.92 tokens/s, Drafted throughput: 12676.27 tokens/s, Accepted: 35361 tokens, Drafted: 126805 tokens, Per-position acceptance rate: 0.667, 0.443, 0.306, 0.218, 0.148, 0.102, 0.068, Avg Draft acceptance rate: 27.9%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52440 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52262 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52438 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52436 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52476 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52286 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  38%|███▊      | 96/256 [01:22<02:17,  1.17it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52488 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52428 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52300 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52468 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  41%|████      | 104/256 [01:26<01:50,  1.38it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52272 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52334 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:15:59 [loggers.py:335] Engine 000: Avg prompt throughput: 33.6 tokens/s, Avg generation throughput: 5175.1 tokens/s, Running: 32 reqs, Waiting: 110 reqs, GPU KV cache usage: 8.6%, Prefix cache hit rate: 85.0%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:15:59 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 2.93, Accepted throughput: 3410.16 tokens/s, Drafted throughput: 12369.16 tokens/s, Accepted: 34105 tokens, Drafted: 123704 tokens, Per-position acceptance rate: 0.655, 0.430, 0.299, 0.213, 0.148, 0.108, 0.077, Avg Draft acceptance rate: 27.6%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52324 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52350 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52360 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  44%|████▍     | 112/256 [01:29<01:33,  1.54it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52490 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52308 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52496 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52508 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52494 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  47%|████▋     | 120/256 [01:35<01:29,  1.52it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52558 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:16:09 [loggers.py:335] Engine 000: Avg prompt throughput: 19.7 tokens/s, Avg generation throughput: 4826.1 tokens/s, Running: 31 reqs, Waiting: 101 reqs, GPU KV cache usage: 9.6%, Prefix cache hit rate: 85.3%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:16:09 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 2.80, Accepted throughput: 3101.06 tokens/s, Drafted throughput: 12080.36 tokens/s, Accepted: 31252 tokens, Drafted: 121744 tokens, Per-position acceptance rate: 0.638, 0.408, 0.274, 0.189, 0.130, 0.093, 0.065, Avg Draft acceptance rate: 25.7%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52530 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52548 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52386 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52370 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52390 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52412 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52562 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52572 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52408 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52364 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52454 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  50%|█████     | 128/256 [01:42<01:33,  1.37it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52606 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52632 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52642 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  53%|█████▎    | 136/256 [01:47<01:25,  1.41it/s]
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:16:19 [loggers.py:335] Engine 000: Avg prompt throughput: 22.9 tokens/s, Avg generation throughput: 5389.5 tokens/s, Running: 32 reqs, Waiting: 87 reqs, GPU KV cache usage: 9.7%, Prefix cache hit rate: 85.7%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:16:19 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.00, Accepted throughput: 3596.04 tokens/s, Drafted throughput: 12568.28 tokens/s, Accepted: 35973 tokens, Drafted: 125727 tokens, Per-position acceptance rate: 0.647, 0.428, 0.307, 0.224, 0.170, 0.130, 0.098, Avg Draft acceptance rate: 28.6%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52532 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52514 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52660 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52800 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52688 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52828 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52674 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52704 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52792 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52580 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52708 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52590 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52812 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52706 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52804 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52790 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52724 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52834 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  56%|█████▋    | 144/256 [01:56<01:31,  1.22it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52612 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:16:29 [loggers.py:335] Engine 000: Avg prompt throughput: 36.8 tokens/s, Avg generation throughput: 5996.5 tokens/s, Running: 32 reqs, Waiting: 68 reqs, GPU KV cache usage: 8.3%, Prefix cache hit rate: 85.7%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:16:29 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.49, Accepted throughput: 4281.25 tokens/s, Drafted throughput: 12023.90 tokens/s, Accepted: 42815 tokens, Drafted: 120246 tokens, Per-position acceptance rate: 0.700, 0.512, 0.390, 0.307, 0.243, 0.193, 0.148, Avg Draft acceptance rate: 35.6%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52622 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52858 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52888 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52730 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52852 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52720 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52864 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52734 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52644 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52844 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52884 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  59%|█████▉    | 152/256 [02:01<01:18,  1.33it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52634 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52876 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52752 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52894 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52860 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  66%|██████▌   | 168/256 [02:01<00:37,  2.33it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52912 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52774 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52740 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52940 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52902 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52960 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52758 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52778 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  69%|██████▉   | 176/256 [02:04<00:32,  2.47it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52952 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52938 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52946 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52924 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  72%|███████▏  | 184/256 [02:06<00:26,  2.76it/s]
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:16:39 [loggers.py:335] Engine 000: Avg prompt throughput: 85.8 tokens/s, Avg generation throughput: 6837.9 tokens/s, Running: 32 reqs, Waiting: 40 reqs, GPU KV cache usage: 5.7%, Prefix cache hit rate: 85.4%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:16:39 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.66, Accepted throughput: 4972.12 tokens/s, Drafted throughput: 13083.04 tokens/s, Accepted: 49737 tokens, Drafted: 130872 tokens, Per-position acceptance rate: 0.737, 0.549, 0.420, 0.328, 0.258, 0.206, 0.163, Avg Draft acceptance rate: 38.0%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53062 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53018 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53038 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53078 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52962 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52976 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53096 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52964 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52978 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:16:49 [loggers.py:335] Engine 000: Avg prompt throughput: 18.0 tokens/s, Avg generation throughput: 6100.0 tokens/s, Running: 31 reqs, Waiting: 31 reqs, GPU KV cache usage: 8.5%, Prefix cache hit rate: 85.5%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:16:49 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.54, Accepted throughput: 4379.96 tokens/s, Drafted throughput: 12057.46 tokens/s, Accepted: 44138 tokens, Drafted: 121506 tokens, Per-position acceptance rate: 0.737, 0.538, 0.403, 0.305, 0.236, 0.183, 0.141, Avg Draft acceptance rate: 36.3%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52982 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53156 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53002 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:52988 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53182 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53166 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  75%|███████▌  | 192/256 [02:21<00:48,  1.31it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53032 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53006 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  78%|███████▊  | 200/256 [02:23<00:34,  1.61it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53200 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53116 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53204 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53194 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53014 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53212 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:16:59 [loggers.py:335] Engine 000: Avg prompt throughput: 20.4 tokens/s, Avg generation throughput: 5938.9 tokens/s, Running: 31 reqs, Waiting: 17 reqs, GPU KV cache usage: 8.8%, Prefix cache hit rate: 85.7%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:16:59 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.37, Accepted throughput: 4178.91 tokens/s, Drafted throughput: 12328.11 tokens/s, Accepted: 41923 tokens, Drafted: 123676 tokens, Per-position acceptance rate: 0.722, 0.516, 0.379, 0.282, 0.210, 0.155, 0.109, Avg Draft acceptance rate: 33.9%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53052 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53036 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53086 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53094 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53110 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53132 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53220 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53148 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  81%|████████▏ | 208/256 [02:32<00:36,  1.30it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53232 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53230 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53356 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53306 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53308 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53328 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53340 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53314 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53368 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:17:09 [loggers.py:335] Engine 000: Avg prompt throughput: 37.2 tokens/s, Avg generation throughput: 6779.9 tokens/s, Running: 32 reqs, Waiting: 0 reqs, GPU KV cache usage: 9.3%, Prefix cache hit rate: 85.7%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:17:09 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.83, Accepted throughput: 5013.07 tokens/s, Drafted throughput: 12383.25 tokens/s, Accepted: 50141 tokens, Drafted: 123858 tokens, Per-position acceptance rate: 0.773, 0.591, 0.455, 0.351, 0.278, 0.218, 0.168, Avg Draft acceptance rate: 40.5%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53248 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  84%|████████▍ | 216/256 [02:38<00:31,  1.29it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53266 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53376 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53390 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  88%|████████▊ | 224/256 [02:39<00:18,  1.71it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53378 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53288 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53264 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53290 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53282 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53418 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53402 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53298 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  91%|█████████ | 232/256 [02:42<00:12,  1.96it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53432 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53490 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53448 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53462 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53478 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53504 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  94%|█████████▍| 240/256 [02:44<00:07,  2.27it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53512 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53514 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53532 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53564 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53530 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:17:19 [loggers.py:335] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 5037.5 tokens/s, Running: 8 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.0%, Prefix cache hit rate: 85.7%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:17:19 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.54, Accepted throughput: 3619.84 tokens/s, Drafted throughput: 9956.92 tokens/s, Accepted: 36399 tokens, Drafted: 100121 tokens, Per-position acceptance rate: 0.762, 0.558, 0.405, 0.299, 0.223, 0.170, 0.127, Avg Draft acceptance rate: 36.4%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53546 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  97%|█████████▋| 248/256 [02:48<00:03,  2.24it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53550 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53594 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53576 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53574 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53578 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53620 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53606 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53598 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation: 100%|██████████| 256/256 [02:51<00:00,  2.25it/s]
+Rollout generation: 100%|██████████| 256/256 [02:51<00:00,  1.49it/s]
+[36m(RolloutManager pid=1156085)[0m [2026-12-14 13:17:23] vllm_rollout.py:844 - Finish rollout: ['<|im_start|>user\nSolve the following math problem step by step. The last line of your response should be of the form Answer: \\boxed{$Answer} where $Answer is the answer to the problem.\n\nThe circle centered at point $A$ with radius $19$ and the circle centered at point $B$ with radius $32$ are both internally tangent to a circle centered at point $C$ with radius $100$, such that point $C$ lies on segment $\\overline{AB}$. Point $M$ is on the circle centered at $A$, and point $N$ is on the circle centered at $B$, such that line $MN$ is a common internal tangent of those two circles. Find the distance $MN$.\n\nRemember to put your answer on its own line after "Answer:".<|im_end|>\n<|im_start|>assistant\n<think>\nOkay, let me try to figure out this geometry problem. So, there are three circles here. The first one is centered at point A with radius 19, the second at point B with radius 32, and both are internally tangent to a larger circle centered at point C with radius 100. Also, point C lies on the segment AB. Then, there are points M and N on circles A and B respectively, such that line MN is a common internal tangent. We need to find the distance MN.\n\nFirst, let me visualize this. There\'s a big circle with center C, radius 100. Inside it, there are two smaller circles: one centered at A with radius 19 and another at B with radius 32. Both of these smaller circles are inside the big one and tangent to it. Also, point C is on AB, which means that the line segment connecting A and B passes through C. So, the centers A, B, and C are colinear, with C lying between A and B, or maybe A and B on either side of C? Wait, since the circles are internally tangent to the big circle, that means that each smaller circle is inside the big one and touches it at exactly one point. So, the distance from C to A must be equal to the radius of the big circle minus the radius of the smaller circle at A. Similarly for C to B.\n\nLet me write down the distances. Let me denote the distance between centers C and A as CA. Since circle A is inside circle C and tangent to it, the distance between their centers should be equal to the radius of the big circle minus the radius of circle A. So, CA = 100 - 19 = 81. Similarly, the distance between C and B is CB = 100 - 32 = 68.\n\nBut wait, hold on. If point C is on segment AB, then AB is the line segment from A to B passing through C. So, the distance from A to C is 81, and from C to B is 68. Therefore, the total distance AB would be AC + CB = 81 + 68 = 149. Let me check that again. If circle A is inside circle C and tangent, then the distance between centers is 100 - 19 = 81. Similarly, circle B is inside circle C and tangent, so distance between centers CB is 100 - 32 = 68. Therefore, AB is AC + CB = 81 + 68 = 149. So points A, C, B are colinear with C between A and B.\n\nNow, we need to find the length of the common internal tangent between circles A and B. The common internal tangent MN. Let me recall that the length of a common internal tangent between two circles with radii r and R and center distance d is given by the formula sqrt[d² - (r + R)²]. Wait, no, actually, wait. For internal tangent, the formula is sqrt[d² - (R - r)²], but wait, no, I need to be careful here.\n\nWait, the formula for the length of the common internal tangent is sqrt[d² - (R + r)^2] if it\'s external tangent? Wait, no, actually, let me think again.\n\nThe length of the external tangent (where the tangent doesn\'t cross between the two circles) is sqrt[d² - (R - r)^2], and the length of the internal tangent (where the tangent crosses between the two circles) is sqrt[d² - (R + r)^2]. But wait, but that formula can only be used when d > R + r for external tangent? Wait, no, maybe I\'m mixing things up.\n\nLet me recall. For two circles with centers separated by distance d, radii r and R.\n\nFor external tangent (the tangent lines that don\'t cross the line connecting the centers): The distance between the points of tangency can be calculated by imagining the line connecting the centers, and then drawing the tangent line. The tangent line is parallel to the line connecting the centers? No, not exactly. Wait, the length of the external tangent can be found by considering a right trapezoid formed by the centers and the points of tangency. The distance between the two points of tangency is the length of the tangent, which can be found by sqrt[d² - (R - r)^2]. Wait, if the tangent is external, then the lines from the centers to the tangent points are parallel, and the distance between the tangent points can be found by sqrt[d² - (R - r)^2]. For internal tangent, where the tangent crosses between the circles, then the formula is sqrt[d² - (R + r)^2]. However, in that case, the tangent lines would require that d > R + r. Wait, but if the circles are externally tangent, then the internal tangent would coincide with the point where they touch.\n\nBut in our case, the two circles A and B are both inside the big circle C. So, the distance between A and B is AB = 149. The radii of circles A and B are 19 and 32. Therefore, the distance between A and B is 149. Now, if we want the length of the internal tangent between A and B, we need to check if the formula applies. For internal tangent, the formula is sqrt[d² - (r + R)^2]. However, in this case, d is 149, and r + R is 19 + 32 = 51. So sqrt[149² - 51²]?\n\nWait, let me check if that is the case. Let me think.\n\nImagine two circles, centers separated by distance d, radii r and R. For the internal tangent, the two tangent lines cross between the circles. So, the line connecting the centers is length d. The tangent line is touching each circle at one point. If we draw the radii to the tangent points, they are both perpendicular to the tangent line. Therefore, those two radii are parallel to each other. Therefore, if we connect the centers, and then connect the two points of tangency, we can form a trapezoid. If we then draw a line from center of one circle parallel to the tangent line to the other center, we can form a right triangle. Wait, maybe.\n\nAlternatively, consider the distance between the centers is d. The internal tangent forms a right triangle with sides (R + r) and the length of the tangent. Wait, actually, for internal tangent, the formula is sqrt[d² - (R + r)^2]. Wait, but if that\'s the case, then for d = 149, R = 32, r = 19, then the length would be sqrt(149² - 51²). But let me check if that formula is correct.\n\nAlternatively, let\'s derive it. Let me think.\n\nSuppose we have two circles, one with center A, radius r, another with center B, radius R. A common internal tangent MN. So, points M on circle A, N on circle B, such that MN is tangent to both circles. Then, AM is perpendicular to MN, and BN is perpendicular to MN. Therefore, AM and BN are both perpendicular to MN, which means they are parallel to each other. Therefore, the quadrilateral AMNB is a trapezoid with AM and BN being the two parallel sides.\n\nIf we now consider the line AB, which connects the centers, and the line MN, which is the common internal tangent. The distance between AM and BN is the length of MN, but since they are parallel and perpendicular to MN, the length of MN can be found by considering the triangle formed by moving from A to B and subtracting the difference in radii.\n\nWait, if I draw a line from B parallel to MN, but maybe that\'s getting too abstract. Let me think of the distance between the centers AB = d. The line MN is tangent to both circles. Since AM and BN are both perpendicular to MN, then AM and BN are parallel. Therefore, if we connect A to B, and then also connect M to N, we can imagine a right triangle where one leg is MN, the other leg is the difference between the radii?\n\nWait, no. If we consider the line AB and then the line MN, since AM and BN are both perpendicular to MN, then the lines AM and BN are parallel. Therefore, if we create a right triangle by moving from A to B, then the vertical component would be the difference in radii? Wait, maybe not. Let me think again.\n\nLet me try to form a triangle. If I translate the radius BN so that point B is moved to A. Since AM and BN are parallel, the vector from A to M is perpendicular to MN, and the vector from B to N is also perpendicular to MN. So, if I consider the line connecting A to B, and then the difference between BN and AM. If I imagine moving from B to A, and then from A, if I go in the direction opposite to BN, then the distance between the two radii would be (R + r) if it\'s an internal tangent?\n\nWait, maybe not. Let me think of the distance between the two lines AM and BN. Since they are parallel, the distance between them is equal to the length of MN. Wait, no, MN is the tangent line, and AM and BN are radii perpendicular to MN. Therefore, the distance between AM and BN is MN? No, the distance between the lines AM and BN is the same as the length of MN?\n\nWait, no. The distance between the two lines AM and BN is the distance between two parallel lines. But since AM is a radius of circle A and BN is a radius of circle B, which are separated by distance AB. However, since the two radii are both perpendicular to the same line (MN), they are parallel. Therefore, the distance between the lines AM and BN is the length of MN. But the distance between lines AM and BN can also be found by moving from one line to another. If you consider the line AB, which connects the centers, then the distance between AM and BN can be calculated as the length of AB times sin(theta), where theta is the angle between AB and MN. But this might not be helpful.\n\nAlternatively, if we draw a line from A to B, and then draw the two radii AM and BN. Since AM is perpendicular to MN, and BN is also perpendicular to MN, then the angle between AM and BN is zero or 180, since they are both perpendicular to MN. Therefore, if we connect A to B, then the distance AB can be thought of as the hypotenuse of a right triangle where one leg is the distance between the two radii (AM and BN) which is MN, and the other leg is the difference in radii? Wait, no. Wait, if the two radii are parallel, then the line connecting A to B can be decomposed into two components: one along the direction of MN and one perpendicular to it.\n\nBut since AM and BN are both perpendicular to MN, then if we move from A to B, the component of AB that is parallel to MN would be the same as the length of MN? Wait, I think I need to draw a right triangle where one side is MN, another side is the difference in radii, and the hypotenuse is AB.\n\nWait, let me think again. Imagine that if we have the two radii AM and BN, both perpendicular to MN. If we draw a line from A to B, and then also consider the line from M to N, then the line AB can be considered as the hypotenuse of a right triangle, where one leg is MN, and the other leg is the difference in radii. Wait, but that might not be correct. Wait, suppose that we move from M to N, which is the tangent line, and then if we draw a line from A to N, but that might not be helpful.\n\nWait, here\'s a better approach. Let me consider the distance between centers AB = d. The length of the common internal tangent is L. Then, if we consider the two radii AM and BN, which are perpendicular to MN. Then, if we connect A to B, and then also connect M to N, and then think of the quadrilateral AMNB. Since AM is perpendicular to MN and BN is perpendicular to MN, AM is parallel to BN. Therefore, AMNB is a trapezoid with AM || BN. If we now draw a line from A to B, then we can also draw a line from B parallel to BN to meet the line AM. Wait, maybe not. Alternatively, if we consider the line segment from A to B, and then drop a perpendicular from N to AM. Let me try to think of the right triangle.\n\nImagine extending BN to a point D such that AD is parallel to BN. Since BN is perpendicular to MN, then AD is also perpendicular to MN. Therefore, AD is a line from A, parallel to BN, which is of length equal to BN\'s length? Wait, no. Let me try this again.\n\nAlternatively, since AM and BN are both perpendicular to MN, then the distance between A and B can be considered as the hypotenuse of a right triangle where one leg is the distance between the two lines AM and BN (which is equal to MN), and the other leg is the difference between the lengths of AM and BN (since they are parallel). Wait, but AM is of length r and BN is of length R. Wait, if they are in the same direction, then the difference would be R - r. However, since it\'s a common internal tangent, maybe we have to subtract or add?\n\nWait, in the case of internal tangent, the two radii are in opposite directions relative to the line connecting the centers. So, if you imagine the two circles, the internal tangent would be between them, so the radii AM and BN would point towards each other. Therefore, if you consider the line connecting A and B, then the difference in radii would be R + r. Wait, no. Let me think.\n\nAlternatively, here\'s a formula I remember. The length of the common internal tangent between two circles is sqrt[AB² - (R + r)^2]. But for this to be real, AB must be greater than R + r. In our case, AB is 149, R + r is 19 + 32 = 51. 149 is certainly greater than 51, so that formula would give sqrt(149² - 51²). Let me compute that. But first, is this the correct formula? Let me check with an example.\n\nSuppose two circles with centers 5 units apart, radii 1 and 1. Then, the internal tangent would be sqrt(5² - (1 + 1)^2) = sqrt(25 - 4) = sqrt(21). Wait, but if the circles are both radius 1 and centers 5 units apart, then the internal tangent would be a line that touches both circles on the side facing each other. The distance between the points of tangency... Let me try to visualize. The line connecting centers is 5 units, and each radius is 1. If you imagine the tangent line, the line connecting the centers is 5 units. The internal tangent would be a line that\'s "between" the two circles, and the triangle formed by the centers and the tangent points would have sides of 5, and legs of 1 + 1 = 2. Therefore, the length of the tangent is sqrt(5² - 2²) = sqrt(25 - 4) = sqrt(21). So yes, that formula works. Therefore, the formula for internal tangent is sqrt[AB² - (R + r)^2]. Therefore, applying that to our problem, we have AB = 149, R = 32, r = 19, so MN = sqrt(149² - 51²).\n\nLet me compute that. First, compute 149² and 51².\n\nBut maybe we can factor this difference of squares. 149² - 51² = (149 - 51)(149 + 51) = (98)(200). Therefore, MN = sqrt(98 * 200). Let me compute this:\n\nsqrt(98 * 200) = sqrt(98 * 200). Let\'s see. 98 is 49 * 2, 200 is 100 * 2, so sqrt(49*2 * 100*2) = sqrt(49 * 100 * 4) = 7 * 10 * 2 = 140. Wait, that can\'t be. Wait sqrt(98*200) = sqrt( (49*2)*(100*2) ) = sqrt(49*100*4) = sqrt(49*100*4) = 7*10*2 = 140. Yes! So MN = 140. Therefore, the answer is 140.\n\nBut wait, that seems straightforward. But let me confirm again. Let me check the calculation step by step.\n\nAB is the distance between centers of the two small circles. Since both are inside the big circle and tangent to it, then AC = 100 - 19 = 81, CB = 100 - 32 = 68. Therefore, AB = AC + CB = 81 + 68 = 149. Correct.\n\nThen, the length of internal tangent is sqrt( AB² - (r + R)^2 ) = sqrt(149² - 51²). Then, factoring 149² - 51² = (149 - 51)(149 + 51) = 98 * 200. sqrt(98 * 200). As above, that becomes sqrt(98*200) = sqrt(19600) = 140. Yes, because 140² = 19600. So sqrt(19600) is indeed 140. Therefore, MN is 140.\n\nBut let me just make sure that I didn\'t mix internal and external tangent. Because if I had used external tangent, it would be sqrt( AB² - (R - r)^2 ). For external tangent, the formula is sqrt[d² - (R - r)^2], but in this case, since it\'s internal, it\'s sqrt[d² - (R + r)^2]. So if we had used external tangent, we would have sqrt(149² - (32 - 19)^2) = sqrt(149² - 13²) = sqrt(22201 - 169) = sqrt(22032). Which is a different'], label: 140, reward: 0
+[36m(RolloutManager pid=1156085)[0m [2026-12-14 13:17:23] rollout_metrics.py:293 - perf 14: {'rollout/response_len/mean': 3791.3671875, 'rollout/response_len/median': 4096.0, 'rollout/response_len/max': 4096, 'rollout/response_len/min': 1116, 'rollout/zero_std/count_1': 5, 'rollout/zero_std/count_0': 19, 'rollout/spec_accept_rate': 0.355592422526393, 'rollout/spec_accept_length': 3.4880493353555724, 'rollout/prefix_cache_hit_rate': 0.8569884726224783, 'rollout/avg_cached_tokens_per_sample': 148.6875, 'rollout/repetition_frac': 0.0, 'perf/rollout_time': 171.8001046180725, 'perf/tokens_per_gpu_per_sec': 2824.765450980694, 'perf/longest_sample_tokens_per_sec': 23.841661849425446, 'perf/effective_tokens_per_gpu_per_sec': 2824.765450980694, 'perf/longest_effective_sample_tokens_per_sec': 23.841661849425446, 'perf/request/e2e_latency/mean': 93.85429313825443, 'perf/request/e2e_latency/median': 99.09388007945381, 'perf/request/e2e_latency/max': 170.78125766199082, 'perf/request/e2e_latency/min': 3.8517176397144794, 'perf/request/queue_time/mean': 73.29232459207378, 'perf/request/queue_time/median': 73.10457443003543, 'perf/request/queue_time/max': 157.00666930526495, 'perf/request/queue_time/min': 1.0709743946790695e-05, 'perf/decode/throughput/mean': 197.97672371132302, 'perf/decode/throughput/median': 195.82502532889555, 'perf/decode/throughput/max': 308.4508222603285, 'perf/decode/throughput/min': 111.16522614959058}
+[36m(ServingCluster pid=1152295)[0m [2026-12-14 13:17:23] health_monitor.py:81 - Pausing health monitor...
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:60926 - "GET /health_generate HTTP/1.1" 200 OK
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:23] timer.py:24 - Timer data_preprocess start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:23] timer.py:32 - Timer data_preprocess end (elapsed: 0.1s)
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:23] timer.py:32 - Timer train_wait end (elapsed: 201.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:23] timer.py:24 - Timer train start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:24] timer.py:24 - Timer log_probs start
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   0%|          | 0/102 [00:00<?, ?microbatch/s][2026-12-14 13:17:24] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:24] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   1%|          | 1/102 [00:00<00:59,  1.71microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:24] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:25] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   2%|▏         | 2/102 [00:01<00:58,  1.72microbatch/s][2026-12-14 13:17:25] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:25] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   3%|▎         | 3/102 [00:01<00:56,  1.76microbatch/s][2026-12-14 13:17:25] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:26] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   4%|▍         | 4/102 [00:02<00:57,  1.71microbatch/s][2026-12-14 13:17:26] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:26] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   5%|▍         | 5/102 [00:02<00:54,  1.78microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:26] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:27] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   6%|▌         | 6/102 [00:03<00:54,  1.76microbatch/s][2026-12-14 13:17:27] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:27] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   7%|▋         | 7/102 [00:03<00:53,  1.76microbatch/s][2026-12-14 13:17:28] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:28] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   8%|▊         | 8/102 [00:04<00:46,  2.01microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:28] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:29] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   9%|▉         | 9/102 [00:04<00:47,  1.94microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:29] timer.py:24 - Timer draft_feature_forward start
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:17:29 [loggers.py:335] Engine 000: Avg prompt throughput: 0.1 tokens/s, Avg generation throughput: 986.2 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 85.7%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:17:29 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.55, Accepted throughput: 709.43 tokens/s, Drafted throughput: 1945.10 tokens/s, Accepted: 7095 tokens, Drafted: 19453 tokens, Per-position acceptance rate: 0.758, 0.543, 0.403, 0.304, 0.230, 0.181, 0.134, Avg Draft acceptance rate: 36.5%
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:29] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  10%|▉         | 10/102 [00:05<00:48,  1.91microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:29] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:30] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  11%|█         | 11/102 [00:06<00:49,  1.85microbatch/s][rank0]:[W1214 13:17:30.807068652 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4745854976 bytes (free: 3135438848, total: 102087458816).
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:30] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:30] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.4s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  12%|█▏        | 12/102 [00:06<00:52,  1.73microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:31] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:31] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  13%|█▎        | 13/102 [00:07<00:52,  1.70microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:31] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:32] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.4s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  14%|█▎        | 14/102 [00:07<00:52,  1.68microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:32] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:32] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.4s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  15%|█▍        | 15/102 [00:08<00:52,  1.66microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:32] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:33] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  16%|█▌        | 16/102 [00:09<00:50,  1.70microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:33] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:33] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  17%|█▋        | 17/102 [00:09<00:47,  1.79microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:33] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:34] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  18%|█▊        | 18/102 [00:10<00:44,  1.87microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:34] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:34] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  19%|█▊        | 19/102 [00:10<00:43,  1.91microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:34] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:35] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  20%|█▉        | 20/102 [00:11<00:43,  1.91microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:35] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:35] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  21%|██        | 21/102 [00:11<00:43,  1.87microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:36] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:36] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.4s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  22%|██▏       | 22/102 [00:12<00:44,  1.79microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:36] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:37] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.4s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  23%|██▎       | 23/102 [00:12<00:46,  1.72microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:37] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:37] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  24%|██▎       | 24/102 [00:13<00:46,  1.69microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:37] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:38] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  25%|██▍       | 25/102 [00:13<00:42,  1.82microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:38] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:17:38] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  25%|██▌       | 26/1
