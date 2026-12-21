@@ -1,0 +1,421 @@
+TP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41122 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40952 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41050 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40990 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:   6%|▋         | 16/256 [00:22<04:55,  1.23s/it]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41104 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41108 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:   9%|▉         | 24/256 [00:23<02:37,  1.47it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40940 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41142 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41160 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41152 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:35:00 [loggers.py:335] Engine 000: Avg prompt throughput: 55.4 tokens/s, Avg generation throughput: 6580.7 tokens/s, Running: 32 reqs, Waiting: 189 reqs, GPU KV cache usage: 7.9%, Prefix cache hit rate: 82.2%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:35:00 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.53, Accepted throughput: 4716.27 tokens/s, Drafted throughput: 13071.07 tokens/s, Accepted: 47178 tokens, Drafted: 130753 tokens, Per-position acceptance rate: 0.726, 0.529, 0.396, 0.310, 0.240, 0.185, 0.140, Avg Draft acceptance rate: 36.1%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41158 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  12%|█▎        | 32/256 [00:31<03:05,  1.21it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41168 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41178 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41202 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41180 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41240 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41218 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41190 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41234 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  16%|█▌        | 40/256 [00:40<03:20,  1.08it/s]
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:35:10 [loggers.py:335] Engine 000: Avg prompt throughput: 4.8 tokens/s, Avg generation throughput: 5670.6 tokens/s, Running: 32 reqs, Waiting: 180 reqs, GPU KV cache usage: 10.4%, Prefix cache hit rate: 83.6%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:35:10 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.36, Accepted throughput: 3985.11 tokens/s, Drafted throughput: 11817.35 tokens/s, Accepted: 39856 tokens, Drafted: 118188 tokens, Per-position acceptance rate: 0.710, 0.513, 0.378, 0.281, 0.208, 0.156, 0.114, Avg Draft acceptance rate: 33.7%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41272 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41310 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41298 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41322 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41296 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41288 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41290 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41314 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  19%|█▉        | 48/256 [00:44<02:47,  1.24it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41388 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41384 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41242 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41392 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41346 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41378 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41258 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41410 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41330 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41348 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41362 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41354 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41334 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  22%|██▏       | 56/256 [00:50<02:34,  1.30it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41428 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41408 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:35:20 [loggers.py:335] Engine 000: Avg prompt throughput: 52.4 tokens/s, Avg generation throughput: 6313.3 tokens/s, Running: 32 reqs, Waiting: 157 reqs, GPU KV cache usage: 6.4%, Prefix cache hit rate: 84.0%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:35:20 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.57, Accepted throughput: 4548.63 tokens/s, Drafted throughput: 12367.24 tokens/s, Accepted: 45606 tokens, Drafted: 123998 tokens, Per-position acceptance rate: 0.741, 0.545, 0.414, 0.319, 0.240, 0.181, 0.135, Avg Draft acceptance rate: 36.8%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41440 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41444 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41482 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41458 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41494 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41506 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41518 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41504 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  25%|██▌       | 64/256 [00:59<02:51,  1.12it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41532 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41548 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41522 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41556 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:35:30 [loggers.py:335] Engine 000: Avg prompt throughput: 29.0 tokens/s, Avg generation throughput: 6315.9 tokens/s, Running: 32 reqs, Waiting: 145 reqs, GPU KV cache usage: 8.2%, Prefix cache hit rate: 84.2%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:35:30 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.57, Accepted throughput: 4549.03 tokens/s, Drafted throughput: 12387.70 tokens/s, Accepted: 45509 tokens, Drafted: 123928 tokens, Per-position acceptance rate: 0.753, 0.558, 0.415, 0.311, 0.233, 0.174, 0.126, Avg Draft acceptance rate: 36.7%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41460 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41450 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41486 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  28%|██▊       | 72/256 [01:01<02:07,  1.44it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41560 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41544 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41632 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41578 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41562 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41616 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41644 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41654 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41594 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41664 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  31%|███▏      | 80/256 [01:09<02:15,  1.29it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41678 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41600 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41686 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41700 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41588 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41592 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41598 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  34%|███▍      | 88/256 [01:11<01:40,  1.67it/s]
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:35:40 [loggers.py:335] Engine 000: Avg prompt throughput: 29.0 tokens/s, Avg generation throughput: 6129.2 tokens/s, Running: 32 reqs, Waiting: 125 reqs, GPU KV cache usage: 5.6%, Prefix cache hit rate: 84.8%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:35:40 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.46, Accepted throughput: 4360.72 tokens/s, Drafted throughput: 12402.93 tokens/s, Accepted: 43611 tokens, Drafted: 124040 tokens, Per-position acceptance rate: 0.731, 0.530, 0.390, 0.296, 0.226, 0.167, 0.121, Avg Draft acceptance rate: 35.2%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41708 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  38%|███▊      | 96/256 [01:13<01:20,  1.99it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41796 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41792 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:35:50 [loggers.py:335] Engine 000: Avg prompt throughput: 13.0 tokens/s, Avg generation throughput: 5991.1 tokens/s, Running: 32 reqs, Waiting: 122 reqs, GPU KV cache usage: 11.8%, Prefix cache hit rate: 84.3%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:35:50 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.42, Accepted throughput: 4239.47 tokens/s, Drafted throughput: 12266.30 tokens/s, Accepted: 42411 tokens, Drafted: 122710 tokens, Per-position acceptance rate: 0.725, 0.527, 0.393, 0.289, 0.213, 0.157, 0.115, Avg Draft acceptance rate: 34.6%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41808 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41828 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41836 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41820 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41746 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41722 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41738 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41768 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41854 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41868 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41754 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41846 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  41%|████      | 104/256 [01:26<02:06,  1.20it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41758 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41772 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41782 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  44%|████▍     | 112/256 [01:27<01:29,  1.60it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41934 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41896 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41922 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42028 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41990 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41876 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41886 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41936 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41908 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  47%|████▋     | 120/256 [01:30<01:17,  1.76it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41964 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41952 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:36:00 [loggers.py:335] Engine 000: Avg prompt throughput: 44.1 tokens/s, Avg generation throughput: 5680.7 tokens/s, Running: 32 reqs, Waiting: 96 reqs, GPU KV cache usage: 5.4%, Prefix cache hit rate: 84.5%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:36:00 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.26, Accepted throughput: 3943.32 tokens/s, Drafted throughput: 12190.05 tokens/s, Accepted: 39446 tokens, Drafted: 121940 tokens, Per-position acceptance rate: 0.723, 0.508, 0.361, 0.258, 0.185, 0.135, 0.096, Avg Draft acceptance rate: 32.3%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41996 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42012 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41980 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42040 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42050 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42080 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42072 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:36:10 [loggers.py:335] Engine 000: Avg prompt throughput: 11.8 tokens/s, Avg generation throughput: 6027.3 tokens/s, Running: 32 reqs, Waiting: 89 reqs, GPU KV cache usage: 9.5%, Prefix cache hit rate: 84.4%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:36:10 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.29, Accepted throughput: 4196.47 tokens/s, Drafted throughput: 12823.47 tokens/s, Accepted: 41971 tokens, Drafted: 128254 tokens, Per-position acceptance rate: 0.720, 0.509, 0.359, 0.261, 0.193, 0.143, 0.106, Avg Draft acceptance rate: 32.7%
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  50%|█████     | 128/256 [01:41<01:41,  1.26it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42242 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42226 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42296 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42056 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  53%|█████▎    | 136/256 [01:44<01:21,  1.47it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42266 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42204 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42268 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42254 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42038 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42280 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  56%|█████▋    | 144/256 [01:47<01:06,  1.67it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42082 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42112 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42098 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42126 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42138 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:36:20 [loggers.py:335] Engine 000: Avg prompt throughput: 27.4 tokens/s, Avg generation throughput: 5489.0 tokens/s, Running: 32 reqs, Waiting: 74 reqs, GPU KV cache usage: 9.1%, Prefix cache hit rate: 84.4%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:36:20 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.20, Accepted throughput: 3774.45 tokens/s, Drafted throughput: 12026.52 tokens/s, Accepted: 37756 tokens, Drafted: 120302 tokens, Per-position acceptance rate: 0.719, 0.500, 0.349, 0.244, 0.176, 0.124, 0.085, Avg Draft acceptance rate: 31.4%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42104 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42142 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42132 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42192 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  59%|█████▉    | 152/256 [01:54<01:09,  1.49it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42146 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42162 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42176 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42174 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42300 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42322 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42310 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42336 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42210 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42236 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  62%|██████▎   | 160/256 [01:59<01:02,  1.53it/s]
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:36:30 [loggers.py:335] Engine 000: Avg prompt throughput: 32.4 tokens/s, Avg generation throughput: 6053.4 tokens/s, Running: 32 reqs, Waiting: 60 reqs, GPU KV cache usage: 9.5%, Prefix cache hit rate: 84.0%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:36:30 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.39, Accepted throughput: 4270.09 tokens/s, Drafted throughput: 12497.58 tokens/s, Accepted: 42716 tokens, Drafted: 125020 tokens, Per-position acceptance rate: 0.739, 0.535, 0.387, 0.280, 0.203, 0.146, 0.102, Avg Draft acceptance rate: 34.2%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42358 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42324 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42402 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42400 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42370 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42390 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42350 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42352 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42418 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42374 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42420 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  66%|██████▌   | 168/256 [02:05<01:01,  1.42it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42356 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42436 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  69%|██████▉   | 176/256 [02:06<00:41,  1.93it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42454 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42462 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42440 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42500 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42626 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42470 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42486 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:36:40 [loggers.py:335] Engine 000: Avg prompt throughput: 36.9 tokens/s, Avg generation throughput: 6272.4 tokens/s, Running: 32 reqs, Waiting: 40 reqs, GPU KV cache usage: 7.4%, Prefix cache hit rate: 84.3%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:36:40 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.47, Accepted throughput: 4469.26 tokens/s, Drafted throughput: 12646.32 tokens/s, Accepted: 44707 tokens, Drafted: 126504 tokens, Per-position acceptance rate: 0.756, 0.544, 0.397, 0.291, 0.215, 0.157, 0.114, Avg Draft acceptance rate: 35.3%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42690 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42698 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42688 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42512 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42548 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  72%|███████▏  | 184/256 [02:13<00:45,  1.59it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42516 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42736 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42580 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42526 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42564 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42658 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42594 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42532 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42766 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42598 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  75%|███████▌  | 192/256 [02:17<00:38,  1.68it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42790 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  78%|███████▊  | 200/256 [02:19<00:26,  2.13it/s]
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:36:50 [loggers.py:335] Engine 000: Avg prompt throughput: 38.4 tokens/s, Avg generation throughput: 6129.3 tokens/s, Running: 32 reqs, Waiting: 24 reqs, GPU KV cache usage: 8.7%, Prefix cache hit rate: 84.1%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:36:50 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.39, Accepted throughput: 4321.64 tokens/s, Drafted throughput: 12680.96 tokens/s, Accepted: 43222 tokens, Drafted: 126826 tokens, Per-position acceptance rate: 0.743, 0.528, 0.382, 0.277, 0.203, 0.148, 0.105, Avg Draft acceptance rate: 34.1%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42600 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42608 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42616 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42632 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42674 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42836 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42848 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42646 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42862 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42720 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42872 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42708 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  81%|████████▏ | 208/256 [02:30<00:36,  1.33it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42750 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:37:00 [loggers.py:335] Engine 000: Avg prompt throughput: 11.9 tokens/s, Avg generation throughput: 5678.7 tokens/s, Running: 31 reqs, Waiting: 11 reqs, GPU KV cache usage: 8.7%, Prefix cache hit rate: 84.6%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:37:00 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.37, Accepted throughput: 3993.32 tokens/s, Drafted throughput: 11807.33 tokens/s, Accepted: 40320 tokens, Drafted: 119217 tokens, Per-position acceptance rate: 0.729, 0.524, 0.380, 0.280, 0.202, 0.147, 0.104, Avg Draft acceptance rate: 33.8%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42754 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42774 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42894 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42900 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42812 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42794 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42922 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42930 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42880 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42804 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42820 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42960 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42934 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42914 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42924 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42864 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  84%|████████▍ | 216/256 [02:38<00:32,  1.22it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42956 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42950 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42992 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  88%|████████▊ | 224/256 [02:39<00:19,  1.62it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42972 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  91%|█████████ | 232/256 [02:40<00:11,  2.11it/s]
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:37:10 [loggers.py:335] Engine 000: Avg prompt throughput: 23.5 tokens/s, Avg generation throughput: 5935.2 tokens/s, Running: 23 reqs, Waiting: 0 reqs, GPU KV cache usage: 6.4%, Prefix cache hit rate: 84.4%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:37:10 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.36, Accepted throughput: 4169.12 tokens/s, Drafted throughput: 12391.28 tokens/s, Accepted: 41701 tokens, Drafted: 123942 tokens, Per-position acceptance rate: 0.720, 0.515, 0.370, 0.277, 0.206, 0.153, 0.114, Avg Draft acceptance rate: 33.6%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42994 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:42970 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:43050 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:43098 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:43010 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:43064 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:43056 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:43082 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:43036 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:43074 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:43128 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:43116 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:43026 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:43168 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  94%|█████████▍| 240/256 [02:48<00:09,  1.65it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:43104 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:43170 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:43154 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:43138 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:43202 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  97%|█████████▋| 248/256 [02:49<00:03,  2.08it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:43182 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:43188 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:43212 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:43146 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation: 100%|██████████| 256/256 [02:50<00:00,  2.77it/s]
+Rollout generation: 100%|██████████| 256/256 [02:50<00:00,  1.50it/s]
+[36m(RolloutManager pid=1156085)[0m [2026-12-14 13:37:19] vllm_rollout.py:844 - Finish rollout: ['<|im_start|>user\nSolve the following math problem step by step. The last line of your response should be of the form Answer: \\boxed{$Answer} where $Answer is the answer to the problem.\n\nGiven a $2018 \\times 4$ grid, tint the cells with red and blue such that each row and each column has an equal number of red and blue cells. Determine the number of ways, $M$, to tint the grid with the mentioned requirement and find $M \\pmod{2018}$.\n\nRemember to put your answer on its own line after "Answer:".<|im_end|>\n<|im_start|>assistant\n<think>\nOkay, so I need to figure out the number of ways to color a 2018×4 grid with red and blue such that each row and each column has an equal number of red and blue cells. Then, find that number modulo 2018. Let me start by understanding the problem step by step.\n\nFirst, the grid has 2018 rows and 4 columns. Each row must have an equal number of red and blue cells. Since each row has 4 cells, that means each row must have exactly 2 red and 2 blue cells. Similarly, each column must also have an equal number of red and blue cells. Since there are 2018 rows, each column has 2018 cells. For them to be equal, each column must have 2018/2 = 1009 red and 1009 blue cells. \n\nWait, but 2018 is an even number, so that works out. Each column has an even number of cells, so splitting them into equal halves is possible.\n\nSo, the problem reduces to counting the number of 2018×4 binary matrices (with entries 0 and 1, say, representing red and blue) such that each row has exactly two 1s and two 0s, and each column has exactly 1009 1s and 1009 0s. Then, we need to compute the number of such matrices modulo 2018.\n\nBut how do we count such matrices? This seems like a problem related to combinatorics and maybe some linear algebra or group theory. But given the size of the grid (2018 rows and 4 columns), it\'s going to be complex.\n\nFirst, let\'s think about how many ways there are to color the grid without considering column constraints. Each row must have exactly two red and two blue cells. For each row, the number of ways is C(4,2) = 6. So, if there were no column constraints, the total number of colorings would be 6^2018. However, we have the constraints on the columns. So the actual number M is much smaller.\n\nBut how to count the number of such matrices? This seems similar to a contingency table problem where we have fixed row and column sums. The problem is equivalent to counting the number of 2018×4 binary matrices with exactly two 1s in each row and exactly 1009 1s in each column.\n\nIn general, counting contingency tables is a hard problem, but maybe in this case with small column numbers (4 columns) and specific row sums (each row has sum 2), there might be some formulas or known results.\n\nAlternatively, maybe we can model this as a graph or use some combinatorial arguments. Let me think.\n\nEach row is a vector in a 4-dimensional space where each entry is 0 or 1, and the sum is 2. The total number of such vectors is C(4,2)=6 as before. Now, the problem is that we need to arrange these vectors in a 2018×4 matrix such that each column has exactly 1009 ones.\n\nAlternatively, think of each column as a vector of length 2018, with exactly 1009 ones. The total number of ones in the matrix would be 2 × 2018 = 4036. Because each row has 2 ones, so total over all rows is 2*2018. On the other hand, each column has 1009 ones, so total over all columns is 4*1009 = 4036. So the totals match, so the constraints are compatible.\n\nSo, the problem reduces to counting the number of such matrices. Now, how can we approach this?\n\nOne approach is to model this as a bipartite graph matching problem. The rows and columns are bipartitions, and each row has to be matched to two columns. However, since we need each column to have exactly 1009 matches. But since each row has two matches, the total number of matches is 2018×2 = 4036, which equals 4×1009. So maybe this is equivalent to counting the number of 2-regular hypergraphs or something else. Maybe not directly helpful.\n\nAlternatively, perhaps think about generating functions or using the principle of inclusion-exclusion. However, inclusion-exclusion for such a problem would be complicated.\n\nAlternatively, maybe use the concept of the permanent of a matrix? However, the permanent is difficult to compute, but in this case, maybe there\'s a formula?\n\nAlternatively, think of this as a matrix where each row is a vector with two 1s. The problem is to count the number of such matrices where each column has 1009 ones.\n\nAlternatively, think of the problem as a multinomial coefficient problem. Suppose that each column has to have exactly 1009 ones. Since each column is part of 2018 rows, and each row contributes to two columns.\n\nWait, another way: Let me think of the columns. Each column must have exactly 1009 ones. Let me think of the number of ways to assign the ones in each column. However, the assignments are not independent, because each row has exactly two ones, so the assignments are dependent across columns.\n\nAlternatively, think of this as a problem of arranging the 1s in the matrix. Each row has two 1s, so the total number of 1s is 4036. Each column has 1009 1s. Now, maybe we can model this as a graph where each row is connected to two columns, and we need to count the number of such configurations where each column has degree 1009.\n\nThis is equivalent to the number of 2-regular hypergraphs? Or more accurately, a 2-regular graph where the vertex set is the columns, but I need to think more carefully.\n\nWait, no. Let me think again. If we consider each row as an edge connecting two columns (since each row has two 1s, which are in two columns). Then, the problem is equivalent to counting the number of 2-regular graphs (multigraphs?) on 4 columns where each column has degree 1009. But wait, in graph theory terms, a multigraph where each edge is a row, connecting the two columns that have a 1 in that row. Then, the degree of each column is the number of times it\'s connected to other columns via edges (i.e., the number of 1s in that column). So, the problem becomes: how many such multigraphs are there where each column has degree 1009.\n\nBut in this case, since each edge is a row, and there are 2018 rows, the total number of edges is 2018. Each column has degree 1009, so the total degree is 4×1009 = 4036, which is twice the number of edges (since each edge contributes 2 to the total degree). Indeed, 2×2018 = 4036. So, the total is consistent.\n\nSo, in graph theory terms, this problem is equivalent to counting the number of multigraphs on 4 labeled nodes (columns) with 2018 edges, where each node has degree 1009, and each edge is a pair of nodes (columns). However, since each edge is an unordered pair (since a row connects two columns, and the order of the two columns doesn\'t matter), but in our case, the edges are not labeled. However, the rows are distinct. Wait, actually, each edge corresponds to a distinct row. However, multiple rows can connect the same pair of columns. Therefore, the number of such graphs is equal to the number of 2018-length sequences where each term is an unordered pair of columns from 4, such that each column is in exactly 1009 pairs.\n\nBut since each row is a specific instance of such a pair, the problem is equivalent to: How many ways are there to have a multiset of edges (pairs of columns) such that each column has degree 1009, and each edge is a pair between two columns, and then considering the number of ways to assign the edges to the rows. Wait, but the rows are distinguishable (since the grid is order matters), so the total number of colorings would be equal to the number of such multisets multiplied by the number of ways to assign the edges to the rows? Wait, no. Because each edge is a row. So each edge is associated with a unique row. So actually, the total number of colorings is equal to the number of ways to have a multigraph where each node has degree 1009, multiplied by the number of permutations of the edges? Wait, no. Wait, each such graph (multigraph) corresponds to a set of edges (pairs) that can be assigned to the rows. But since the rows are distinguishable, each multigraph corresponds to a certain number of colorings. Wait, actually, each multigraph with m edges (here m = 2018) is counted as the number of ways to assign those edges to the rows. However, if the multigraph has multiple edges between the same pair, then each such edge is a different row. Therefore, the total number of colorings would be equal to the number of such multigraphs multiplied by the number of assignments? Wait, no. Actually, each multigraph is already counted as a collection of edges, and since each edge corresponds to a row, the number of colorings is exactly equal to the number of such multigraphs. Wait, no. If you have a multigraph, then each edge is a row, and since the rows are ordered (each row is a specific row in the grid), but the multigraph is unordered. Therefore, the number of colorings is equal to the number of such multigraphs multiplied by the number of ways to assign the edges to the rows. Wait, but that\'s not correct. Wait, if you have a multigraph with certain edges (each edge is a pair of columns), then the number of ways to assign these edges to the rows is the multinomial coefficient. \n\nAlternatively, think of the problem as arranging the edges (row assignments) such that the multiset of edges has each column with degree 1009. \n\nLet me try to think of it as follows: Let me denote the columns as A, B, C, D. Each column must have exactly 1009 edges connected to it. Each edge is between two columns. So the problem is to count the number of ways to have a multiset of edges between these four columns, with each column having degree 1009, and then for each such multiset, considering that each edge is assigned to a specific row (since rows are ordered). However, since the edges are between columns, and each row is one specific edge, but different rows can have the same pair of columns. Therefore, the number of colorings is equal to the number of such multisets multiplied by the number of ways to assign the edges to the rows. However, if the multiset has k edges between the same pair of columns, then assigning them to rows is different if the order of the rows matters. Wait, but in reality, the rows are distinguishable (row 1, row 2, ..., row 2018). Therefore, if we have a multiset of edges, say, with certain counts between pairs, then the total number of colorings is equal to the multinomial coefficient. \n\nLet me formalize. Suppose we decide how many edges are between each pair of columns. Let me denote the number of edges between A-B as x, A-C as y, A-D as z, B-C as w, B-D as v, and C-D as u. Then, each column\'s degree is:\n\nFor column A: x + y + z = 1009.\n\nFor column B: x + w + v = 1009.\n\nFor column C: y + w + u = 1009.\n\nFor column D: z + v + u = 1009.\n\nAlso, the total number of edges is 2018: x + y + z + w + v + u = 2018.\n\nBut since each edge is between two columns, we have that the total degree is 2×2018, which is 4036, and adding up the degrees for each column: 4×1009 = 4036, so that\'s consistent.\n\nSo, we need to find all non-negative integer solutions (x, y, z, w, v, u) to these equations, and then for each solution, compute the number of colorings as (2018)! divided by the product of the factorials of the counts of each edge type (since edges are indistinct in type but distinct in rows). Wait, actually, no. Wait, if we have x edges between A and B, y between A and C, etc., then the number of ways to assign these edges to the rows is 2018! / (x! y! z! w! v! u!). But that\'s only if we are considering the order of the rows. However, since the rows are distinct, the total number of colorings would be the number of such (x, y, z, w, v, u) multiplied by 2018! divided by the product of the factorials of x, y, z, w, v, u.\n\nBut actually, no. The number of colorings is equal to the number of ways to assign the edges to the rows, given the counts of each edge type. So if we have x edges between A and B, then the number of ways is (number of ways to choose which rows correspond to each edge type). However, since the edges are unordered, but the rows are ordered. Therefore, for each multiset of edges, the number of colorings is the multinomial coefficient:\n\n(2018)! / (x! y! z! w! v! u!).\n\nSo, overall, the total number of colorings M is the sum over all possible (x, y, z, w, v, u) that satisfy the constraints above of [ (2018)! / (x! y! z! w! v! u!) ].\n\nBut this seems complicated. How can I compute this sum?\n\nAlternatively, note that each solution (x, y, z, w, v, u) corresponds to a multigraph on four nodes with the given degrees, and the number of such colorings is the multinomial coefficient above. \n\nHowever, computing this sum directly seems intractable. Perhaps there is a generating function approach or a formula.\n\nAlternatively, maybe we can use some symmetry. Since the columns are symmetric, perhaps the number of solutions (x, y, z, w, v, u) is symmetric under permutation of columns. Therefore, maybe we can find the number of solutions by considering the possible values of the variables.\n\nAlternatively, think of this as a problem of counting the number of 2-regular hypergraphs or something else. Wait, but I need to think more carefully.\n\nAlternatively, note that the problem is equivalent to counting the number of ways to have a 4-regular graph with certain degrees, but no, it\'s not regular, but each column has degree 1009. However, the degrees are fixed.\n\nAlternatively, since there are four columns, and each column has degree 1009. Let me consider the possible combinations of x, y, z, w, v, u.\n\nAlternatively, since the equations for the degrees are symmetric, maybe we can find variables in terms of others. For example, note that:\n\nFrom column A: x + y + z = 1009\n\nFrom column B: x + w + v = 1009\n\nFrom column C: y + w + u = 1009\n\nFrom column D: z + v + u = 1009\n\nLet me try to find relations between the variables. Let me add all four equations:\n\n(x + y + z) + (x + w + v) + (y + w + u) + (z + v + u) = 4×1009\n\nSimplify the left side:\n\n2x + 2y + 2z + 2w + 2v + 2u = 4×1009\n\nWhich gives x + y + z + w + v + u = 2×1009 = 2018, which matches the total number of edges. So that\'s consistent.\n\nAlternatively, subtract the equations pairwise. For example, subtract equation for column A from column B:\n\n(x + w + v) - (x + y + z) = 0 ⇒ w + v - y - z = 0 ⇒ w + v = y + z\n\nSimilarly, subtract column B from column C:\n\n(y + w + u) - (x + w + v) = y + u - x - v = 0 ⇒ y + u = x + v\n\nSubtract column C from column D:\n\n(z + v + u) - (y + w + u) = z + v - y - w = 0 ⇒ z + v = y + w\n\nAnd so on. These equations give relations between variables. \n\nAlternatively, maybe express variables in terms of others. For example, from the first equation, z = 1009 - x - y.\n\nFrom the second equation, v = 1009 - x - w.\n\nFrom the third equation, u = 1009 - y - w.\n\nFrom the fourth equation, z + v + u = 1009. Let me substitute z, v, u:\n\nz + v + u = (1009 - x - y) + (1009 - x - w) + (1009 - y - w) = 3×1009 - 2x - 2y - 2w.\n\nSet equal to 1009:\n\n3×1009 - 2x - 2y - 2w = 1009\n\nWhich simplifies to 2×1009 - 2x - 2y - 2w = 0 ⇒ 2×1009 = 2(x + y + w) ⇒ x + y + w = 1009.\n\nBut from the first column equation: x + y + z = 1009, and z = 1009 - x - y. Therefore, x + y + w = 1009 ⇒ w = 1009 - x - y. Wait, from the first equation, z = 1009 - x - y. So w is also 1009 - x - y?\n\nWait, no. Wait, from the above, we have x + y + w = 1'], label: 6, reward: 0
+[36m(RolloutManager pid=1156085)[0m [2026-12-14 13:37:19] rollout_metrics.py:293 - perf 17: {'rollout/response_len/mean': 3974.91796875, 'rollout/response_len/median': 4096.0, 'rollout/response_len/max': 4096, 'rollout/response_len/min': 1551, 'rollout/zero_std/count_0': 19, 'rollout/zero_std/count_1': 2, 'rollout/spec_accept_rate': 0.3632289122620058, 'rollout/spec_accept_length': 3.541423890613113, 'rollout/prefix_cache_hit_rate': 0.8442642499403769, 'rollout/avg_cached_tokens_per_sample': 110.625, 'rollout/repetition_frac': 0.0, 'perf/rollout_time': 170.20367789268494, 'perf/tokens_per_gpu_per_sec': 2989.2979182318063, 'perf/longest_sample_tokens_per_sec': 24.065284902847797, 'perf/effective_tokens_per_gpu_per_sec': 2989.2979182318063, 'perf/longest_effective_sample_tokens_per_sec': 24.065284902847797, 'perf/request/e2e_latency/mean': 93.58975116623333, 'perf/request/e2e_latency/median': 90.38192756660283, 'perf/request/e2e_latency/max': 169.28663233621046, 'perf/request/e2e_latency/min': 13.329181259963661, 'perf/request/queue_time/mean': 73.046420161465, 'perf/request/queue_time/median': 69.57934918254614, 'perf/request/queue_time/max': 153.67177945934236, 'perf/request/queue_time/min': 2.1263957023620605e-05, 'perf/decode/throughput/mean': 198.96373546346024, 'perf/decode/throughput/median': 197.41484663012176, 'perf/decode/throughput/max': 290.6509468989501, 'perf/decode/throughput/min': 139.99220281387193}
+[36m(ServingCluster pid=1152295)[0m [2026-12-14 13:37:19] health_monitor.py:81 - Pausing health monitor...
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:53344 - "GET /health_generate HTTP/1.1" 200 OK
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:19] timer.py:24 - Timer data_preprocess start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:19] timer.py:32 - Timer data_preprocess end (elapsed: 0.1s)
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:19] timer.py:32 - Timer train_wait end (elapsed: 198.6s)
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:19] timer.py:24 - Timer train start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:19] timer.py:24 - Timer log_probs start
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   0%|          | 0/114 [00:00<?, ?microbatch/s][2026-12-14 13:37:19] timer.py:24 - Timer draft_feature_forward start
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:37:20 [loggers.py:335] Engine 000: Avg prompt throughput: 0.1 tokens/s, Avg generation throughput: 3940.6 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 84.4%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:37:20 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.61, Accepted throughput: 2854.48 tokens/s, Drafted throughput: 7642.60 tokens/s, Accepted: 28550 tokens, Drafted: 76440 tokens, Per-position acceptance rate: 0.733, 0.536, 0.405, 0.318, 0.255, 0.204, 0.164, Avg Draft acceptance rate: 37.3%
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:20] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   1%|          | 1/114 [00:00<01:07,  1.68microbatch/s][2026-12-14 13:37:20] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:20] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.4s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   2%|▏         | 2/114 [00:01<01:09,  1.61microbatch/s][2026-12-14 13:37:21] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:21] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.4s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   3%|▎         | 3/114 [00:01<01:09,  1.59microbatch/s][2026-12-14 13:37:21] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:22] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   4%|▎         | 4/114 [00:02<01:08,  1.62microbatch/s][2026-12-14 13:37:22] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:22] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   4%|▍         | 5/114 [00:03<01:05,  1.68microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:23] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:23] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.4s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   5%|▌         | 6/114 [00:03<01:06,  1.63microbatch/s][rank0]:[W1214 13:37:23.288955294 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4978638848 bytes (free: 2281897984, total: 102087458816).
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:23] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:23] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   6%|▌         | 7/114 [00:04<01:02,  1.72microbatch/s][2026-12-14 13:37:24] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:24] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.4s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   7%|▋         | 8/114 [00:04<01:03,  1.66microbatch/s][2026-12-14 13:37:24] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:25] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   8%|▊         | 9/114 [00:05<00:54,  1.92microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:25] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:25] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   9%|▉         | 10/114 [00:05<00:56,  1.85microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:25] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:26] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  10%|▉         | 11/114 [00:06<00:56,  1.81microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:26] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:26] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  11%|█         | 12/114 [00:06<00:52,  1.94microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:26] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:27] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  11%|█▏        | 13/114 [00:07<00:46,  2.16microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:27] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:27] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  12%|█▏        | 14/114 [00:07<00:42,  2.34microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:27] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:27] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  13%|█▎        | 15/114 [00:07<00:39,  2.48microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:27] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:28] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  14%|█▍        | 16/114 [00:08<00:37,  2.61microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:28] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:28] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  15%|█▍        | 17/114 [00:08<00:35,  2.71microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:28] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:28] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.4s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  16%|█▌        | 18/114 [00:09<00:39,  2.42microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:29] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:29] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  17%|█▋        | 19/114 [00:09<00:40,  2.33microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:29] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:29] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  18%|█▊        | 20/114 [00:09<00:37,  2.49microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:29] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:30] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  18%|█▊        | 21/114 [00:10<00:35,  2.62microbatch/s]
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:37:30 [loggers.py:335] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 84.4%
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:30] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:30] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  19%|█▉        | 22/114 [00:10<00:33,  2.72microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:30] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:37:30] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m
