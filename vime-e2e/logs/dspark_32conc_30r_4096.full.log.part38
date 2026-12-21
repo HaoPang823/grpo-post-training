@@ -1,0 +1,591 @@
+TrainRayActor pid=1156476)[0m 
+actor forward:  23%|██▎       | 22/97 [00:12<00:44,  1.69microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:30:57] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:30:58] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.4s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  24%|██▎       | 23/97 [00:13<00:44,  1.66microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:30:58] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:30:58] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.4s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  25%|██▍       | 24/97 [00:13<00:44,  1.65microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:30:58] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:30:59] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  26%|██▌       | 25/97 [00:14<00:43,  1.67microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:30:59] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:30:59] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  27%|██▋       | 26/97 [00:14<00:42,  1.68microbatch/s]
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:30:59 [loggers.py:335] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 84.8%
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:00] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:00] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  28%|██▊       | 27/97 [00:15<00:41,  1.68microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:00] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:01] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.4s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  29%|██▉       | 28/97 [00:16<00:41,  1.66microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:01] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:01] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  30%|██▉       | 29/97 [00:16<00:38,  1.77microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:01] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:01] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  31%|███       | 30/97 [00:16<00:33,  2.00microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:02] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:02] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  32%|███▏      | 31/97 [00:17<00:29,  2.21microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:02] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:02] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  33%|███▎      | 32/97 [00:17<00:27,  2.38microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:02] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:02] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  34%|███▍      | 33/97 [00:17<00:25,  2.52microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:03] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:03] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  35%|███▌      | 34/97 [00:18<00:23,  2.64microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:03] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:03] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  36%|███▌      | 35/97 [00:18<00:22,  2.73microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:03] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:03] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  37%|███▋      | 36/97 [00:18<00:21,  2.80microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:04] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:04] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  38%|███▊      | 37/97 [00:19<00:21,  2.84microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:04] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:04] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  39%|███▉      | 38/97 [00:19<00:20,  2.86microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:04] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:04] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  40%|████      | 39/97 [00:19<00:20,  2.87microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:05] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:05] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  41%|████      | 40/97 [00:20<00:19,  2.88microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:05] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:05] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  42%|████▏     | 41/97 [00:20<00:19,  2.88microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:05] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:06] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  43%|████▎     | 42/97 [00:20<00:19,  2.89microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:06] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:06] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  44%|████▍     | 43/97 [00:21<00:18,  2.89microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:06] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:06] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  45%|████▌     | 44/97 [00:21<00:18,  2.89microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:06] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:07] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  46%|████▋     | 45/97 [00:21<00:17,  2.89microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:07] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:07] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  47%|████▋     | 46/97 [00:22<00:17,  2.91microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:07] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:07] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  48%|████▊     | 47/97 [00:22<00:17,  2.93microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:07] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:08] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  49%|████▉     | 48/97 [00:22<00:16,  2.95microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:08] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:08] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  51%|█████     | 49/97 [00:23<00:16,  2.94microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:08] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:08] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  52%|█████▏    | 50/97 [00:23<00:16,  2.93microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:08] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:09] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  53%|█████▎    | 51/97 [00:24<00:15,  2.92microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:09] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:09] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  54%|█████▎    | 52/97 [00:24<00:15,  2.91microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:09] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:09] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  55%|█████▍    | 53/97 [00:24<00:15,  2.91microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:09] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:10] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  56%|█████▌    | 54/97 [00:25<00:14,  2.91microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:10] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:10] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  57%|█████▋    | 55/97 [00:25<00:14,  2.90microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:10] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:10] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  58%|█████▊    | 56/97 [00:25<00:14,  2.90microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:10] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:11] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  59%|█████▉    | 57/97 [00:26<00:13,  2.91microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:11] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:11] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  60%|█████▉    | 58/97 [00:26<00:13,  2.93microbatch/s]
+[36m(ServingCluster pid=1152295)[0m [2026-12-14 13:31:11] health_monitor.py:111 - Health monitor paused during first wait, will wait again next resume.
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:11] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:11] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  61%|██████    | 59/97 [00:26<00:12,  2.94microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:11] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:12] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  62%|██████▏   | 60/97 [00:27<00:12,  2.94microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:12] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:12] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  63%|██████▎   | 61/97 [00:27<00:12,  2.93microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:12] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:12] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  64%|██████▍   | 62/97 [00:27<00:11,  2.92microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:13] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:13] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  65%|██████▍   | 63/97 [00:28<00:11,  2.91microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:13] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:13] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  66%|██████▌   | 64/97 [00:28<00:11,  2.91microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:13] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:13] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  67%|██████▋   | 65/97 [00:28<00:10,  2.92microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:14] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:14] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  68%|██████▊   | 66/97 [00:29<00:10,  2.94microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:14] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:14] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  69%|██████▉   | 67/97 [00:29<00:10,  2.95microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:14] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:14] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  70%|███████   | 68/97 [00:29<00:09,  2.96microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:15] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:15] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  71%|███████   | 69/97 [00:30<00:09,  2.96microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:15] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:15] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  72%|███████▏  | 70/97 [00:30<00:09,  2.97microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:15] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:15] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  73%|███████▎  | 71/97 [00:30<00:08,  2.97microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:16] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:16] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  74%|███████▍  | 72/97 [00:31<00:08,  2.98microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:16] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:16] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  75%|███████▌  | 73/97 [00:31<00:08,  2.97microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:16] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:16] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  76%|███████▋  | 74/97 [00:31<00:07,  2.98microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:17] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:17] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  77%|███████▋  | 75/97 [00:32<00:07,  2.98microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:17] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:17] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  78%|███████▊  | 76/97 [00:32<00:07,  2.98microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:17] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:17] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  79%|███████▉  | 77/97 [00:32<00:06,  2.96microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:18] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:18] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  80%|████████  | 78/97 [00:33<00:06,  2.94microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:18] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:18] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  81%|████████▏ | 79/97 [00:33<00:06,  2.93microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:18] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:18] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  82%|████████▏ | 80/97 [00:33<00:05,  2.92microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:19] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:19] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  84%|████████▎ | 81/97 [00:34<00:05,  2.93microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:19] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:19] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  85%|████████▍ | 82/97 [00:34<00:05,  2.94microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:19] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:19] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  86%|████████▌ | 83/97 [00:34<00:04,  2.95microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:20] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:20] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  87%|████████▋ | 84/97 [00:35<00:04,  2.96microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:20] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:20] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  88%|████████▊ | 85/97 [00:35<00:04,  2.95microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:20] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:21] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  89%|████████▊ | 86/97 [00:35<00:03,  2.94microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:21] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:21] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  90%|████████▉ | 87/97 [00:36<00:03,  2.93microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:21] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:21] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  91%|█████████ | 88/97 [00:36<00:03,  2.91microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:21] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:22] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  92%|█████████▏| 89/97 [00:36<00:02,  2.91microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:22] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:22] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  93%|█████████▎| 90/97 [00:37<00:02,  2.90microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:22] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:22] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  94%|█████████▍| 91/97 [00:37<00:02,  2.90microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:22] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:23] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  95%|█████████▍| 92/97 [00:37<00:01,  2.91microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:23] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:23] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  96%|█████████▌| 93/97 [00:38<00:01,  2.93microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:23] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:23] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  97%|█████████▋| 94/97 [00:38<00:01,  2.93microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:23] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:24] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  98%|█████████▊| 95/97 [00:39<00:00,  2.92microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:24] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:24] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  99%|█████████▉| 96/97 [00:39<00:00,  2.92microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:24] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:24] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward: 100%|██████████| 97/97 [00:39<00:00,  2.91microbatch/s]
+                                                                      
+[2026-12-14 13:31:24] timer.py:32 - Timer log_probs end (elapsed: 39.7s)
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:26] train_metric_utils.py:135 - rollout 16: {'rollout/response_lengths': 3768.16796875, 'rollout/rewards': 2.3283064365386963e-10, 'rollout/truncated': 0.7421875, 'rollout/rollout_log_probs': -0.2935487926006317, 'rollout/raw_reward': 0.328125, 'rollout/total_lengths': 3910.04296875, 'rollout/partition': 127.5, 'rollout/log_probs': -0.2942172437906265, 'rollout/kl': 0.0, 'rollout/advantages': 1.862645149230957e-09, 'rollout/returns': 1.862645149230957e-09}
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:31:26] timer.py:24 - Timer actor_train start
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:   0%|          | 0/97 [00:00<?, ?microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:   1%|          | 1/97 [00:00<00:34,  2.74microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:   2%|▏         | 2/97 [00:02<02:25,  1.54s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:   3%|▎         | 3/97 [00:04<02:47,  1.78s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:   4%|▍         | 4/97 [00:07<03:06,  2.01s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:   5%|▌         | 5/97 [00:09<03:05,  2.02s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:   6%|▌         | 6/97 [00:11<03:02,  2.00s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:   7%|▋         | 7/97 [00:13<03:01,  2.01s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:   8%|▊         | 8/97 [00:15<03:04,  2.07s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:   9%|▉         | 9/97 [00:17<03:10,  2.16s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  10%|█         | 10/97 [00:20<03:11,  2.20s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  11%|█▏        | 11/97 [00:21<03:01,  2.11s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  12%|█▏        | 12/97 [00:23<02:53,  2.05s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  13%|█▎        | 13/97 [00:25<02:50,  2.03s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  14%|█▍        | 14/97 [00:28<02:56,  2.13s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  15%|█▌        | 15/97 [00:30<02:55,  2.14s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  16%|█▋        | 16/97 [00:32<02:55,  2.17s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  18%|█▊        | 17/97 [00:34<02:56,  2.21s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  19%|█▊        | 18/97 [00:37<02:58,  2.25s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  20%|█▉        | 19/97 [00:39<02:59,  2.30s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  21%|██        | 20/97 [00:41<02:56,  2.29s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  22%|██▏       | 21/97 [00:44<02:56,  2.32s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  23%|██▎       | 22/97 [00:46<02:50,  2.27s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  24%|██▎       | 23/97 [00:48<02:51,  2.32s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  25%|██▍       | 24/97 [00:51<02:51,  2.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  26%|██▌       | 25/97 [00:53<02:48,  2.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  27%|██▋       | 26/97 [00:55<02:43,  2.30s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  28%|██▊       | 27/97 [00:58<02:41,  2.31s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  29%|██▉       | 28/97 [01:00<02:39,  2.31s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  30%|██▉       | 29/97 [01:02<02:37,  2.32s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  31%|███       | 30/97 [01:04<02:15,  2.03s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  32%|███▏      | 31/97 [01:05<02:00,  1.82s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  33%|███▎      | 32/97 [01:06<01:49,  1.68s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  34%|███▍      | 33/97 [01:08<01:41,  1.58s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  35%|███▌      | 34/97 [01:09<01:34,  1.50s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  36%|███▌      | 35/97 [01:10<01:29,  1.44s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  37%|███▋      | 36/97 [01:12<01:25,  1.41s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  38%|███▊      | 37/97 [01:13<01:22,  1.38s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  39%|███▉      | 38/97 [01:14<01:20,  1.37s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  40%|████      | 39/97 [01:16<01:19,  1.36s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  41%|████      | 40/97 [01:17<01:17,  1.36s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  42%|████▏     | 41/97 [01:18<01:15,  1.35s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  43%|████▎     | 42/97 [01:20<01:14,  1.35s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  44%|████▍     | 43/97 [01:21<01:12,  1.35s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  45%|████▌     | 44/97 [01:22<01:11,  1.35s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  46%|████▋     | 45/97 [01:24<01:10,  1.35s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  47%|████▋     | 46/97 [01:25<01:08,  1.35s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  48%|████▊     | 47/97 [01:26<01:06,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  49%|████▉     | 48/97 [01:28<01:05,  1.33s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  51%|█████     | 49/97 [01:29<01:03,  1.33s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  52%|█████▏    | 50/97 [01:30<01:02,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  53%|█████▎    | 51/97 [01:32<01:01,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  54%|█████▎    | 52/97 [01:33<01:00,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  55%|█████▍    | 53/97 [01:34<00:59,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  56%|█████▌    | 54/97 [01:36<00:57,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  57%|█████▋    | 55/97 [01:37<00:56,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  58%|█████▊    | 56/97 [01:38<00:55,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  59%|█████▉    | 57/97 [01:40<00:53,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  60%|█████▉    | 58/97 [01:41<00:52,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  61%|██████    | 59/97 [01:42<00:50,  1.33s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  62%|██████▏   | 60/97 [01:44<00:49,  1.33s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  63%|██████▎   | 61/97 [01:45<00:47,  1.33s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  64%|██████▍   | 62/97 [01:46<00:46,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  65%|██████▍   | 63/97 [01:48<00:45,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  66%|██████▌   | 64/97 [01:49<00:44,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  67%|██████▋   | 65/97 [01:50<00:42,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  68%|██████▊   | 66/97 [01:52<00:41,  1.33s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  69%|██████▉   | 67/97 [01:53<00:39,  1.33s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  70%|███████   | 68/97 [01:54<00:38,  1.33s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  71%|███████   | 69/97 [01:56<00:37,  1.32s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  72%|███████▏  | 70/97 [01:57<00:35,  1.32s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  73%|███████▎  | 71/97 [01:58<00:34,  1.32s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  74%|███████▍  | 72/97 [02:00<00:32,  1.32s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  75%|███████▌  | 73/97 [02:01<00:31,  1.32s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  76%|███████▋  | 74/97 [02:02<00:30,  1.32s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  77%|███████▋  | 75/97 [02:04<00:28,  1.32s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  78%|███████▊  | 76/97 [02:05<00:27,  1.32s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  79%|███████▉  | 77/97 [02:06<00:26,  1.32s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  80%|████████  | 78/97 [02:08<00:25,  1.33s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  81%|████████▏ | 79/97 [02:09<00:23,  1.33s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  82%|████████▏ | 80/97 [02:10<00:22,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  84%|████████▎ | 81/97 [02:12<00:21,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  85%|████████▍ | 82/97 [02:13<00:19,  1.33s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  86%|████████▌ | 83/97 [02:14<00:18,  1.33s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  87%|████████▋ | 84/97 [02:16<00:17,  1.32s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  88%|████████▊ | 85/97 [02:17<00:15,  1.32s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  89%|████████▊ | 86/97 [02:18<00:14,  1.33s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  90%|████████▉ | 87/97 [02:20<00:13,  1.33s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  91%|█████████ | 88/97 [02:21<00:12,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  92%|█████████▏| 89/97 [02:22<00:10,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  93%|█████████▎| 90/97 [02:24<00:09,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  94%|█████████▍| 91/97 [02:25<00:08,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  95%|█████████▍| 92/97 [02:26<00:06,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  96%|█████████▌| 93/97 [02:28<00:05,  1.33s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  97%|█████████▋| 94/97 [02:29<00:03,  1.33s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  98%|█████████▊| 95/97 [02:30<00:02,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train:  99%|█████████▉| 96/97 [02:32<00:01,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor train: 100%|██████████| 97/97 [02:33<00:00,  1.34s/microbatch]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:34:01] model.py:1048 - step 16: {'train/loss': -1.862645149230957e-09, 'train/pg_loss': -1.862645149230957e-09, 'train/entropy_loss': 0.29337096214294434, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.012179676443338394, 'train/ois': 1.0, 'train/mis_training_log_ppl': 0.29421722888946533, 'train/mis_training_ppl': 1.3492016792297363, 'train/mis_rollout_log_ppl': 0.2935488224029541, 'train/mis_rollout_ppl': 1.3482811450958252, 'train/mis_kl': 0.000668396707624197, 'train/mis_k3_kl': 0.000671655812766403, 'train/mis_log_ppl_diff': 0.0006683976389467716, 'train/mis_log_ppl_abs_diff': 0.0007751773810014129, 'train/mis_ppl_ratio': 1.0006687641143799, 'train/mis_chi2_token': 0.0013568908907473087, 'train/mis_chi2_seq': 419.740966796875, 'train/grad_norm': 0.09234011918306351, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/global_batch_size': 256, 'train/step': 16}
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+                                                                    
+[2026-12-14 13:34:01] timer.py:32 - Timer actor_train end (elapsed: 155.0s)
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:34:01] timer.py:32 - Timer train end (elapsed: 196.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:34:01] timer.py:24 - Timer train_wait start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:34:01] train_metric_utils.py:413 - perf 16: {'perf/update_weights_time': 0.7198975086212158, 'perf/data_preprocess_time': 0.10916280746459961, 'perf/train_wait_time': 193.51210474967957, 'perf/draft_feature_forward_time': 22.890611171722412, 'perf/log_probs_time': 39.699886083602905, 'perf/actor_train_time': 154.97596073150635, 'perf/train_time': 196.2886347770691, 'perf/log_probs_tflops': 112.80290060617641, 'perf/actor_train_tflops': 86.68948944392176, 'perf/actor_train_tok_per_s': 6458.879140192382, 'perf/step_time': 389.80073952674866, 'perf/wait_time_ratio': 0.4964385264753981}
+[2026-12-14 13:34:03] draft_group.py:168 - External Draft feature collection: {'accepted': 32, 'received': 32, 'queued': 32, 'rejected_version_mismatch': 0, 'target_weight_version': '17', 'placement': 'actor_rank0'}
+[2026-12-14 13:34:05] draft_group.py:180 - External Draft training: {'trained': 1, 'algorithm': 'dspark', 'draft_version': 17, 'target_weight_version': '17', 'successful_steps': 10, 'loss': 0.4965552000145893, 'top1_accuracy': 0.6140085240017945, 'valid_tokens': 35664, 'grad_norm': 0.6859928905963898, 'optimizer_steps': 170, 'queue_samples': 32, 'learning_rate': 1e-05, 'accept_rate': 0.5977974947710751, 'expected_accept_length': 3.7349979162216185, 'ce_loss': 0.819508969783783, 'tv_loss': 0.17919161021709443, 'confidence_loss': 0.25334689766168594}
+[2026-12-14 13:34:25] draft_group.py:220 - External Draft save completed: ['/workspace/work/outputs/bench_draft_dspark_32conc_30r_4096/draft_latest.pt']
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:34:25] memory_utils.py:79 - [Rank 0] Memory-Usage before TrainRayActor.clear_memory: {'gpu': '0', 'total_GB': 95.08, 'free_GB': 15.31, 'used_GB': 79.77, 'allocated_GB': 53.45, 'reserved_GB': 75.83, 'host_total_GB': 2015.47, 'host_available_GB': 1682.16, 'host_used_GB': 333.31, 'host_free_GB': 388.11}
+[36m(MegatronTrainRayActor pid=1157041)[0m [2026-12-14 13:34:26] memory_utils.py:79 - [Rank 1] Memory-Usage after TrainRayActor.clear_memory: {'gpu': '1', 'total_GB': 95.08, 'free_GB': 50.48, 'used_GB': 44.6, 'allocated_GB': 41.38, 'reserved_GB': 41.49, 'host_total_GB': 2015.47, 'host_available_GB': 1682.16, 'host_used_GB': 333.31, 'host_free_GB': 388.11}
+[36m(ServingCluster pid=1152295)[0m [2026-12-14 13:34:28] health_monitor.py:81 - Pausing health monitor...
+[36m(VLLMEngine pid=1153337)[0m (EngineCore pid=1154160) INFO 12-14 13:34:28 [scheduler.py:2967] setting pause state to PAUSED_NEW
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40774 - "POST /pause?mode=abort&clear_cache=false HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:34:28 [api_router.py:39] Resetting prefix cache...
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:34:28] timer.py:24 - Timer update_weights start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:34:28] memory_utils.py:79 - [Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 95.08, 'free_GB': 31.52, 'used_GB': 63.56, 'allocated_GB': 53.45, 'reserved_GB': 59.62, 'host_total_GB': 2015.47, 'host_available_GB': 1680.29, 'host_used_GB': 335.18, 'host_free_GB': 386.23}
+[36m(VLLMEngine pid=1153337)[0m (EngineCore pid=1154160) INFO 12-14 13:34:28 [block_pool.py:865] Successfully reset prefix cache
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40776 - "POST /reset_prefix_cache?reset_running_requests=true&reset_external=true HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40790 - "POST /start_weight_update HTTP/1.1" 200 OK
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+Update weights:   0%|          | 0/16 [00:00<?, ?it/s]
+Update weights:  50%|█████     | 8/16 [00:00<00:00, 72.97it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40792 - "POST /update_weights HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) WARNING 12-14 13:34:28 [layerwise.py:266] RotaryEmbedding: Failed to load weights
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) WARNING 12-14 13:34:28 [layerwise.py:266] RotaryEmbedding: Failed to load weights
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) WARNING 12-14 13:34:28 [layerwise.py:266] ParallelLMHead: Failed to load weights
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) WARNING 12-14 13:34:28 [layerwise.py:266] ParallelLMHead: Failed to load weights
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40802 - "POST /finish_weight_update HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40818 - "POST /start_draft_weight_update HTTP/1.1" 200 OK
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+Update weights: 100%|██████████| 16/16 [00:00<00:00, 78.44it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40830 - "POST /update_weights HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) WARNING 12-14 13:34:28 [layerwise.py:266] Qwen3DSparkModel: Failed to load weights
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) WARNING 12-14 13:34:28 [layerwise.py:266] Qwen3DSparkModel: Failed to load weights
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) WARNING 12-14 13:34:28 [layerwise.py:266] RotaryEmbedding: Failed to load weights
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) WARNING 12-14 13:34:28 [layerwise.py:266] RotaryEmbedding: Failed to load weights
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) WARNING 12-14 13:34:28 [layerwise.py:266] VocabParallelEmbedding: Failed to load weights
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) WARNING 12-14 13:34:28 [layerwise.py:266] VocabParallelEmbedding: Failed to load weights
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40840 - "POST /finish_weight_update HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (EngineCore pid=1154160) INFO 12-14 13:34:28 [scheduler.py:2967] setting pause state to UNPAUSED
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40850 - "POST /resume HTTP/1.1" 200 OK
+[36m(MegatronTrainRayActor pid=1157041)[0m [2026-12-14 13:34:28] memory_utils.py:79 - [Rank 1] Memory-Usage after update_weights: {'gpu': '1', 'total_GB': 95.08, 'free_GB': 48.78, 'used_GB': 46.3, 'allocated_GB': 41.38, 'reserved_GB': 43.19, 'host_total_GB': 2015.47, 'host_available_GB': 1680.29, 'host_used_GB': 335.18, 'host_free_GB': 386.23}
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:34:28] timer.py:32 - Timer update_weights end (elapsed: 0.7s)
+[36m(ServingCluster pid=1152295)[0m [2026-12-14 13:34:28] health_monitor.py:90 - Resuming health monitor...
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:   0%|          | 0/256 [00:00<?, ?it/s]
+[36m(ServingCluster pid=1152295)[0m [2026-12-14 13:34:29] health_monitor.py:105 - Health monitor doing first wait after resume: 600.0s
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:34:30 [loggers.py:335] Engine 000: Avg prompt throughput: 77.2 tokens/s, Avg generation throughput: 509.6 tokens/s, Running: 32 reqs, Waiting: 224 reqs, GPU KV cache usage: 0.9%, Prefix cache hit rate: 81.8%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:34:30 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.66, Accepted throughput: 16.74 tokens/s, Drafted throughput: 43.97 tokens/s, Accepted: 3683 tokens, Drafted: 9674 tokens, Per-position acceptance rate: 0.808, 0.588, 0.438, 0.323, 0.221, 0.164, 0.123, Avg Draft acceptance rate: 38.1%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:34:40 [loggers.py:335] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 7077.9 tokens/s, Running: 32 reqs, Waiting: 224 reqs, GPU KV cache usage: 10.1%, Prefix cache hit rate: 81.8%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:34:40 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.83, Accepted throughput: 5232.41 tokens/s, Drafted throughput: 12921.87 tokens/s, Accepted: 52336 tokens, Drafted: 129248 tokens, Per-position acceptance rate: 0.768, 0.594, 0.455, 0.353, 0.277, 0.217, 0.170, Avg Draft acceptance rate: 40.5%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41124 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41138 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40872 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41134 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41070 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40898 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40920 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40966 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41002 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40882 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41006 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41036 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40974 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m [2026-12-14 13:34:49] vllm_rollout.py:806 - First rollout sample: ['<|im_start|>user\nSolve the following math problem step by step. The last line of your response should be of the form Answer: \\boxed{$Answer} where $Answer is the answer to the problem.\n\n在矩形 $A B C D$ 中, $A B=3, A D=4, P$为矩形 $A B C D$ 所在平面上一点，满足 $P A=2$ ， $P C=\\sqrt{21}$. 则 $\\overrightarrow{P B} \\cdot \\overrightarrow{P D}=$ $\\qquad$.\n\nRemember to put your answer on its own line after "Answer:".<|im_end|>\n<|im_start|>assistant\n<think>\nOkay, let\'s try to solve this problem. So, we have a rectangle ABCD where AB is 3 units and AD is 4 units. Point P is somewhere on the plane of the rectangle such that the distance from P to A is 2, and the distance from P to C is sqrt(21). We need to find the dot product of vectors PB and PD.\n\nFirst, I need to visualize the rectangle. Let me sketch it mentally. Let me denote the rectangle ABCD with AB = 3 and AD = 4. So, AB is the base, AD is the height. Let me assign coordinates to the rectangle to make it easier. Let me place point A at the origin (0, 0). Then, since AB is 3, point B would be at (3, 0). AD is 4, so point D is at (0, 4), and then point C, which is diagonally opposite to A, would be at (3, 4).\n\nSo coordinates:\n\nA: (0, 0)\n\nB: (3, 0)\n\nC: (3, 4)\n\nD: (0, 4)\n\nNow, point P is somewhere in the plane. We know PA = 2 and PC = sqrt(21). We need to find the dot product of vectors PB and PD.\n\nFirst, let me recall that vectors can be found by subtracting coordinates. So, vector PB is from P to B, which would be (B - P). Similarly, vector PD is (D - P). The dot product is then (B - P) · (D - P).\n\nAlternatively, maybe it\'s easier to use coordinates. Let me denote the coordinates of P as (x, y). Then, vector PB would be (3 - x, 0 - y), and vector PD is (0 - x, 4 - y). Then the dot product is (3 - x)(-x) + (0 - y)(4 - y).\n\nWait, let me verify:\n\nVector PB is from P to B: coordinates of B minus coordinates of P. So yes, (3 - x, 0 - y). Similarly, PD is from P to D: (0 - x, 4 - y). So the dot product is (3 - x)(-x) + (-y)(4 - y). Let me compute that:\n\n(3 - x)(-x) = -3x + x²\n\n(-y)(4 - y) = -4y + y²\n\nSo total dot product is x² - 3x + y² - 4y. So, PB · PD = x² + y² - 3x - 4y.\n\nBut we need to find this value. However, we don\'t know x and y directly. But we do know PA = 2 and PC = sqrt(21).\n\nPA is the distance from P to A (0,0). So PA² = x² + y² = 4.\n\nSimilarly, PC is the distance from P to C (3,4). So PC² = (x - 3)^2 + (y - 4)^2 = 21.\n\nSo we have two equations:\n\n1) x² + y² = 4\n\n2) (x - 3)^2 + (y - 4)^2 = 21\n\nLet me expand equation 2:\n\n(x² - 6x + 9) + (y² - 8y + 16) = 21\n\nWhich simplifies to x² + y² - 6x - 8y + 25 = 21\n\nBut from equation 1, x² + y² = 4, so substitute that into the above equation:\n\n4 - 6x - 8y + 25 = 21\n\nSo, 29 - 6x - 8y = 21\n\nSubtract 21 from both sides:\n\n8 - 6x - 8y = 0\n\nSimplify:\n\n-6x -8y = -8\n\nDivide both sides by -2:\n\n3x + 4y = 4\n\nSo now we have 3x + 4y = 4. Let me note that.\n\nNow, our goal is to find PB · PD = x² + y² - 3x - 4y. From equation 1, x² + y² = 4. So substituting that in:\n\nPB · PD = 4 - 3x -4y.\n\nBut from the equation above, 3x + 4y = 4. So, substituting:\n\nPB · PD = 4 - (3x + 4y) = 4 - 4 = 0?\n\nWait, so that would mean the dot product is zero? That seems possible, but let me check my steps again.\n\nFirst, PA² is x² + y² = 4. Correct.\n\nPC²: (x - 3)^2 + (y - 4)^2 = 21. Expanded to x² - 6x + 9 + y² - 8y + 16 = 21. So x² + y² -6x -8y + 25 = 21. Then since x² + y² = 4, substitute: 4 -6x -8y +25 = 21. 29 -6x -8y =21. Then 8 -6x -8y =0 => 6x +8y =8. Simplify by dividing by 2: 3x +4y =4. Correct.\n\nThen PB · PD is x² + y² -3x -4y. Which is 4 -3x -4y. Since 3x +4y=4, then -3x -4y = - (3x +4y) = -4. So 4 -4 = 0. Therefore, the answer is 0? That seems surprising, but maybe it\'s correct.\n\nWait, let me think again. If PB · PD = 0, then vectors PB and PD are perpendicular. Is that possible?\n\nAlternatively, maybe I have made an error in the expression of the dot product. Let me re-derive that.\n\nVector PB is from P to B, which is (B - P) = (3 - x, 0 - y). Vector PD is from P to D, which is (D - P) = (0 - x, 4 - y). Then their dot product is:\n\n(3 - x)(-x) + (-y)(4 - y). Let\'s compute that again:\n\nFirst term: (3 - x)(-x) = -3x + x²\n\nSecond term: (-y)(4 - y) = -4y + y²\n\nSo total is x² - 3x + y² -4y. Which is equal to (x² + y²) -3x -4y. Since x² + y² is 4, so 4 -3x -4y. Which is 4 - (3x +4y). But since 3x +4y =4, then 4 -4 =0. Therefore, the answer is 0. So that\'s the result.\n\nBut let me check if there are any possible mistakes here. For example, is there a possibility that the equations could have no solution? Let me check if 3x +4y =4 and x² + y²=4 can be satisfied.\n\nLet me solve these two equations. Let\'s take 3x +4y =4. Let me express x in terms of y. 3x =4 -4y, so x=(4 -4y)/3.\n\nThen substitute into x² + y² =4:\n\n[(4 -4y)/3]^2 + y² =4\n\nCompute [(16 -32y +16y²)/9] + y² =4\n\nMultiply through by 9 to eliminate denominators:\n\n16 -32y +16y² +9y² = 36\n\nCombine like terms:\n\n16 -32y +25y² = 36\n\nSubtract 36:\n\n25y² -32y -20 =0\n\nSo quadratic equation: 25y² -32y -20 =0.\n\nLet me compute discriminant D= (32)^2 -4*25*(-20)= 1024 + 2000=3024.\n\nsqrt(3024). Let me compute that. 3024 divided by 16 is 189. sqrt(16*189)=4*sqrt(189). 189=9*21, so sqrt(9*21)=3*sqrt(21). Therefore sqrt(3024)=4*3*sqrt(21)=12sqrt(21). So solutions:\n\ny=[32 ±12sqrt(21)]/(2*25)= [32 ±12sqrt(21)]/50 = [16 ±6sqrt(21)]/25.\n\nSo real solutions exist, so there are points P that satisfy the given conditions. Therefore, the calculation is correct. Therefore, the dot product is 0.\n\nWait, but maybe I should check with coordinates. Let me take one of the solutions and compute.\n\nLet me take y = [16 +6√21]/25. Then x=(4 -4y)/3.\n\nBut that\'s complicated. Alternatively, maybe choose a specific example. Suppose that the answer is 0. But maybe there\'s an alternative approach.\n\nAlternatively, using coordinate system, maybe using geometry. Let me think. Since ABCD is rectangle, coordinates are set as above.\n\nAlternatively, since we have PA=2 and PC=√21. Maybe using coordinates is the way to go. But according to the previous calculation, the answer is zero.\n\nBut let me think again. Suppose that the answer is zero. Is there another way to confirm?\n\nAlternatively, let me think about vectors. Maybe using coordinate-free approach.\n\nBut maybe not. Alternatively, using complex numbers? Not sure. Alternatively, consider that PB · PD = 0. So perhaps the vectors PB and PD are perpendicular. Is there a geometric reason for that?\n\nAlternatively, maybe using midpoints or something. Let me think.\n\nBut since the algebra seems to check out, and the equations have solutions, then the answer is zero.\n\nAlternatively, maybe I made a mistake in the sign of the dot product. Let me check again.\n\nVector PB is B - P, vector PD is D - P. The dot product is (B - P) · (D - P).\n\nAlternatively, expanding that, it\'s B · D - B · P - D · P + P · P.\n\nBut in coordinates, since B is (3,0), D is (0,4), so B · D = 3*0 + 0*4 = 0. So then the dot product is 0 - B · P - D · P + |P|².\n\nBut B · P is (3,0)·(x,y)=3x + 0*y=3x. Similarly D · P is (0,4)·(x,y)=0*x +4y=4y. So the dot product is 0 -3x -4y + x² + y². Which is same as x² + y² -3x -4y, same as before. And since x² + y²=4, then 4 -3x -4y. Which equals 4 - (3x +4y)=4 -4=0. So same result. Therefore, it\'s 0.\n\nTherefore, the answer should be 0.\n\n**Final Answer**\nAnswer: \\boxed{0}\n</think>\n\nWe are given a rectangle $ABCD$ with side lengths $AB = 3$ and $AD = 4$. We are also given a point $P$ in the plane such that $PA = 2$ and $PC = \\sqrt{21}$, and we are to find the dot product $\\vec{PB} \\cdot \\vec{PD}$.\n\n---\n\n### Step 1: Assign Coordinates to the Rectangle\n\nPlace the rectangle in the coordinate plane with:\n- $A = (0, 0)$\n- $B = (3, 0)$\n- $D = (0, 4)$\n- $C = (3, 4)$\n\nLet the coordinates of point $P$ be $(x, y)$.\n\n---\n\n### Step 2: Use Given Distances to Set Up Equations\n\nFrom $PA = 2$:\n$$\nx^2 + y^2 = 4 \\quad \\text{(Equation 1)}\n$$\n\nFrom $PC = \\sqrt{21}$:\n$$\n(x - 3)^2 + (y - 4)^2 = 21 \\quad \\text{(Equation 2)}\n$$\n\nExpand Equation 2:\n$$\nx^2 - 6x + 9 + y^2 - 8y + 16 = 21\n\\Rightarrow x^2 + y^2 - 6x - 8y + 25 = 21\n$$\n\nSubstitute $x^2 + y^2 = 4$ from Equation 1:\n$$\n4 - 6x - 8y + 25 = 21 \\Rightarrow 29 - 6x - 8y = 21\n\\Rightarrow 6x + 8y = 8\n\\Rightarrow 3x + 4y = 4 \\quad \\text{(Equation 3)}\n$$\n\n---\n\n### Step 3: Compute the Desired Dot Product\n\nWe are to find:\n$$\n\\vec{PB} \\cdot \\vec{PD}\n$$\n\nThe coordinates of the vectors are:\n- $\\vec{PB} = (3 - x, -y)$\n- $\\vec{PD} = (-x, 4 - y)$\n\nSo:\n$$\n\\vec{PB} \\cdot \\vec{PD} = (3 - x)(-x) + (-y)(4 - y)\n= -3x + x^2 - 4y + y^2\n= x^2 + y^2 - 3x - 4y\n$$\n\nFrom Equation 1, $x^2 + y^2 = 4$, so:\n$$\n\\vec{PB} \\cdot \\vec{PD} = 4 - 3x - 4y\n$$\n\nFrom Equation 3, $3x + 4y = 4$, so:\n$$\n-3x - 4y = -4\n\\Rightarrow \\vec{PB} \\cdot \\vec{PD} = 4 - 4 = 0\n$$\n\n---\n\n### Final Answer\n\n$$\n\\boxed{0}\n$$<|im_end|>'], label: 0, reward: 1
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:   3%|▎         | 8/256 [00:20<10:40,  2.58s/it]
+[36m(MegatronTrainRayActor pid=1157041)[0m [2026-12-14 13:34:25] memory_utils.py:79 - [Rank 1] Memory-Usage before TrainRayActor.clear_memory: {'gpu': '1', 'total_GB': 95.08, 'free_GB': 29.53, 'used_GB': 65.54, 'allocated_GB': 41.38, 'reserved_GB': 62.44, 'host_total_GB': 2015.47, 'host_available_GB': 1682.16, 'host_used_GB': 333.31, 'host_free_GB': 388.11}
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:34:26] memory_utils.py:79 - [Rank 0] Memory-Usage after TrainRayActor.clear_memory: {'gpu': '0', 'total_GB': 95.08, 'free_GB': 31.52, 'used_GB': 63.56, 'allocated_GB': 53.45, 'reserved_GB': 59.62, 'host_total_GB': 2015.47, 'host_available_GB': 1682.16, 'host_used_GB': 333.31, 'host_free_GB': 388.11}
+[36m(MegatronTrainRayActor pid=1157041)[0m [2026-12-14 13:34:28] memory_utils.py:79 - [Rank 1] Memory-Usage before update_weights: {'gpu': '1', 'total_GB': 95.08, 'free_GB': 50.48, 'used_GB': 44.6, 'allocated_GB': 41.38, 'reserved_GB': 41.49, 'host_total_GB': 2015.47, 'host_available_GB': 1680.29, 'host_used_GB': 335.18, 'host_free_GB': 386.23}
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 13:34:28] memory_utils.py:79 - [Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 95.08, 'free_GB': 24.59, 'used_GB': 70.49, 'allocated_GB': 53.45, 'reserved_GB': 66.55, 'host_total_GB': 2015.47, 'host_available_GB': 1682.16, 'host_used_GB': 333.31, 'host_free_GB': 388.1}
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41060 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:34:50 [loggers.py:335] Engine 000: Avg prompt throughput: 35.0 tokens/s, Avg generation throughput: 5856.0 tokens/s, Running: 32 reqs, Waiting: 210 reqs, GPU KV cache usage: 10.5%, Prefix cache hit rate: 80.7%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 13:34:50 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.72, Accepted throughput: 4285.12 tokens/s, Drafted throughput: 11020.30 tokens/s, Accepted: 42864 tokens, Drafted: 110236 tokens, Per-position acceptance rate: 0.747, 0.561, 0.430, 0.336, 0.267, 0.212, 0.168, Avg Draft acceptance rate: 38.9%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41018 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41054 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41086 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41038 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40908 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41024 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40930 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40976 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41102 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40864 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:41068 - "POST /inference/v1/generate HT
