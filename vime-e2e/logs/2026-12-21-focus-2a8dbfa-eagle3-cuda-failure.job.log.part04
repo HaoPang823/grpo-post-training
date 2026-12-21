@@ -1,0 +1,386 @@
+36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /ping, Methods: GET
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /ping, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /invocations, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /reset_prefix_cache, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /reset_mm_cache, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /reset_encoder_cache, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /collective_rpc, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /server_info, Methods: GET
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /sleep, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /release_kv_cache_memory, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /wake_up, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /is_sleeping, Methods: GET
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /pause, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /resume, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /abort_requests, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /is_paused, Methods: GET
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /init_weight_transfer_engine, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /shutdown_weight_transfer_engine, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /start_weight_update, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /start_draft_weight_update, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /update_weights, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /finish_weight_update, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /update_weight_version, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /weight_info, Methods: GET
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /weight_checker, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /get_world_size, Methods: GET
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /v1/chat/completions, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /v1/chat/completions/batch, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /v1/responses, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /v1/responses/{response_id}, Methods: GET
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /v1/responses/{response_id}/cancel, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /v1/completions, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /v1/messages, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /v1/messages/count_tokens, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /generative_scoring, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /scale_elastic_ep, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /is_scaling_elastic_ep, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /v1/chat/completions/render, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /v1/messages/render, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /v1/completions/render, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /v1/responses/render, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /v1/chat/completions/derender, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /v1/completions/derender, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /inference/v1/generate, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /inference/v1/abort_requests, Methods: POST
+[36m(VLLMEngine pid=48000)[0m INFO:     Application startup complete.
+[36m(ServingCluster pid=46743)[0m [2m2026-12-21 10:52:21[0m [32m INFO[0m [2mvllm_router_rs::routers::http::router[0m[2m:[0m [2msrc/routers/http/router.rs[0m[2m:[0m[2m1097:[0m Added worker: http://10.200.0.2:15000
+[36m(ServingCluster pid=46743)[0m [2m2026-12-21 10:52:21[0m [32m INFO[0m [2mvllm_router_rs::policies::registry[0m[2m:[0m [2msrc/policies/registry.rs[0m[2m:[0m[2m83:[0m Assigning policy cache_aware to new model unknown
+[36m(ServingCluster pid=46743)[0m [2m2026-12-21 10:52:21[0m [32m INFO[0m [2mvllm_router_rs::policies::cache_aware[0m[2m:[0m [2msrc/policies/cache_aware.rs[0m[2m:[0m[2m423:[0m Initializing workers for cache-aware policy: http://10.200.0.2:15000
+[36m(ServingCluster pid=46743)[0m [2m2026-12-21 10:52:21[0m [32m INFO[0m [2mvllm_router_rs::policies::cache_aware[0m[2m:[0m [2msrc/policies/cache_aware.rs[0m[2m:[0m[2m442:[0m Creating tree for model key: 'default' with 1 workers
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) WARNING 12-21 10:52:21 [input_processor.py:401] Passing raw prompts to InputProcessor is deprecated and will be removed in the future. You should instead pass the outputs of Renderer.render_cmpl() or Renderer.render_chat().
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:36276 - "GET /health_generate HTTP/1.1" 200 OK
+[36m(ServingCluster pid=46743)[0m [2026-12-21 10:52:21] health_monitor.py:53 - Starting RolloutHealthMonitor...
+[36m(ServingCluster pid=46743)[0m [2026-12-21 10:52:21] health_monitor.py:63 - RolloutHealthMonitor started (in paused state).
+[36m(RolloutManager pid=52760)[0m W1221 10:52:25.807000 52760 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(RolloutManager pid=52760)[0m W1221 10:52:25.808000 52760 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(RolloutManager pid=52760)[0m W1221 10:52:25.808000 52760 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(RolloutManager pid=52760)[0m W1221 10:52:25.809000 52760 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(RolloutManager pid=52760)[0m W1221 10:52:25.809000 52760 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(RolloutManager pid=52760)[0m W1221 10:52:25.809000 52760 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(RolloutManager pid=52760)[0m W1221 10:52:25.810000 52760 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(RolloutManager pid=52760)[0m W1221 10:52:25.810000 52760 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(RolloutManager pid=52760)[0m W1221 10:52:25.810000 52760 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(RolloutManager pid=52760)[0m W1221 10:52:25.811000 52760 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(RolloutManager pid=52760)[0m W1221 10:52:25.811000 52760 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(RolloutManager pid=52760)[0m W1221 10:52:25.811000 52760 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(RolloutManager pid=52760)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+[36m(RolloutManager pid=52760)[0m   warnings.warn(
+[36m(RolloutManager pid=52760)[0m W1221 10:52:28.954000 52760 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[36m(RolloutManager pid=52760)[0m W1221 10:52:28.954000 52760 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(RolloutManager pid=52760)[0m W1221 10:52:28.955000 52760 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:30 [loggers.py:335] Engine 000: Avg prompt throughput: 0.1 tokens/s, Avg generation throughput: 0.1 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 0.0%
+[36m(RolloutManager pid=52760)[0m [2026-12-21 10:52:34] rollout.py:133 - import vime.rollout.vllm_rollout.generate_rollout as generate_rollout function.
+[36m(RolloutManager pid=52760)[0m [2026-12-21 10:52:34] rollout.py:134 - import vime.rollout.vllm_rollout.generate_rollout as eval_generate_rollout function.
+[2026-12-21 10:52:34] placement_group.py:373 - Created serving session rollout:670ca9431a4165086552afabcf9a50773433f908cd2e0bd3ed705617ade3275b
+[36m(pid=53185)[0m W1221 10:52:37.818000 53185 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(pid=53185)[0m W1221 10:52:37.819000 53185 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(pid=53185)[0m W1221 10:52:37.819000 53185 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(pid=53185)[0m W1221 10:52:37.820000 53185 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(pid=53185)[0m W1221 10:52:37.820000 53185 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(pid=53185)[0m W1221 10:52:37.820000 53185 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(pid=53185)[0m W1221 10:52:37.821000 53185 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(pid=53185)[0m W1221 10:52:37.821000 53185 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(pid=53185)[0m W1221 10:52:37.821000 53185 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(pid=53185)[0m W1221 10:52:37.821000 53185 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(pid=53185)[0m W1221 10:52:37.821000 53185 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(pid=53185)[0m W1221 10:52:37.821000 53185 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(pid=53185)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+[36m(pid=53185)[0m   warnings.warn(
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:40 [loggers.py:335] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 0.0%
+[36m(pid=53185)[0m /root/Megatron-LM/megatron/core/models/mimo/config/base_configs.py:12: UserWarning: MimoModelConfig is experimental and still under active development. The API may change without notice in future releases.
+[36m(pid=53185)[0m   class MimoModelConfig:
+[36m(pid=53185)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+[36m(pid=53185)[0m   warnings.warn(
+[36m(pid=53185)[0m W1221 10:52:48.808000 53185 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[36m(pid=53185)[0m W1221 10:52:48.809000 53185 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(pid=53185)[0m W1221 10:52:48.810000 53185 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(pid=53185)[0m INFO:vllm.utils.import_utils:deepep_v2 backend will not be available: The installed DeepEP predates v2 (no ElasticBuffer). See tools/ep_kernels/README.md.
+[36m(pid=53185)[0m /usr/local/lib/python3.12/dist-packages/modelopt/torch/__init__.py:55: UserWarning: transformers 5.20.2 is not tested with current version of modelopt and may cause issues. Please install recommended version with `pip install -U nvidia-modelopt[hf]` if working with HF models.
+[36m(pid=53185)[0m   _warnings.warn(
+[36m(RolloutManager pid=52760)[0m /root/Megatron-LM/megatron/core/models/mimo/config/base_configs.py:12: UserWarning: MimoModelConfig is experimental and still under active development. The API may change without notice in future releases.
+[36m(RolloutManager pid=52760)[0m   class MimoModelConfig:
+[36m(pid=53185)[0m LANG_RL Log directory: None
+[36m(pid=53657)[0m W1221 10:52:55.179000 53657 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(pid=53657)[0m W1221 10:52:55.181000 53657 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(pid=53657)[0m W1221 10:52:55.182000 53657 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(pid=53657)[0m W1221 10:52:55.183000 53657 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(pid=53657)[0m W1221 10:52:55.183000 53657 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead[32m [repeated 4x across cluster] (Ray deduplicates logs by default. Set RAY_DEDUP_LOGS=0 to disable log deduplication, or see https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#log-deduplication for more options.)[0m
+[36m(pid=53657)[0m W1221 10:52:55.183000 53657 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead[32m [repeated 4x across cluster][0m
+[36m(pid=53657)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+[36m(pid=53657)[0m   warnings.warn(
+[36m(RolloutManager pid=52760)[0m [2026-12-21 10:52:59] import_utils.py:508 - deepep_v2 backend will not be available: The installed DeepEP predates v2 (no ElasticBuffer). See tools/ep_kernels/README.md.
+[36m(RolloutManager pid=52760)[0m LANG_RL Log directory: None
+[36m(RolloutManager pid=52760)[0m /usr/local/lib/python3.12/dist-packages/modelopt/torch/__init__.py:55: UserWarning: transformers 5.20.2 is not tested with current version of modelopt and may cause issues. Please install recommended version with `pip install -U nvidia-modelopt[hf]` if working with HF models.
+[36m(RolloutManager pid=52760)[0m   _warnings.warn(
+[36m(ServingCluster pid=46743)[0m /root/Megatron-LM/megatron/core/models/mimo/config/base_configs.py:12: UserWarning: MimoModelConfig is experimental and still under active development. The API may change without notice in future releases.
+[36m(ServingCluster pid=46743)[0m   class MimoModelConfig:
+[36m(pid=53656)[0m W1221 10:52:56.338000 53656 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead[32m [repeated 8x across cluster][0m
+[36m(pid=53656)[0m W1221 10:52:56.338000 53656 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead[32m [repeated 8x across cluster][0m
+[36m(pid=53656)[0m W1221 10:52:56.338000 53656 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead[32m [repeated 8x across cluster][0m
+[36m(RolloutManager pid=52760)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.[32m [repeated 3x across cluster][0m
+[36m(RolloutManager pid=52760)[0m   warnings.warn([32m [repeated 3x across cluster][0m
+[36m(pid=53655)[0m /root/Megatron-LM/megatron/core/models/mimo/config/base_configs.py:12: UserWarning: MimoModelConfig is experimental and still under active development. The API may change without notice in future releases.[32m [repeated 3x across cluster][0m
+[36m(pid=53655)[0m   class MimoModelConfig:[32m [repeated 3x across cluster][0m
+[36m(pid=53657)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.[32m [repeated 2x across cluster][0m
+[36m(pid=53657)[0m   warnings.warn([32m [repeated 2x across cluster][0m
+[36m(pid=53657)[0m W1221 10:53:07.272000 53657 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[36m(pid=53657)[0m W1221 10:53:07.272000 53657 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(pid=53657)[0m W1221 10:53:07.273000 53657 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(ServingCluster pid=46743)[0m [2026-12-21 10:53:08] import_utils.py:508 - deepep_v2 backend will not be available: The installed DeepEP predates v2 (no ElasticBuffer). See tools/ep_kernels/README.md.
+[36m(ServingCluster pid=46743)[0m /usr/local/lib/python3.12/dist-packages/modelopt/torch/__init__.py:55: UserWarning: transformers 5.20.2 is not tested with current version of modelopt and may cause issues. Please install recommended version with `pip install -U nvidia-modelopt[hf]` if working with HF models.
+[36m(ServingCluster pid=46743)[0m   _warnings.warn(
+[36m(ServingCluster pid=46743)[0m LANG_RL Log directory: None
+[36m(pid=53657)[0m INFO:vllm.utils.import_utils:deepep_v2 backend will not be available: The installed DeepEP predates v2 (no ElasticBuffer). See tools/ep_kernels/README.md.
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:53:11] train_actor.py:89 - Set NUMA affinity for GPU 0
+[36m(MegatronTrainRayActor pid=53185)[0m /root/Megatron-LM/megatron/training/argument_utils.py:874: UserWarning: 
+[36m(MegatronTrainRayActor pid=53185)[0m         It is recommended to use a ModelConfig (e.g. megatron.training.models.HybridModelConfig) instead
+[36m(MegatronTrainRayActor pid=53185)[0m         of a model builder/model provider function pointer.
+[36m(MegatronTrainRayActor pid=53185)[0m         
+[36m(MegatronTrainRayActor pid=53185)[0m   warnings.warn(msg)
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:53:11] initialize.py:83 - > setting random seeds to 1234 ...
+[36m(MegatronTrainRayActor pid=53655)[0m         
+[36m(MegatronTrainRayActor pid=53657)[0m         
+[36m(MegatronTrainRayActor pid=53656)[0m         
+[36m(MegatronTrainRayActor pid=53185)[0m [transformers] The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.
+[36m(pid=53655)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.[32m [repeated 2x across cluster][0m
+[36m(pid=53655)[0m   warnings.warn([32m [repeated 2x across cluster][0m
+[36m(pid=53655)[0m W1221 10:53:08.024000 53655 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead[32m [repeated 2x across cluster][0m
+[36m(pid=53655)[0m W1221 10:53:08.025000 53655 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead[32m [repeated 2x across cluster][0m
+[36m(pid=53655)[0m W1221 10:53:08.025000 53655 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead[32m [repeated 2x across cluster][0m
+[36m(pid=53655)[0m /usr/local/lib/python3.12/dist-packages/modelopt/torch/__init__.py:55: UserWarning: transformers 5.20.2 is not tested with current version of modelopt and may cause issues. Please install recommended version with `pip install -U nvidia-modelopt[hf]` if working with HF models.[32m [repeated 3x across cluster][0m
+[36m(pid=53655)[0m   _warnings.warn([32m [repeated 3x across cluster][0m
+[36m(MegatronTrainRayActor pid=53656)[0m [2026-12-21 10:53:11] train_actor.py:89 - Set NUMA affinity for GPU 2[32m [repeated 3x across cluster][0m
+[36m(MegatronTrainRayActor pid=53656)[0m /root/Megatron-LM/megatron/training/argument_utils.py:874: UserWarning: [32m [repeated 3x across cluster][0m
+[36m(MegatronTrainRayActor pid=53656)[0m         It is recommended to use a ModelConfig (e.g. megatron.training.models.HybridModelConfig) instead[32m [repeated 3x across cluster][0m
+[36m(MegatronTrainRayActor pid=53656)[0m         of a model builder/model provider function pointer.[32m [repeated 3x across cluster][0m
+[36m(MegatronTrainRayActor pid=53656)[0m   warnings.warn(msg)[32m [repeated 3x across cluster][0m
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:53:17] _rank_utils.py:127 - GPTModel IS DEPRECATED. GPTModel is only accepting critical bug fixes, no new features. Please reference the migration guide `docs/user-guide/hybrid-model-migration.md` for details on how to use `HybridModel`
+[36m(MegatronTrainRayActor pid=53655)[0m  > number of parameters on (tensor, gtp_weight_remat, pipeline) model parallel rank (3, 0, 0): 1005846016
+[36m(pid=53655)[0m LANG_RL Log directory: None[32m [repeated 3x across cluster][0m
+[36m(pid=53655)[0m INFO:vllm.utils.import_utils:deepep_v2 backend will not be available: The installed DeepEP predates v2 (no ElasticBuffer). See tools/ep_kernels/README.md.[32m [repeated 2x across cluster][0m
+[36m(MegatronTrainRayActor pid=53655)[0m [2026-12-21 10:53:29] checkpoint.py:207 - Load checkpoint from HuggingFace model into Megatron (path=/workspace/work/e2e_focus/models/Qwen3-4B)
+[36m(MegatronTrainRayActor pid=53655)[0m [transformers] The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.[32m [repeated 4x across cluster][0m
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:53:34] actor.py:25 - Initializing external Draft trainer on Actor rank 0 device
+[36m(MegatronTrainRayActor pid=53656)[0m [2026-12-21 10:53:29] checkpoint.py:207 - Load checkpoint from HuggingFace model into Megatron (path=/workspace/work/e2e_focus/models/Qwen3-4B)[32m [repeated 3x across cluster][0m
+[36m(MegatronTrainRayActor pid=53656)[0m [transformers] The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.[32m [repeated 3x across cluster][0m
+[36m(MegatronTrainRayActor pid=53185)[0m 2026-12-21 10:53:39.102 | INFO     | speculators.utils.loading:_resolve_file:163 - Loading from local directory: /workspace/work/e2e_focus/models/Qwen3-4B
+[36m(MegatronTrainRayActor pid=53185)[0m 2026-12-21 10:53:39.103 | WARNING  | speculators.utils.loading:load_model_layers:131 - Tensor 'lm_head.weight' not found in weight_map.
+[36m(MegatronTrainRayActor pid=53185)[0m 2026-12-21 10:53:39.103 | INFO     | speculators.utils.loading:_resolve_file:163 - Loading from local directory: /workspace/work/e2e_focus/models/Qwen3-4B
+[36m(MegatronTrainRayActor pid=53185)[0m 2026-12-21 10:53:39.103 | INFO     | speculators.utils.loading:_resolve_file:163 - Loading from local directory: /workspace/work/e2e_focus/models/Qwen3-4B
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:53:41] timer.py:24 - Timer train_wait start
+[36m(ServingCluster pid=46743)[0m [2026-12-21 10:53:41] health_monitor.py:85 - Pausing health monitor...
+[36m(RolloutManager pid=52760)[0m [2026-12-21 10:53:41] data_source.py:181 - Checkpoint /workspace/work/e2e_focus/models/Qwen3-4B/rollout/global_dataset_state_dict_-1.pt does not exist.
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:53:41] timer.py:24 - Timer update_weights start
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:53:41] factory.py:206 - Creating weight transfer trainer engine: NCCLTrainerWeightTransferEngine
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:53:41] pynccl.py:148 - vLLM is using nccl==2.30.7
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:37854 - "POST /init_weight_transfer_engine HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=48000)[0m (EngineCore pid=49016) INFO 12-21 10:53:42 [scheduler.py:2967] setting pause state to PAUSED_NEW
+[36m(MegatronTrainRayActor pid=53656)[0m  > number of parameters on (tensor, gtp_weight_remat, pipeline) model parallel rank (2, 0, 0): 1005846016[32m [repeated 3x across cluster][0m
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:53:42] memory_utils.py:79 - [Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 95.08, 'free_GB': 84.32, 'used_GB': 10.75, 'allocated_GB': 7.31, 'reserved_GB': 8.27, 'host_total_GB': 2015.47, 'host_available_GB': 1908.74, 'host_used_GB': 106.74, 'host_free_GB': 422.77}
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:37858 - "POST /pause?mode=abort&clear_cache=false HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:53:42 [api_router.py:39] Resetting prefix cache...
+[36m(VLLMEngine pid=48000)[0m (EngineCore pid=49016) INFO 12-21 10:53:42 [block_pool.py:865] Successfully reset prefix cache
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:37862 - "POST /reset_prefix_cache?reset_running_requests=true&reset_external=true HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:37876 - "POST /start_weight_update HTTP/1.1" 200 OK
+[36m(MegatronTrainRayActor pid=53185)[0m 
+Update weights:   0%|          | 0/16 [00:00<?, ?it/s]
+[36m(MegatronTrainRayActor pid=53185)[0m 
+Update weights:   6%|▋         | 1/16 [00:00<00:05,  2.53it/s]
+[36m(MegatronTrainRayActor pid=53185)[0m 
+Update weights:  75%|███████▌  | 12/16 [00:00<00:00, 30.77it/s]
+[36m(ServingCluster pid=46743)[0m [2026-12-21 10:53:42] health_monitor.py:94 - Resuming health monitor...
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:37884 - "POST /update_weights HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) WARNING 12-21 10:53:42 [layerwise.py:266] RotaryEmbedding: Failed to load weights
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) WARNING 12-21 10:53:42 [layerwise.py:266] RotaryEmbedding: Failed to load weights
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) WARNING 12-21 10:53:42 [layerwise.py:266] RotaryEmbedding: Failed to load weights
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) WARNING 12-21 10:53:42 [layerwise.py:266] RotaryEmbedding: Failed to load weights
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) WARNING 12-21 10:53:42 [layerwise.py:266] ParallelLMHead: Failed to load weights
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) WARNING 12-21 10:53:42 [layerwise.py:266] ParallelLMHead: Failed to load weights
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) WARNING 12-21 10:53:42 [layerwise.py:266] ParallelLMHead: Failed to load weights
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) WARNING 12-21 10:53:42 [layerwise.py:266] ParallelLMHead: Failed to load weights
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:37896 - "POST /finish_weight_update HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=48000)[0m (EngineCore pid=49016) INFO 12-21 10:53:42 [scheduler.py:2967] setting pause state to UNPAUSED
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:37900 - "POST /resume HTTP/1.1" 200 OK
+[36m(MegatronTrainRayActor pid=53185)[0m 
+Update weights: 100%|██████████| 16/16 [00:00<00:00, 30.00it/s]
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:53:42] memory_utils.py:79 - [Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 95.08, 'free_GB': 75.43, 'used_GB': 19.64, 'allocated_GB': 7.31, 'reserved_GB': 16.26, 'host_total_GB': 2015.47, 'host_available_GB': 1908.55, 'host_used_GB': 106.92, 'host_free_GB': 422.59}
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:53:42] timer.py:32 - Timer update_weights end (elapsed: 1.3s)
+[36m(ServingCluster pid=46743)[0m [2026-12-21 10:53:43] health_monitor.py:109 - Health monitor doing first wait after resume: 600.0s
+[36m(RolloutManager pid=52760)[0m 
+Rollout generation:   0%|          | 0/16 [00:00<?, ?it/s]
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:38044 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:37916 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:37994 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:38000 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:38014 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:37988 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:38020 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=52760)[0m [2026-12-21 10:53:49] vllm_rollout.py:903 - First rollout sample: ['<|im_start|>user\nSolve the following math problem step by step. The last line of your response should be of the form Answer: \\boxed{$Answer} where $Answer is the answer to the problem.\n\nLet $a_1,a_2,\\ldots$ be an infinite sequence of integers such that $a_i$ divides $a_{i+1}$ for all $i\\geq 1$, and let $b_i$ be the remainder when $a_i$ is divided by $210$.  What is the maximal number of distinct terms in the sequence $b_1,b_2,\\ldots$?\n\nRemember to put your answer on its own line after "Answer:".<|im_end|>\n<|im_start|>assistant\n<think>\nOkay, so I need to figure out the maximum number of distinct terms possible in the sequence $ b_1, b_2, \\ldots $, where each $ b_i $ is the remainder when $ a_i $ is divided by 210. The original sequence $ a_1, a_2, \\ldots $ is such that each term divides the next one, so $ a_i \\mid a_{i+1} $ for all $ i \\geq 1 $.\n\nFirst, let me recall that when you have a division with remainder, the remainder $ b_i $ is between 0 and 209 inclusive. But since the problem says the sequence is of integers, and the remainders can be from 0 to 209, but we need the maximum number of distinct terms in $ b_i $. However, since each $ a_i $ divides $ a_{i+1} $, the sequence $ a_i $ is non-decreasing in terms of divisibility. But the remainders when divided by 210 can vary, but they have to satisfy certain conditions because of the divisibility.\n\nSo, the key here is to understand how the sequence $ a_i $ can be structured so that when you take their remainders modulo 210, you get as many distinct terms as possible.\n\nLet me think about the properties of the sequence $ a_i $. Since each term divides the next, we can represent the sequence as multiples of each other. So, $ a_1 $ divides $ a_2 $, which divides $ a_3 $, and so on. Therefore, each term is a multiple of the previous term. Therefore, the sequence $ a_i $ is such that each term is a multiple of the previous term. Therefore, the sequence can be written as $ a_1, a_1 \\cdot k_1, a_1 \\cdot k_1 \\cdot k_2, \\ldots $, where each $ k_i $ is a positive integer.\n\nBut since we are taking remainders modulo 210, the sequence $ b_i $ must be such that each $ b_i = a_i \\mod 210 $. Now, since $ a_i $ divides $ a_{i+1} $, we have that $ a_{i+1} = a_i \\cdot k_i $ for some integer $ k_i \\geq 1 $. Therefore, when we take modulo 210, $ b_{i+1} = (a_i \\cdot k_i) \\mod 210 $.\n\nBut since $ b_i = a_i \\mod 210 $, then $ a_i = 210 \\cdot m_i + b_i $ for some integer $ m_i $. Therefore, $ a_{i+1} = a_i \\cdot k_i = (210 \\cdot m_i + b_i) \\cdot k_i $. Then, modulo 210, this becomes $ (210 \\cdot m_i \\cdot k_i + b_i \\cdot k_i) \\mod 210 = (b_i \\cdot k_i) \\mod 210 $. Therefore, $ b_{i+1} = (b_i \\cdot k_i) \\mod 210 $.\n\nTherefore, the sequence $ b_i $ satisfies that each term is the previous term multiplied by some integer $ k_i $, modulo 210. Therefore, the sequence $ b_i $ is determined by starting with some $ b_1 $, and then each subsequent term is $ b_i \\cdot k_i \\mod 210 $, with $ k_i \\geq 1 $.\n\nOur goal is to maximize the number of distinct terms in $ b_1, b_2, \\ldots $. Since the sequence can be infinite, but we need to find the maximum number of distinct terms possible in such a sequence.\n\nBut since each term is obtained by multiplying the previous term by some integer modulo 210, and we can choose different $ k_i $ for each step, we need to find the maximum number of distinct values we can get in such a sequence.\n\nBut since we can choose the $ k_i $, perhaps we can construct a sequence where each $ b_i $ is distinct. However, there are constraints. Since $ b_{i+1} = b_i \\cdot k_i \\mod 210 $, we need to ensure that this operation leads to new remainders.\n\nAlternatively, since $ a_i $ divides $ a_{i+1} $, then $ a_{i+1} $ is a multiple of $ a_i $, so if we think about the remainders modulo 210, then if $ a_i $ is a divisor of $ a_{i+1} $, then $ a_{i+1} $ is a multiple of $ a_i $, so that $ a_i $ divides $ a_{i+1} $, which implies that $ a_{i+1} $ is a multiple of $ a_i $. Therefore, if $ a_i $ is a divisor of $ a_{i+1} $, then $ a_{i+1} $ must be a multiple of $ a_i $, which suggests that $ a_i $ divides $ a_{i+1} $, so that $ a_{i+1}/a_i $ is an integer. Therefore, in terms of the remainders modulo 210, the relationship between $ b_i $ and $ b_{i+1} $ must satisfy that $ b_{i+1} $ is a multiple of $ b_i $, but modulo 210. Let me think:\n\nWait, not exactly. Because $ a_i $ divides $ a_{i+1} $, so $ a_{i+1} = a_i \\cdot m $, where $ m $ is an integer ≥ 1. Therefore, if we take $ a_i \\mod 210 = b_i $, then $ a_{i+1} \\mod 210 = (a_i \\cdot m) \\mod 210 $. However, since $ a_i = 210 \\cdot q + b_i $, then $ a_{i+1} = (210 \\cdot q + b_i) \\cdot m = 210 \\cdot q m + b_i m $, so modulo 210, it is $ b_i m \\mod 210 $. Therefore, $ b_{i+1} \\equiv b_i \\cdot m \\mod 210 $.\n\nTherefore, the key is that $ b_{i+1} $ must be a multiple of $ b_i $ modulo 210. However, note that $ b_{i+1} $ is equal to $ (b_i \\cdot m) \\mod 210 $, which is equivalent to $ b_i \\cdot m - 210 \\cdot k $ for some integer $ k $. Therefore, $ b_{i+1} $ is a multiple of $ b_i $, but not necessarily in the sense that $ b_{i+1} $ is a multiple of $ b_i $ in integers, but rather that $ b_{i+1} $ is congruent to $ b_i \\cdot m $ mod 210. However, since m is an integer, then $ b_{i+1} $ is a multiple of $ b_i $ modulo 210.\n\nBut perhaps another way to look at it is that if $ b_i $ divides $ b_{i+1} $ in the integers, but adjusted modulo 210. However, this is not necessarily the case. For example, if $ b_i = 2 $ and $ m = 2 $, then $ b_{i+1} = 4 $, which is a multiple. But if $ b_i = 2 $ and $ m = 105 $, then $ b_{i+1} = 210 \\mod 210 = 0 $. So, even though $ b_i = 2 $, $ b_{i+1} = 0 $, which is a multiple of $ b_i $, but in this case, 0 is a multiple of 2. So, even if $ b_{i+1} = 0 $, that is allowed.\n\nTherefore, in general, each term $ b_{i+1} $ is a multiple of $ b_i $ modulo 210. But since we can choose m, the multiplier, to be any integer ≥ 1, we need to find the maximum number of distinct terms in such a sequence.\n\nAlternatively, perhaps the sequence of remainders can be thought of as starting from some $ b_1 $, and then each subsequent term is a multiple of the previous term, but modulo 210. Therefore, each term is a multiple of the previous term\'s value modulo 210. Therefore, to maximize the number of distinct terms, we need to have each term generated by multiplying the previous by some integer, such that the product modulo 210 is a new value.\n\nBut since the sequence can be infinite, but we need the maximum number of distinct terms. However, since there are only 210 possible remainders, but due to the divisibility condition, the sequence can\'t just cycle through all possible remainders. So, we need to find the maximum number of distinct remainders that can be achieved with such a sequence.\n\nAlternatively, think about the multiplicative relationships. If we want as many distinct terms as possible, we need to choose each multiplier so that the new remainder is not equal to any of the previous'], label: 127, reward: 0
+[36m(RolloutManager pid=52760)[0m 
+Rollout generation:  25%|██▌       | 4/16 [00:04<00:14,  1.23s/it]
+[36m(MegatronTrainRayActor pid=53656)[0m [2026-12-21 10:53:41] factory.py:206 - Creating weight transfer trainer engine: NCCLTrainerWeightTransferEngine[32m [repeated 3x across cluster][0m
+[36m(MegatronTrainRayActor pid=53656)[0m [2026-12-21 10:53:42] memory_utils.py:79 - [Rank 2] Memory-Usage before update_weights: {'gpu': '2', 'total_GB': 95.08, 'free_GB': 87.84, 'used_GB': 7.24, 'allocated_GB': 5.62, 'reserved_GB': 5.62, 'host_total_GB': 2015.47, 'host_available_GB': 1908.73, 'host_used_GB': 106.74, 'host_free_GB': 422.76}[32m [repeated 3x across cluster][0m
+[36m(MegatronTrainRayActor pid=53656)[0m [2026-12-21 10:53:42] memory_utils.py:79 - [Rank 2] Memory-Usage after update_weights: {'gpu': '2', 'total_GB': 95.08, 'free_GB': 82.29, 'used_GB': 12.79, 'allocated_GB': 5.62, 'reserved_GB': 10.24, 'host_total_GB': 2015.47, 'host_available_GB': 1908.55, 'host_used_GB': 106.92, 'host_free_GB': 422.59}[32m [repeated 3x across cluster][0m
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:37940 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:38050 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:37924 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:38040 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:38036 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:37986 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:37968 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:37984 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:37956 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=52760)[0m 
+Rollout generation:  75%|███████▌  | 12/16 [00:05<00:01,  2.89it/s]
+Rollout generation: 100%|██████████| 16/16 [00:05<00:00,  3.05it/s]
+[36m(RolloutManager pid=52760)[0m [2026-12-21 10:53:49] vllm_rollout.py:941 - Finish rollout: ['<|im_start|>user\nSolve the following math problem step by step. The last line of your response should be of the form Answer: \\boxed{$Answer} where $Answer is the answer to the problem.\n\nAn airline serves a dinner to all the passengers on an airplane. They get their choice of steak or fish. Three steak meals and three fish meals are set aside for the six-member crew. If the meals are distributed to the crew members randomly, what is the probability that both pilots get the fish?The answer is in the form \x0crac{m}{n}, where gcd(m, n) = 1. Please provide the value of m + n.\n\nRemember to put your answer on its own line after "Answer:".<|im_end|>\n<|im_start|>assistant\n<think>\nOkay, so I need to find the probability that both pilots get fish meals when the meals are distributed randomly. Let me try to break this down step by step.\n\nFirst, the problem says there are six crew members, including two pilots. They have three steak meals and three fish meals set aside. Each crew member gets one meal, right? So the meals are being randomly distributed among the six crew members. The question is asking for the probability that both pilots end up with fish meals.\n\nHmm, so maybe I should think of this as a combinatorics problem where I need to calculate the number of favorable outcomes divided by the total number of possible outcomes.\n\nLet me start by figuring out the total number of ways to distribute the meals. Since there are six crew members and six meals (three steak and three fish), the total number of ways to distribute the meals is the number of ways to choose which crew members get fish and which get steak. But since the meals are identical except for their type, maybe it\'s combinations.\n\nAlternatively, since each meal is a distinct item? Wait, no, the problem says "three steak meals and three fish meals are set aside". So, if the meals are considered distinct (like different dishes, but same type), then the total number of ways to distribute them would be permutations. However, since the meals of the same type are indistinct, maybe combinations are better.\n\nWait, actually, maybe I should think of it as selecting three people to get fish and three to get steak. Because there are three fish meals and three steak meals. So the total number of ways to distribute the meals is the number of ways to choose three crew members to get fish, and the remaining three will get steak. That would be combination of 6 choose 3. Let me check that.\n\nYes, if the meals are identical except for type, then the number of ways is C(6,3). So total possible outcomes are C(6,3). \n\nNow, the favorable outcomes are the cases where both pilots get fish. So, if both pilots are assigned fish, then we need to choose the remaining fish meal for the other four crew members? Wait, no. Wait, there are three fish meals in total. If both pilots get fish, then one more fish meal is left for the remaining four crew members. But since there are three fish meals, if two are already given to the pilots, the third fish meal has to be given to one of the other four crew members. Wait, but the total number of fish meals is three. So if both pilots get fish, then the third fish meal is assigned to someone else. \n\nBut how does that translate to combinations? Let\'s think: the total number of favorable outcomes would be the number of ways where both pilots have fish, and the remaining fish is given to one of the other four crew members. So, first, let\'s fix the pilots getting fish. Then, we need to choose one more person out of the remaining four to get fish. Because there are three fish meals, two are already assigned to the pilots, so one more is needed. So the number of favorable ways is C(4,1). Because we have four other crew members, and we need to choose one of them to get the third fish meal. The rest will get steak.\n\nTherefore, the number of favorable outcomes is C(4,1). The total number of possible outcomes is C(6,3). Therefore, the probability is C(4,1) / C(6,3).\n\nLet me compute that. \n\nFirst, C(6,3) is 20. C(4,1) is 4. So 4/20 simplifies to 1/5. Therefore, the probability is 1/5. Then, m is 1, n is 5, so m + n is 6.\n\nWait, but is that correct? Let me check again. Maybe I need to think of it in a different way. Because when distributing meals, maybe I need to think of permutations instead? Let me try another approach to verify.\n\nAlternatively, think about the problem as assigning each meal to a crew member. Since there are 6 meals, 3 fish and 3 steak. The probability that the first pilot gets a fish is 3/6. Then, given that the first pilot got a fish, the probability that the second pilot gets a fish is 2/5. Therefore, the probability that both get fish is (3/6)*(2/5) = (1/2)*(2/5) = 1/5. So same answer. Therefore, the probability is 1/5, so m + n is 1 + 5 = 6.\n\nTherefore, the answer is 6. So the answer should be 6, which is m + n where the probability is 1/5.\n\nBut let me think again, maybe I made a mistake in the first method. Let me check the combination approach again. \n\nTotal number of ways to distribute the meals: C(6,3) = 20. That is, choosing 3 people to get fish. The favorable cases are when both pilots are among the three fish recipients. How many such cases are there? Well, if both pilots are in the fish group, then the third fish meal is chosen from the remaining 4 crew members. So that is C(4,1) = 4. So 4/20 = 1/5. Same as before. Therefore, the answer is 1/5, so m + n = 6. \n\nAlternatively, if I think of the problem as permutations. Suppose each meal is unique. Wait, but the meals are of two types. But maybe treating them as distinct would complicate. However, if I consider that each of the three fish meals is distinct, and each steak is distinct, then total number of ways to distribute meals is 6! / (3!3!) if they are considered identical. Wait, that\'s the same as the combination approach. Because if you have 6 meals, 3 fish and 3 steak, and you want to assign them to 6 crew members, the number of distinct ways is 6! / (3!3!) which is 20. So that\'s the same as the combination approach.\n\nAlternatively, if the meals are distinct, then total number of ways is 6! (permutation). But since the meals are of two types, but the problem says that they are distributed randomly. However, the problem says that there are three steak meals and three fish meals, but it doesn\'t specify if the meals are distinct or not. However, since the problem is about probability, it\'s more about combinations. But in reality, when we assign meals to people, each meal is a unique item, but since they are of the same type, the assignment is considered the same if the types are the same.\n\nAlternatively, think of it as choosing for each person a meal. The problem is similar to putting 3 fish and 3 steak into 6 people, each getting one. The number of possible assignments is 6 choose 3. Therefore, the same as before.\n\nSo, I think my answer is correct. The probability is 1/5, so m + n is 6. \n\nWait, but let me check with another approach. Suppose we think of the problem as hypergeometric distribution. The probability of selecting both pilots to get fish.\n\nThe hypergeometric probability is given by:\n\nP = [C(K, k) * C(N - K, n - k)] / C(N, n)\n\nWhere:\n\nN = total population (6 crew members)\n\nK = number of success states in the population (3 fish meals)\n\nn = number of draws (2 pilots)\n\nk = number of observed successes (2 fish meals)\n\nWait, but in hypergeometric terms, is it? Wait, maybe not exactly. Wait, the hypergeometric distribution is used when we are sampling without replacement. In this case, we\'re distributing meals, so it\'s similar.\n\nBut here, the number of fish meals is 3, and we want the probability that both pilots get fish. So the hypergeometric probability would be:\n\nNumber of ways to choose 2 fish meals for the pilots and the rest for others. But the total number of ways to choose meals for the pilots.\n\nBut the hypergeometric formula here would be:\n\nP = [C(3,2) * C(3,0)] / C(6,2). Wait, because the pilots are two people. So the number of ways to choose 2 fish meals for the pilots is C(3,2), and the remaining meals for the rest of the crew... Wait, but the total number of ways to choose meals for the two pilots is C(6,2), but since we have 3 fish and 3 steak, the total number of possible combinations for the two pilots is C(6,2). However, the number of favorable outcomes is C(3,2), since they need to choose 2 fish meals. So the probability would be C(3,2)/C(6,2). Let me calculate that.\n\nC(3,2) is 3. C(6,2) is 15. Therefore 3/15 = 1/5. So same answer. Therefore, that confirms it again. Therefore, the probability is 1/5. Therefore, m + n = 1 + 5 = 6. Therefore, the answer is 6.\n\nWait, but in this case, the hypergeometric approach is different than the first approach? Wait, no, because in the first approach, I considered assigning meals to all six people, but in the hypergeometric approach, I\'m only considering the two pilots. But both give the same result. So that\'s good.\n\n'], label: 6, reward: 0
+[36m(RolloutManager pid=52760)[0m [2026-12-21 10:53:49] rollout_metrics.py:293 - perf 0: {'rollout/response_len/mean': 2048.0, 'rollout/response_len/median': 2048.0, 'rollout/response_len/max': 2048, 'rollout/response_len/min': 2048, 'rollout/zero_std/count_0': 4, 'rollout/spec_accept_rate': 0.31026849219197467, 'rollout/spec_accept_length': 1.9312736210531767, 'rollout/prefix_cache_hit_rate': 0.6565349544072948, 'rollout/avg_cached_tokens_per_sample': 108.0, 'rollout/repetition_frac': 0.0, 'perf/rollout_time': 6.654164552688599, 'perf/tokens_per_gpu_per_sec': 1231.1087192290793, 'perf/longest_sample_tokens_per_sec': 307.7771798072698, 'perf/effective_tokens_per_gpu_per_sec': 1231.1087192290793, 'perf/longest_effective_sample_tokens_per_sec': 307.7771798072698, 'perf/request/e2e_latency/mean': 4.782624191066134, 'perf/request/e2e_latency/median': 4.746964492020197, 'perf/request/e2e_latency/max': 5.07006136898417, 'perf/request/e2e_latency/min': 4.364086828019936, 'perf/request/queue_time/mean': 7.037354953354225e-05, 'perf/request/queue_time/median': 6.928798393346369e-05, 'perf/request/queue_time/max': 0.00013767997734248638, 'perf/request/queue_time/min': 1.5205994714051485e-05, 'perf/decode/throughput/mean': 428.86816813585153, 'perf/decode/throughput/median': 431.4397567801653, 'perf/decode/throughput/max': 469.28800687400246, 'perf/decode/throughput/min': 403.94836807784156}
+[36m(ServingCluster pid=46743)[0m [2026-12-21 10:53:49] health_monitor.py:85 - Pausing health monitor...
+[36m(VLLMEngine pid=48000)[0m INFO:     10.200.0.2:44608 - "GET /health_generate HTTP/1.1" 200 OK
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:53:49] timer.py:24 - Timer data_preprocess start
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:53:49] timer.py:32 - Timer data_preprocess end (elapsed: 0.0s)
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:53:49] timer.py:32 - Timer train_wait end (elapsed: 8.1s)
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:53:49] timer.py:24 - Timer train start
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:53:49] timer.py:24 - Timer log_probs start
+[36m(MegatronTrainRayActor pid=53185)[0m 
+actor forward:   0%|          | 0/6 [00:00<?, ?microbatch/s]
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:53:50] utils.py:1491 - flash-attn v4 may provide important feature support or performance improvement. Please install flash-attn v4 by 
+[36m(MegatronTrainRayActor pid=53185)[0m pip install flash-attn-4==4.0.0b11 nvidia-cutlass-dsl[cu13]
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:53:50 [loggers.py:335] Engine 000: Avg prompt throughput: 90.5 tokens/s, Avg generation throughput: 3276.8 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 65.6%
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:53:50 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 1.93, Accepted throughput: 167.21 tokens/s, Drafted throughput: 540.97 tokens/s, Accepted: 15762 tokens, Drafted: 50994 tokens, Per-position acceptance rate: 0.570, 0.260, 0.098, Avg Draft acceptance rate: 30.9%
+[36m(MegatronTrainRayActor pid=53185)[0m 
+actor forward:  17%|█▋        | 1/6 [00:01<00:08,  1.76s/microbatch]
+[36m(MegatronTrainRayActor pid=53185)[0m 
+actor forward:  33%|███▎      | 2/6 [00:01<00:03,  1.23microbatch/s]
+[36m(MegatronTrainRayActor pid=53185)[0m 
+actor forward:  50%|█████     | 3/6 [00:02<00:02,  1.42microbatch/s]
+[36m(MegatronTrainRayActor pid=53185)[0m 
+actor forward:  67%|██████▋   | 4/6 [00:02<00:00,  2.15microbatch/s]
+[36m(MegatronTrainRayActor pid=53185)[0m 
+actor forward:  83%|████████▎ | 5/6 [00:02<00:00,  2.87microbatch/s]
+[36m(MegatronTrainRayActor pid=53185)[0m 
+actor forward: 100%|██████████| 6/6 [00:02<00:00,  3.55microbatch/s]
+                                                                    
+[2026-12-21 10:53:52] timer.py:32 - Timer log_probs end (elapsed: 2.9s)
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:53:56] train_metric_utils.py:135 - rollout 0: {'rollout/response_lengths': 2048.0, 'rollout/rewards': 0.0, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.2999589145183563, 'rollout/raw_reward': 0.0, 'rollout/total_lengths': 2212.5, 'rollout/partition': 7.5, 'rollout/log_probs': -0.3008638620376587, 'rollout/kl': 0.0, 'rollout/advantages': 0.0, 'rollout/returns': 0.0}
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:53:56] timer.py:24 - Timer actor_train start
+[36m(MegatronTrainRayActor pid=53185)[0m 
+actor train:   0%|          | 0/6 [00:00<?, ?microbatch/s]
+[36m(MegatronTrainRayActor pid=53185)[0m 
+actor train:  17%|█▋        | 1/6 [00:00<00:02,  2.15microbatch/s]
+[36m(MegatronTrainRayActor pid=53185)[0m 
+actor train:  33%|███▎      | 2/6 [00:01<00:04,  1.04s/microbatch]
+[36m(MegatronTrainRayActor pid=53185)[0m 
+actor train:  50%|█████     | 3/6 [00:02<00:02,  1.10microbatch/s]
+[36m(MegatronTrainRayActor pid=53185)[0m 
+actor train:  67%|██████▋   | 4/6 [00:03<00:01,  1.12microbatch/s]
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:54:00 [loggers.py:335] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 65.6%
+[36m(MegatronTrainRayActor pid=53185)[0m 
+actor train:  83%|████████▎ | 5/6 [00:04<00:00,  1.32microbatch/s]
+[36m(MegatronTrainRayActor pid=53185)[0m 
+actor train: 100%|██████████| 6/6 [00:04<00:00,  1.48microbatch/s]
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:54:00] _rank_utils.py:127 - Implicit initialization of Rerun State Machine!
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:54:00] _rank_utils.py:127 - RerunStateMachine initialized in mode RerunMode.DISABLED
+[36m(MegatronTrainRayActor pid=53185)[0m /usr/local/lib/python3.12/dist-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.reduce_scatter_single` instead.
+[36m(MegatronTrainRayActor pid=53185)[0m   return func(*args, **kwargs)
+[36m(MegatronTrainRayActor pid=53655)[0m /usr/local/lib/python3.12/dist-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+[36m(MegatronTrainRayActor pid=53656)[0m /usr/local/lib/python3.12/dist-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.reduce_scatter_single` instead.[32m [repeated 3x across cluster][0m
+[36m(MegatronTrainRayActor pid=53655)[0m   return func(*args, **kwargs)[32m [repeated 4x across cluster][0m
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:54:06] model.py:1043 - step 0: {'train/loss': 0.0, 'train/pg_loss': 0.0, 'train/entropy_loss': 0.30072689056396484, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.013478321954607964, 'train/grad_norm': 0.0, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/global_batch_size': 16, 'train/step': 0}
+[36m(MegatronTrainRayActor pid=53185)[0m 
+                                                                  
+[2026-12-21 10:54:06] timer.py:32 - Timer actor_train end (elapsed: 10.3s)
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:54:06] timer.py:32 - Timer train end (elapsed: 16.7s)
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:54:06] timer.py:24 - Timer train_wait start
+[36m(MegatronTrainRayActor pid=53185)[0m [2026-12-21 10:54:06] train_metric_utils.py:404 - perf 0: {'perf/update_weights_time': 1.2684550285339355, 'perf/data_preprocess_time': 0.029248952865600586, 'perf/train_wait_time': 8.14748477935791, 'perf/log_probs_time': 2.882718086242676, 'perf/actor_train_time': 10.293433427810669, 'perf/train_time': 16.749006986618042, 'perf/log_probs_tflops': 25.8310714013772, 'perf/actor_train_tflops': 21.702291243636235, 'perf/actor_train_tok_per_s': 3439.0857286118667, 'perf/step_time': 24.896491765975952, 'perf/wait_time_ratio': 0.3272543318931556}
+[2026-12-21 10:54:10] draft_group.py:219 - External Draft feature collection: {'accepted': 2, 'received': 2, 'queued': 2, 'rejected_version_mismatch': 0, 'target_weight_version': '1', 'placement': 'actor_rank0'}
+Traceback (most recent call last):
+  File "/workspace/work/vime.focus/train.py", line 175, in <module>
+    main(args, restore_plan)
+  File "/workspace/work/vime.focus/train.py", line 148, in main
+    train(
+  File "/workspace/work/vime.focus/train.py", line 90, in train
+    draft_loop.train(rollout_id)
+  File "/workspace/work/vime.focus/vime/speculative_training/draft_group.py", line 227, in train
+    draft_train_result = self._group.train_draft(rollout_id)
+          [36m(ServingCluster pid=46743)[0m [2026-12-21 10:54:16] health_monitor.py:85 - Pausing health monitor...               ^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^
+  File "/workspace/work/vime.focus/vime/speculative_training/draft_group.py", line 129, in train_draft
+[36m(MegatronTrainRayActor pid=53657)[0m /usr/local/lib/python3.12/dist-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.[32m [repeated 3x across cluster][0m
+[36m(MegatronTrainRayActor pid=53657)[0m   return func(*args, **kwargs)[32m [repeated 3x across cluster][0m
+    self.last_train_result = ray.get(self._draft_actor.train_external_draft.remote(rollout_id))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[36m(RolloutManager pid=52760)[0m [2026-12-21 10:54:16] rollout.py:268 - Training stopped; preserving serving and available replay batches for manual restart^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/ray/_private/auto_init_hook.py", line 22, in auto_init_wrapper
+
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/ray/_private/client_mode_hook.py", line 134, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/ray/_private/worker.py", line 3004, in get
+    values, debugger_breakpoint = worker.get_objects(
+                                  ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/ray/_private/worker.py", line 1053, in get_objects
+    raise value.as_instanceof_cause()
+ray.exceptions.RayTaskError(InductorError): [36mray::MegatronTrainRayActor.train_external_draft()[39m (pid=53185, ip=10.200.0.2, actor_id=15585b2d3507fccb60ea403002000000, repr=<vime.backends.megatron_utils.actor.MegatronTrainRayActor object at 0x7f15e40e4ad0>)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/work/vime.focus/vime/speculative_training/actor.py", line 116, in train_external_draft
+    return self._require_external_draft_trainer().train(rollout_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/work/vime.focus/vime/speculative_training/draft_trainer.py", line 659, in train
+    loss, metrics = self._alg.compute_loss(self.model, batch, self.algorithm_train_kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/work/vime.focus/vime/speculative_training/backends/eagle3.py", line 179, in _late_compute_loss
+    return compute_eagle3_loss(model, batch, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/work/vime.focus/vime/speculative_training/backends/eagle3.py", line 133, in compute_eagle3_loss
+    _, loss, raw_metrics = model(**batch, **train_kwargs)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/_dynamo/eval_frame.py", line 1278, in compile_wrapper
+    raise e.remove_dynamo_frames() from None  # see TORCHDYNAMO_VERBOSE=1
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/_inductor/compile_fx.py", line 1192, in _compile_fx_inner
+    raise InductorError(e, currentframe()).with_traceback(
+  File "/usr/local/lib/python3.12/dist-packages/torch/_inductor/compile_fx.py", line 1169, in _compile_fx_inner
+    mb_compiled_graph = fx_codegen_and_compile(
+                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/_inductor/compile_fx.py", line 2001, in fx_codegen_and_compile
+    return scheme.codegen_and_compile(gm, example_inputs, inputs_to_check, graph_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/_inductor/compile_fx.py", line 1660, in codegen_and_compile
+    graph.run(*example_inputs)
+  File "/usr/local/lib/python3.12/dist-packages/torch/_inductor/graph.py", line 1135, in run
+    return super().run(*args)
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/fx/interpreter.py", line 197, in run
+    self.env[node] = self.run_node(node)
+                     ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/_inductor/graph.py", line 2062, in run_node
+    result = super().run_node(n)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/fx/interpreter.py", line 294, in run_node
+    return getattr(self, n.op)(n.target, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/_inductor/graph.py", line 1567, in call_function
+    raise LoweringException(
+  File "/usr/local/lib/python3.12/dist-packages/torch/_inductor/graph.py", line 1544, in call_function
+    out = lowerings[target](*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/_inductor/lowering.py", line 525, in wrapped
+    out = decomp_fn(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/_inductor/kernel/flex/flex_attention.py", line 293, in flex_attention
+    return create_flex_decoding_kernel(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/_inductor/kernel/flex/flex_decoding.py", line 387, in create_flex_decoding_kernel
+    raise_flex_decoding_kernel_options_error(
+  File "/usr/local/lib/python3.12/dist-packages/torch/_inductor/kernel/flex/flex_decoding.py", line 52, in raise_flex_decoding_kernel_options_error
+ 
