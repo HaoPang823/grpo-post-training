@@ -1,0 +1,510 @@
+quant': False, 'fuse_allreduce_rms': True, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 384, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native']), enable_flashinfer_autotune=True, enable_rocm_segmented_attn_autotune=False, enable_cutedsl_warmup=True, enable_jit_warmup=True, monokernel=False, moe_backend='auto', sparse_indexer_topk_backend='auto', linear_backend='auto', linear_backend_per_quant=None)
+[36m(VLLMEngine pid=48000)[0m (EngineCore pid=49016) INFO 12-21 10:50:25 [multiproc_executor.py:167] DP group leader: node_rank=0, node_rank_within_dp=0, master_addr=127.0.0.1, mq_connect_ip=10.200.0.2 (local), world_size=4, local_world_size=4
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:27.154000 49265 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:27.155000 49265 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:27.156000 49265 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:27.257000 49262 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:27.258000 49262 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:27.259000 49262 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:27.412000 49263 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:27.412000 49263 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:27.413000 49263 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:27.426000 49264 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:27.427000 49264 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:27.428000 49264 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m (VllmWorker-1 pid=49265) INFO 12-21 10:50:35 [import_utils.py:508] deepep_v2 backend will not be available: The installed DeepEP predates v2 (no ElasticBuffer). See tools/ep_kernels/README.md.
+[36m(VLLMEngine pid=48000)[0m (VllmWorker-2 pid=49264) INFO 12-21 10:50:35 [import_utils.py:508] deepep_v2 backend will not be available: The installed DeepEP predates v2 (no ElasticBuffer). See tools/ep_kernels/README.md.
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:36.903000 49265 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:36.904000 49265 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:36.904000 49265 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:36.905000 49265 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:36.905000 49265 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:36.905000 49265 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:36.907000 49265 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:36.907000 49265 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:36.907000 49265 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:36.908000 49265 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:36.908000 49265 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:36.908000 49265 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+[36m(VLLMEngine pid=48000)[0m   warnings.warn(
+[36m(VLLMEngine pid=48000)[0m (VllmWorker-3 pid=49263) INFO 12-21 10:50:37 [import_utils.py:508] deepep_v2 backend will not be available: The installed DeepEP predates v2 (no ElasticBuffer). See tools/ep_kernels/README.md.
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:37.479000 49264 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:37.480000 49264 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:37.481000 49264 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:37.482000 49264 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:37.482000 49264 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:37.482000 49264 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:37.483000 49264 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:37.483000 49264 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:37.483000 49264 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:37.484000 49264 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:37.484000 49264 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:37.484000 49264 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m (VllmWorker-0 pid=49262) INFO 12-21 10:50:37 [import_utils.py:508] deepep_v2 backend will not be available: The installed DeepEP predates v2 (no ElasticBuffer). See tools/ep_kernels/README.md.
+[36m(VLLMEngine pid=48000)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+[36m(VLLMEngine pid=48000)[0m   warnings.warn(
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.694000 49263 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.695000 49263 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.695000 49263 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.696000 49263 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.696000 49263 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.696000 49263 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.697000 49263 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.697000 49263 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.697000 49263 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.697000 49263 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.698000 49263 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.698000 49263 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+[36m(VLLMEngine pid=48000)[0m   warnings.warn(
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.871000 49262 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.872000 49262 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.872000 49262 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.873000 49262 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.873000 49262 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.873000 49262 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.873000 49262 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.873000 49262 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.874000 49262 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.874000 49262 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.874000 49262 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:50:38.874000 49262 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+[36m(VLLMEngine pid=48000)[0m   warnings.warn(
+[36m(VLLMEngine pid=48000)[0m (Worker pid=49264) INFO 12-21 10:50:40 [parallel_state.py:1929] world_size=4 rank=2 local_rank=2 distributed_init_method=file:///tmp/vllm_dist_10b603caa0d5455b89fe8fa44648126f backend=nccl
+[36m(VLLMEngine pid=48000)[0m (Worker pid=49265) INFO 12-21 10:50:40 [parallel_state.py:1929] world_size=4 rank=1 local_rank=1 distributed_init_method=file:///tmp/vllm_dist_10b603caa0d5455b89fe8fa44648126f backend=nccl
+[36m(VLLMEngine pid=48000)[0m (Worker pid=49262) INFO 12-21 10:50:41 [parallel_state.py:1929] world_size=4 rank=0 local_rank=0 distributed_init_method=file:///tmp/vllm_dist_10b603caa0d5455b89fe8fa44648126f backend=nccl
+[36m(VLLMEngine pid=48000)[0m (Worker pid=49263) INFO 12-21 10:50:41 [parallel_state.py:1929] world_size=4 rank=3 local_rank=3 distributed_init_method=file:///tmp/vllm_dist_10b603caa0d5455b89fe8fa44648126f backend=nccl
+[36m(VLLMEngine pid=48000)[0m (Worker pid=49262) INFO 12-21 10:50:42 [pynccl.py:148] vLLM is using nccl==2.30.7
+[36m(VLLMEngine pid=48000)[0m (Worker pid=49262) INFO 12-21 10:50:43 [cuda_communicator.py:353] Using ['FLASHINFER', 'CUSTOM', 'SYMM_MEM', 'PYNCCL'] all-reduce backends (in dispatch order) for group 'tp:0' out of potential backends: ['FLASHINFER_PCIE_IPC', 'FLASHINFER', 'NCCL_SYMM_MEM', 'QUICK_REDUCE', 'AITER_CUSTOM', 'CUSTOM', 'SYMM_MEM', 'PYNCCL'].
+[36m(VLLMEngine pid=48000)[0m (Worker pid=49262) INFO 12-21 10:50:43 [parallel_state.py:2373] rank 0 in world size 4 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, ETP rank 0, EP rank N/A, EPLB rank N/A
+[36m(VLLMEngine pid=48000)[0m (Worker pid=49262) INFO 12-21 10:50:43 [gpu_worker.py:513] Using V2 Model Runner
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:50:44 [model_runner.py:401] Loading model from scratch...
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:50:45 [cuda.py:508] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:50:45 [flash_attn.py:1120] Using FlashAttention version 3
+[36m(VLLMEngine pid=48000)[0m 
+Loading safetensors checkpoint shards:   0% Completed | 0/3 [00:00<?, ?it/s]
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:50:45 [base_loader.py:82] Initializing model took 0.449453 seconds
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:50:45 [weight_utils.py:1144] Filesystem type for checkpoints: EXT4. Checkpoint size: 7.49 GiB. Available RAM: 1966.34 GiB.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:50:45 [weight_utils.py:1167] Auto-prefetch is disabled because the filesystem (EXT4) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+[36m(VLLMEngine pid=48000)[0m 
+Loading safetensors checkpoint shards:  33% Completed | 1/3 [00:00<00:00,  3.60it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Loading safetensors checkpoint shards:  67% Completed | 2/3 [00:00<00:00,  3.17it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Loading safetensors checkpoint shards: 100% Completed | 3/3 [00:00<00:00,  4.47it/s]
+[36m(VLLMEngine pid=48000)[0m 
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:50:46 [default_loader.py:506] Loading weights took 0.68 seconds
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:50:46 [eagle3_utils.py:37] Using Eagle3 auxiliary layers from config: (1, 17, 32)
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:50:46 [eagle3_utils.py:37] Using Eagle3 auxiliary layers from config: (1, 17, 32)
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:50:46 [eagle3_utils.py:37] Using Eagle3 auxiliary layers from config: (1, 17, 32)
+[36m(VLLMEngine pid=48000)[0m 
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00, 1154.82it/s]
+[36m(VLLMEngine pid=48000)[0m 
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:50:46 [base_loader.py:82] Initializing model took 0.015696 seconds
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:50:46 [weight_utils.py:1144] Filesystem type for checkpoints: EXT4. Checkpoint size: 0.41 GiB. Available RAM: 1966.30 GiB.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:50:46 [eagle3_utils.py:37] Using Eagle3 auxiliary layers from config: (1, 17, 32)
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:50:47 [default_loader.py:506] Loading weights took 0.11 seconds
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:50:48 [model_runner.py:436] Model loading took 2.03 GiB memory and 3.867639 seconds
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:50:48 [model_runner.py:436] Model loading took 2.03 GiB memory and 3.925829 seconds
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:50:48 [factory.py:116] Creating weight transfer engine: NCCLWeightTransferEngine
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:50:48 [factory.py:116] Creating weight transfer engine: NCCLWeightTransferEngine
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:50:48 [model_runner.py:436] Model loading took 2.03 GiB memory and 4.265370 seconds
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:50:48 [model_runner.py:436] Model loading took 2.03 GiB memory and 4.235506 seconds
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:50:48 [topk_topp_sampler.py:149] Using FlashInfer for top-p & top-k sampling.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:50:48 [factory.py:116] Creating weight transfer engine: NCCLWeightTransferEngine
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:50:48 [factory.py:116] Creating weight transfer engine: NCCLWeightTransferEngine
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:50:48 [watch_dog.py:183] [Watchdog]Start with timeout=300 check_interval=10 dump_dir=
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:50:48 [watch_dog.py:183] [Watchdog]Start with timeout=300 check_interval=10 dump_dir=
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:50:48 [watch_dog.py:183] [Watchdog]Start with timeout=300 check_interval=10 dump_dir=
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:50:48 [watch_dog.py:183] [Watchdog]Start with timeout=300 check_interval=10 dump_dir=
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:50:48 [watch_dog.py:149] [Watchdog]Started thread for worker_1 (pid=49265)
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:50:48 [watch_dog.py:149] [Watchdog]Started thread for worker_0 (pid=49262)
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:50:48 [watch_dog.py:149] [Watchdog]Started thread for worker_3 (pid=49263)
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:50:48 [watch_dog.py:149] [Watchdog]Started thread for worker_2 (pid=49264)
+[36m(VLLMEngine pid=48000)[0m (EngineCore pid=49016) INFO 12-21 10:50:48 [utils.py:380] Using LBNHC KV cache layout.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:50:49 [monitor.py:40] [backbone] Starting torch.compile
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:50:49 [monitor.py:40] [backbone] Starting torch.compile
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:50:49 [monitor.py:40] [backbone] Starting torch.compile
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:50:49 [monitor.py:40] [backbone] Starting torch.compile
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:50:56 [backends.py:1125] [backbone] Using cache directory: /root/.cache/vllm/torch_compile_cache/e3addf7deb/rank_0_0/backbone for vLLM's torch.compile
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:50:56 [backends.py:1187] [backbone] Dynamo bytecode transform time: 6.55 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:50:56 [backends.py:1125] [backbone] Using cache directory: /root/.cache/vllm/torch_compile_cache/e3addf7deb/rank_3_0/backbone for vLLM's torch.compile
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:50:56 [backends.py:1187] [backbone] Dynamo bytecode transform time: 6.56 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:50:56 [backends.py:1125] [backbone] Using cache directory: /root/.cache/vllm/torch_compile_cache/e3addf7deb/rank_1_0/backbone for vLLM's torch.compile
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:50:56 [backends.py:1187] [backbone] Dynamo bytecode transform time: 6.63 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:50:56 [backends.py:1125] [backbone] Using cache directory: /root/.cache/vllm/torch_compile_cache/e3addf7deb/rank_2_0/backbone for vLLM's torch.compile
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:50:56 [backends.py:1187] [backbone] Dynamo bytecode transform time: 6.64 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:50:56 [flashinfer_all_reduce.py:236] Initialized FlashInfer Allreduce norm fusion workspace with backend=mnnvl
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:16 [backends.py:417] [backbone] Compiling a graph for compile range (1, 409) takes 15.24 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:16 [backends.py:417] [backbone] Compiling a graph for compile range (1, 409) takes 15.34 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:16 [backends.py:417] [backbone] Compiling a graph for compile range (1, 409) takes 15.65 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:16 [backends.py:417] [backbone] Compiling a graph for compile range (410, 8192) takes 15.91 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:17 [backends.py:417] [backbone] Compiling a graph for compile range (1, 409) takes 15.20 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:17 [backends.py:417] [backbone] Compiling a graph for compile range (410, 8192) takes 16.02 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:17 [backends.py:417] [backbone] Compiling a graph for compile range (410, 8192) takes 16.30 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:17 [backends.py:417] [backbone] Compiling a graph for compile range (410, 8192) takes 15.86 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:21 [backends.py:948] collected artifacts: 74 entries, 10 artifacts, 21013130 bytes total
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:21 [decorators.py:752] [backbone] saved AOT compiled function to /root/.cache/vllm/torch_compile_cache/torch_aot_compile/7d4d225ed7a772d8626c4363330a348780bc05d709f38a57ccf2b2a0e2c0bfa3/rank_3_0/model
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:21 [monitor.py:62] [backbone] torch.compile took 31.83 s in total
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:21 [backends.py:948] collected artifacts: 74 entries, 10 artifacts, 21012920 bytes total
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:21 [decorators.py:752] [backbone] saved AOT compiled function to /root/.cache/vllm/torch_compile_cache/torch_aot_compile/7d4d225ed7a772d8626c4363330a348780bc05d709f38a57ccf2b2a0e2c0bfa3/rank_1_0/model
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:21 [monitor.py:62] [backbone] torch.compile took 32.07 s in total
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:22 [backends.py:948] collected artifacts: 74 entries, 10 artifacts, 21013094 bytes total
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:22 [decorators.py:752] [backbone] saved AOT compiled function to /root/.cache/vllm/torch_compile_cache/torch_aot_compile/7d4d225ed7a772d8626c4363330a348780bc05d709f38a57ccf2b2a0e2c0bfa3/rank_2_0/model
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:22 [monitor.py:62] [backbone] torch.compile took 32.30 s in total
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:22 [backends.py:948] collected artifacts: 74 entries, 10 artifacts, 21013046 bytes total
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:22 [decorators.py:752] [backbone] saved AOT compiled function to /root/.cache/vllm/torch_compile_cache/torch_aot_compile/7d4d225ed7a772d8626c4363330a348780bc05d709f38a57ccf2b2a0e2c0bfa3/rank_0_0/model
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:22 [monitor.py:62] [backbone] torch.compile took 32.62 s in total
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:22 [monitor.py:91] [backbone] Initial profiling/warmup run took 0.82 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:22 [monitor.py:91] [backbone] Initial profiling/warmup run took 0.34 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:22 [monitor.py:91] [backbone] Initial profiling/warmup run took 0.02 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:22 [monitor.py:91] [backbone] Initial profiling/warmup run took 0.57 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:22 [monitor.py:40] [eagle_head] Starting torch.compile
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:22 [monitor.py:40] [eagle_head] Starting torch.compile
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:22 [monitor.py:40] [eagle_head] Starting torch.compile
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:22 [monitor.py:40] [eagle_head] Starting torch.compile
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:23 [backends.py:1125] [eagle_head] Using cache directory: /root/.cache/vllm/torch_compile_cache/e3addf7deb/rank_0_0/eagle_head for vLLM's torch.compile
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:23 [backends.py:1187] [eagle_head] Dynamo bytecode transform time: 0.43 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:23 [backends.py:1125] [eagle_head] Using cache directory: /root/.cache/vllm/torch_compile_cache/e3addf7deb/rank_1_0/eagle_head for vLLM's torch.compile
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:23 [backends.py:1125] [eagle_head] Using cache directory: /root/.cache/vllm/torch_compile_cache/e3addf7deb/rank_2_0/eagle_head for vLLM's torch.compile
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:23 [backends.py:1187] [eagle_head] Dynamo bytecode transform time: 0.43 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:23 [backends.py:1187] [eagle_head] Dynamo bytecode transform time: 0.43 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:23 [backends.py:1125] [eagle_head] Using cache directory: /root/.cache/vllm/torch_compile_cache/e3addf7deb/rank_3_0/eagle_head for vLLM's torch.compile
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:23 [backends.py:1187] [eagle_head] Dynamo bytecode transform time: 0.44 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:27 [backends.py:417] [eagle_head] Compiling a graph for compile range (1, 409) takes 1.87 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:27 [backends.py:417] [eagle_head] Compiling a graph for compile range (1, 409) takes 1.87 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:27 [backends.py:417] [eagle_head] Compiling a graph for compile range (1, 409) takes 1.88 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:27 [backends.py:417] [eagle_head] Compiling a graph for compile range (1, 409) takes 1.86 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:27 [backends.py:417] [eagle_head] Compiling a graph for compile range (410, 8192) takes 2.30 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:27 [backends.py:417] [eagle_head] Compiling a graph for compile range (410, 8192) takes 2.32 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:27 [backends.py:417] [eagle_head] Compiling a graph for compile range (410, 8192) takes 2.32 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:28 [backends.py:417] [eagle_head] Compiling a graph for compile range (410, 8192) takes 2.29 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:28 [backends.py:948] collected artifacts: 4 entries, 4 artifacts, 3728876 bytes total
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:28 [decorators.py:752] [eagle_head] saved AOT compiled function to /root/.cache/vllm/torch_compile_cache/torch_aot_compile/773fe98ce008569bd440b812c8e6d920e21fe70c6b71d22c4760355520d4ac62/rank_0_0/model
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:28 [monitor.py:62] [eagle_head] torch.compile took 5.43 s in total
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:28 [monitor.py:91] [eagle_head] Initial profiling/warmup run took 0.00 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:28 [backends.py:948] collected artifacts: 4 entries, 4 artifacts, 3729000 bytes total
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:28 [decorators.py:752] [eagle_head] saved AOT compiled function to /root/.cache/vllm/torch_compile_cache/torch_aot_compile/773fe98ce008569bd440b812c8e6d920e21fe70c6b71d22c4760355520d4ac62/rank_2_0/model
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:28 [monitor.py:62] [eagle_head] torch.compile took 5.47 s in total
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:28 [monitor.py:91] [eagle_head] Initial profiling/warmup run took 0.00 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:28 [backends.py:948] collected artifacts: 4 entries, 4 artifacts, 3728937 bytes total
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:28 [decorators.py:752] [eagle_head] saved AOT compiled function to /root/.cache/vllm/torch_compile_cache/torch_aot_compile/773fe98ce008569bd440b812c8e6d920e21fe70c6b71d22c4760355520d4ac62/rank_1_0/model
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:28 [monitor.py:62] [eagle_head] torch.compile took 5.49 s in total
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:28 [monitor.py:91] [eagle_head] Initial profiling/warmup run took 0.00 s
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:28 [backends.py:948] collected artifacts: 4 entries, 4 artifacts, 3728941 bytes total
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:28 [decorators.py:752] [eagle_head] saved AOT compiled function to /root/.cache/vllm/torch_compile_cache/torch_aot_compile/773fe98ce008569bd440b812c8e6d920e21fe70c6b71d22c4760355520d4ac62/rank_3_0/model
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:28 [monitor.py:62] [eagle_head] torch.compile took 5.58 s in total
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:28 [monitor.py:91] [eagle_head] Initial profiling/warmup run took 0.00 s
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/43 [00:00<?, ?it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):   2%|▏         | 1/43 [00:00<00:07,  5.60it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):   7%|▋         | 3/43 [00:00<00:04,  8.32it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):   9%|▉         | 4/43 [00:00<00:04,  8.76it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  12%|█▏        | 5/43 [00:00<00:04,  9.02it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  14%|█▍        | 6/43 [00:00<00:03,  9.27it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  16%|█▋        | 7/43 [00:00<00:03,  9.39it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  19%|█▊        | 8/43 [00:00<00:03,  9.01it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  21%|██        | 9/43 [00:01<00:03,  8.53it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  23%|██▎       | 10/43 [00:01<00:03,  8.36it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  26%|██▌       | 11/43 [00:01<00:03,  8.16it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  28%|██▊       | 12/43 [00:01<00:03,  8.14it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  30%|███       | 13/43 [00:01<00:03,  8.11it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  33%|███▎      | 14/43 [00:01<00:03,  7.94it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  35%|███▍      | 15/43 [00:01<00:03,  7.91it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  37%|███▋      | 16/43 [00:01<00:03,  7.85it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  40%|███▉      | 17/43 [00:02<00:03,  7.78it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  42%|████▏     | 18/43 [00:02<00:03,  7.81it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  44%|████▍     | 19/43 [00:02<00:03,  7.80it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  47%|████▋     | 20/43 [00:02<00:02,  7.72it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  49%|████▉     | 21/43 [00:02<00:02,  7.67it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  51%|█████     | 22/43 [00:02<00:02,  7.74it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  53%|█████▎    | 23/43 [00:02<00:02,  7.71it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  56%|█████▌    | 24/43 [00:02<00:02,  7.75it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  58%|█████▊    | 25/43 [00:03<00:02,  6.33it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  60%|██████    | 26/43 [00:03<00:02,  6.64it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  63%|██████▎   | 27/43 [00:03<00:02,  7.00it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  65%|██████▌   | 28/43 [00:03<00:02,  7.21it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  67%|██████▋   | 29/43 [00:03<00:01,  7.38it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  70%|██████▉   | 30/43 [00:03<00:01,  7.56it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  72%|███████▏  | 31/43 [00:03<00:01,  7.71it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  74%|███████▍  | 32/43 [00:04<00:01,  7.68it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  77%|███████▋  | 33/43 [00:04<00:01,  7.71it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  79%|███████▉  | 34/43 [00:04<00:01,  7.83it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  81%|████████▏ | 35/43 [00:04<00:01,  7.88it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  84%|████████▎ | 36/43 [00:04<00:00,  8.39it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  86%|████████▌ | 37/43 [00:04<00:00,  8.78it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  88%|████████▊ | 38/43 [00:04<00:00,  8.29it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  91%|█████████ | 39/43 [00:04<00:00,  7.57it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  93%|█████████▎| 40/43 [00:05<00:00,  7.38it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  95%|█████████▌| 41/43 [00:05<00:00,  7.80it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE): 100%|██████████| 43/43 [00:05<00:00,  8.77it/s]
+Capturing CUDA graphs (PIECEWISE): 100%|██████████| 43/43 [00:05<00:00,  7.94it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (FULL):   0%|          | 0/2 [00:00<?, ?it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00, 19.44it/s]
+Capturing CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00, 19.40it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing prefill CUDA graphs (PIECEWISE):   0%|          | 0/43 [00:00<?, ?it/s]
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:36 [speculator.py:110] Capturing model for speculator...
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:36 [speculator.py:110] Capturing model for speculator...
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:36 [speculator.py:110] Capturing model for speculator...
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:36 [speculator.py:110] Capturing model for speculator...
+[36m(VLLMEngine pid=48000)[0m 
+Capturing prefill CUDA graphs (PIECEWISE):  26%|██▌       | 11/43 [00:00<00:00, 108.55it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing prefill CUDA graphs (PIECEWISE):  51%|█████     | 22/43 [00:00<00:00, 105.99it/s]
+Capturing prefill CUDA graphs (PIECEWISE):  77%|███████▋  | 33/43 [00:00<00:00, 103.87it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing prefill CUDA graphs (PIECEWISE): 100%|██████████| 43/43 [00:00<00:00, 104.19it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing prefill CUDA graphs (FULL):   0%|          | 0/25 [00:00<?, ?it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing prefill CUDA graphs (FULL):  56%|█████▌    | 14/25 [00:00<00:00, 133.66it/s]
+Capturing prefill CUDA graphs (FULL): 100%|██████████| 25/25 [00:00<00:00, 140.68it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing decode CUDA graphs (FULL):   0%|          | 0/9 [00:00<?, ?it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing decode CUDA graphs (FULL):  11%|█         | 1/9 [00:00<00:01,  5.34it/s]
+Capturing decode CUDA graphs (FULL): 100%|██████████| 9/9 [00:00<00:00, 33.74it/s]
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:38 [model_runner.py:1156] Graph capturing finished in 8 secs, took 0.46 GiB
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:38 [model_runner.py:1156] Graph capturing finished in 8 secs, took 0.46 GiB
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:38 [model_runner.py:1156] Graph capturing finished in 8 secs, took 0.46 GiB
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:38 [model_runner.py:1156] Graph capturing finished in 8 secs, took 0.46 GiB
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:38 [gpu_worker.py:799] CUDA graph memory profiling is enabled (default since v0.21.0). The current --gpu-memory-utilization=0.6000 is equivalent to --gpu-memory-utilization=0.5947 without CUDA graph memory profiling. To maintain the same effective KV cache size as before, increase --gpu-memory-utilization to 0.6053. To disable, set VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=0.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:38 [gpu_worker.py:799] CUDA graph memory profiling is enabled (default since v0.21.0). The current --gpu-memory-utilization=0.6000 is equivalent to --gpu-memory-utilization=0.5947 without CUDA graph memory profiling. To maintain the same effective KV cache size as before, increase --gpu-memory-utilization to 0.6053. To disable, set VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=0.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:38 [gpu_worker.py:799] CUDA graph memory profiling is enabled (default since v0.21.0). The current --gpu-memory-utilization=0.6000 is equivalent to --gpu-memory-utilization=0.5947 without CUDA graph memory profiling. To maintain the same effective KV cache size as before, increase --gpu-memory-utilization to 0.6053. To disable, set VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=0.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:39 [gpu_worker.py:784] Available KV cache memory: 53.42 GiB
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:39 [gpu_worker.py:799] CUDA graph memory profiling is enabled (default since v0.21.0). The current --gpu-memory-utilization=0.6000 is equivalent to --gpu-memory-utilization=0.5947 without CUDA graph memory profiling. To maintain the same effective KV cache size as before, increase --gpu-memory-utilization to 0.6053. To disable, set VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=0.
+[36m(VLLMEngine pid=48000)[0m (EngineCore pid=49016) INFO 12-21 10:51:39 [kv_cache_utils.py:1101] GPU KV cache size: 1,514,048 tokens, Maximum concurrency for 4,096 tokens per request: 369.64x
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:39 [gpu_worker.py:983] Compile and warming up model for size 8192
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:39 [gpu_worker.py:983] Compile and warming up model for size 8192
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:39 [gpu_worker.py:983] Compile and warming up model for size 8192
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:39 [gpu_worker.py:983] Compile and warming up model for size 8192
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:39 [kernel_warmup.py:179] JIT kernel warmup starting.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:39 [kernel_warmup.py:179] JIT kernel warmup starting.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:39 [kernel_warmup.py:179] JIT kernel warmup starting.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:39 [kernel_warmup.py:179] JIT kernel warmup starting.
+[36m(VLLMEngine pid=48000)[0m 
+JIT kernel warmup (44 compile keys):   0%|          | 0/4 [00:00<?, ?kernel/s]
+[36m(VLLMEngine pid=48000)[0m 
+JIT kernel warmup (44 compile keys): 100%|██████████| 4/4 [00:00<00:00, 34.72kernel/s, _DecoratedTritonJitKernel (8 keys)]
+[36m(VLLMEngine pid=48000)[0m 
+JIT kernel warmup (44 compile keys): 100%|██████████| 4/4 [00:16<00:00, 34.72kernel/s, _DecoratedTritonJitKernel (8 keys)]
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:56 [kernel_warmup.py:192] JIT kernel warmup finished in 17.69s.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:56 [kernel.py:477] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:57 [kernel_warmup.py:192] JIT kernel warmup finished in 17.86s.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:57 [kernel.py:477] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+[36m(VLLMEngine pid=48000)[0m 
+JIT kernel warmup (44 compile keys): 100%|██████████| 4/4 [00:18<00:00,  4.56s/kernel, _DecoratedTritonJitKernel (8 keys)]
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:57 [kernel_warmup.py:192] JIT kernel warmup finished in 18.36s.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:57 [flashinfer_autotune_cache.py:88] Using legacy FlashInfer autotune cache synchronization for multi-rank deployments until FlashInfer coordinates cache hits.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:57 [kernel.py:477] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:57 [compilation.py:317] Enabled custom fusions: allreduce_rms
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:57 [kernel_warmup.py:479] Using FlashInfer autotune cache file: /root/.cache/vllm/flashinfer_autotune_cache/0.7.2/90a/afedce2196dfb0c73973f4fa707b7dbcf7c1818d2e9e3030a271968ddc112644/autotune_configs_dp0_rank0.json. Pass --disable-flashinfer-autotune to skip autotuning.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:59 [kernel_warmup.py:192] JIT kernel warmup finished in 20.15s.
+[36m(VLLMEngine pid=48000)[0m 2026-12-21 10:51:59,475 - INFO - autotuner.py:1048 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+[36m(VLLMEngine pid=48000)[0m 2026-12-21 10:51:59,475 - INFO - autotuner.py:1048 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+[36m(VLLMEngine pid=48000)[0m 2026-12-21 10:51:59,475 - INFO - autotuner.py:1048 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+[36m(VLLMEngine pid=48000)[0m 2026-12-21 10:51:59,475 - INFO - autotuner.py:1048 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+[36m(VLLMEngine pid=48000)[0m 2026-12-21 10:51:59,525 - INFO - autotuner.py:1071 - flashinfer.jit: [Autotuner]: Autotuning process ends
+[36m(VLLMEngine pid=48000)[0m 2026-12-21 10:51:59,525 - INFO - autotuner.py:1071 - flashinfer.jit: [Autotuner]: Autotuning process ends
+[36m(VLLMEngine pid=48000)[0m 2026-12-21 10:51:59,528 - INFO - autotuner.py:1071 - flashinfer.jit: [Autotuner]: Autotuning process ends
+[36m(VLLMEngine pid=48000)[0m 2026-12-21 10:51:59,529 - INFO - autotuner.py:1071 - flashinfer.jit: [Autotuner]: Autotuning process ends
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:59 [kernel.py:477] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:51:59 [kernel_warmup.py:371] Running FlashInfer autotune with 8192 tokens and token buckets (1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 768, 1024, 1280, 1536, 1792, 2048, 2560, 3072, 3584, 4096, 8192).
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:51:59 [kernel_warmup.py:371] Running FlashInfer autotune with 8192 tokens and token buckets (1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 768, 1024, 1280, 1536, 1792, 2048, 2560, 3072, 3584, 4096, 8192).
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:51:59 [kernel_warmup.py:371] Running FlashInfer autotune with 8192 tokens and token buckets (1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 768, 1024, 1280, 1536, 1792, 2048, 2560, 3072, 3584, 4096, 8192).
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:51:59 [kernel_warmup.py:371] Running FlashInfer autotune with 8192 tokens and token buckets (1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 768, 1024, 1280, 1536, 1792, 2048, 2560, 3072, 3584, 4096, 8192).
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/43 [00:00<?, ?it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):   2%|▏         | 1/43 [00:00<00:04,  8.70it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):   5%|▍         | 2/43 [00:00<00:04,  8.87it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):   7%|▋         | 3/43 [00:00<00:04,  9.29it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  12%|█▏        | 5/43 [00:00<00:03,  9.82it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  16%|█▋        | 7/43 [00:00<00:03, 10.06it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  21%|██        | 9/43 [00:00<00:03, 10.22it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  26%|██▌       | 11/43 [00:01<00:03, 10.33it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  30%|███       | 13/43 [00:01<00:02, 10.32it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  35%|███▍      | 15/43 [00:01<00:02, 10.40it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  40%|███▉      | 17/43 [00:01<00:02, 10.33it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  44%|████▍     | 19/43 [00:01<00:02, 10.28it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  49%|████▉     | 21/43 [00:02<00:02, 10.34it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  53%|█████▎    | 23/43 [00:02<00:01, 10.38it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  58%|█████▊    | 25/43 [00:02<00:01, 10.39it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  63%|██████▎   | 27/43 [00:02<00:01, 10.35it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  67%|██████▋   | 29/43 [00:02<00:01, 10.34it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  72%|███████▏  | 31/43 [00:03<00:01, 10.39it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  77%|███████▋  | 33/43 [00:03<00:00, 10.38it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  81%|████████▏ | 35/43 [00:03<00:00, 10.40it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  86%|████████▌ | 37/43 [00:03<00:00, 11.21it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  91%|█████████ | 39/43 [00:03<00:00, 11.80it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE):  95%|█████████▌| 41/43 [00:03<00:00, 10.73it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (PIECEWISE): 100%|██████████| 43/43 [00:04<00:00,  9.54it/s]
+Capturing CUDA graphs (PIECEWISE): 100%|██████████| 43/43 [00:04<00:00, 10.25it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (FULL):   0%|          | 0/25 [00:00<?, ?it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (FULL):  12%|█▏        | 3/25 [00:00<00:00, 25.71it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (FULL):  24%|██▍       | 6/25 [00:00<00:00, 26.05it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (FULL):  36%|███▌      | 9/25 [00:00<00:00, 26.11it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (FULL):  48%|████▊     | 12/25 [00:00<00:00, 26.33it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (FULL):  60%|██████    | 15/25 [00:00<00:00, 26.57it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (FULL):  72%|███████▏  | 18/25 [00:00<00:00, 26.80it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (FULL):  84%|████████▍ | 21/25 [00:00<00:00, 27.32it/s]
+Capturing CUDA graphs (FULL):  96%|█████████▌| 24/25 [00:00<00:00, 27.74it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing CUDA graphs (FULL): 100%|██████████| 25/25 [00:00<00:00, 27.05it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing prefill CUDA graphs (PIECEWISE):   0%|          | 0/43 [00:00<?, ?it/s]
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:52:12 [speculator.py:110] Capturing model for speculator...
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:52:12 [speculator.py:110] Capturing model for speculator...
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:52:12 [speculator.py:110] Capturing model for speculator...
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:52:12 [speculator.py:110] Capturing model for speculator...
+[36m(VLLMEngine pid=48000)[0m 
+Capturing prefill CUDA graphs (PIECEWISE):  37%|███▋      | 16/43 [00:00<00:00, 150.67it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing prefill CUDA graphs (PIECEWISE):  74%|███████▍  | 32/43 [00:00<00:00, 93.23it/s] 
+Capturing prefill CUDA graphs (PIECEWISE): 100%|██████████| 43/43 [00:00<00:00, 112.53it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing prefill CUDA graphs (FULL):   0%|          | 0/25 [00:00<?, ?it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing prefill CUDA graphs (FULL):  72%|███████▏  | 18/25 [00:00<00:00, 175.48it/s]
+Capturing prefill CUDA graphs (FULL): 100%|██████████| 25/25 [00:00<00:00, 183.28it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing decode CUDA graphs (FULL):   0%|          | 0/9 [00:00<?, ?it/s]
+[36m(VLLMEngine pid=48000)[0m 
+Capturing decode CUDA graphs (FULL): 100%|██████████| 9/9 [00:00<00:00, 125.02it/s]
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:52:13 [model_runner.py:1156] Graph capturing finished in 7 secs, took 0.27 GiB
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:52:13 [gpu_worker.py:1015] CUDA graph pool memory: 0.27 GiB (actual), 0.51 GiB (estimated), difference: 0.24 GiB (88.4%).
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:52:13 [gpu_worker.py:1078] Free memory on device (93.45/95.08 GiB) on startup. Desired GPU memory utilization is (0.6, 57.05 GiB). Actual usage is 2.66 GiB for consumed memory (weights + non-torch), 0.96 GiB for peak activation, and 0.27 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=56917652890` (53.01 GiB) to fit into requested memory, or `--kv-cache-memory=96009903104` (89.42 GiB) to fully utilize gpu memory. Current kv cache memory in use is 53.42 GiB.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:52:13 [model_runner.py:1156] Graph capturing finished in 7 secs, took 0.27 GiB
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:52:13 [gpu_worker.py:1015] CUDA graph pool memory: 0.27 GiB (actual), 0.51 GiB (estimated), difference: 0.24 GiB (88.4%).
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:52:13 [gpu_worker.py:1078] Free memory on device (93.27/95.08 GiB) on startup. Desired GPU memory utilization is (0.6, 57.05 GiB). Actual usage is 2.66 GiB for consumed memory (weights + non-torch), 0.96 GiB for peak activation, and 0.27 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=56917652890` (53.01 GiB) to fit into requested memory, or `--kv-cache-memory=95808576512` (89.23 GiB) to fully utilize gpu memory. Current kv cache memory in use is 53.42 GiB.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:52:13 [model_runner.py:1156] Graph capturing finished in 7 secs, took 0.27 GiB
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:52:13 [gpu_worker.py:1015] CUDA graph pool memory: 0.27 GiB (actual), 0.51 GiB (estimated), difference: 0.24 GiB (88.4%).
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:52:13 [gpu_worker.py:1078] Free memory on device (93.22/95.08 GiB) on startup. Desired GPU memory utilization is (0.6, 57.05 GiB). Actual usage is 2.66 GiB for consumed memory (weights + non-torch), 0.96 GiB for peak activation, and 0.27 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=56917652890` (53.01 GiB) to fit into requested memory, or `--kv-cache-memory=95758244864` (89.18 GiB) to fully utilize gpu memory. Current kv cache memory in use is 53.42 GiB.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:52:13 [model_runner.py:1156] Graph capturing finished in 7 secs, took 0.27 GiB
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:52:13 [gpu_worker.py:1015] CUDA graph pool memory: 0.27 GiB (actual), 0.51 GiB (estimated), difference: 0.24 GiB (88.4%).
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:52:13 [gpu_worker.py:1078] Free memory on device (93.22/95.08 GiB) on startup. Desired GPU memory utilization is (0.6, 57.05 GiB). Actual usage is 2.66 GiB for consumed memory (weights + non-torch), 0.96 GiB for peak activation, and 0.27 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=56917652890` (53.01 GiB) to fit into requested memory, or `--kv-cache-memory=95758244864` (89.18 GiB) to fully utilize gpu memory. Current kv cache memory in use is 53.42 GiB.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP3 pid=49263) INFO 12-21 10:52:13 [jit_monitor.py:84] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP0 pid=49262) INFO 12-21 10:52:13 [jit_monitor.py:84] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP1 pid=49265) INFO 12-21 10:52:13 [jit_monitor.py:84] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+[36m(VLLMEngine pid=48000)[0m (Worker_TP2 pid=49264) INFO 12-21 10:52:13 [jit_monitor.py:84] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+[36m(VLLMEngine pid=48000)[0m (EngineCore pid=49016) INFO 12-21 10:52:14 [core.py:395] init engine (profile, create kv cache, warmup model) took 85.65 s (compilation: 38.06 s)
+[36m(VLLMEngine pid=48000)[0m (EngineCore pid=49016) INFO 12-21 10:52:15 [kernel.py:477] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+[36m(VLLMEngine pid=48000)[0m W1221 10:52:16.040000 49016 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:52:16.040000 49016 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:52:16.040000 49016 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:52:16.041000 49016 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:52:16.041000 49016 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:52:16.041000 49016 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:52:16.042000 49016 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:52:16.043000 49016 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:52:16.043000 49016 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:52:16.043000 49016 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:52:16.044000 49016 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=48000)[0m W1221 10:52:16.044000 49016 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=48000)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+[36m(VLLMEngine pid=48000)[0m   warnings.warn(
+[36m(VLLMEngine pid=48000)[0m (EngineCore pid=49016) INFO 12-21 10:52:18 [compilation.py:317] Enabled custom fusions: allreduce_rms
+[36m(VLLMEngine pid=48000)[0m (EngineCore pid=49016) INFO 12-21 10:52:18 [watch_dog.py:183] [Watchdog]Start with timeout=300 check_interval=10 dump_dir=
+[36m(VLLMEngine pid=48000)[0m (EngineCore pid=49016) INFO 12-21 10:52:18 [watch_dog.py:149] [Watchdog]Started thread for engine_0 (pid=49016)
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:18 [entry.py:135] Supported tasks: ['generate']
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) WARNING 12-21 10:52:18 [__init__.py:48] SECURITY WARNING: Development endpoints are enabled! This should NOT be used in production!
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [hf.py:736] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) WARNING 12-21 10:52:19 [model.py:1917] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 0.6, 'top_k': 20, 'top_p': 0.95}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.
+[36m(VLLMEngine pid=48000)[0m INFO:     Started server process [48300]
+[36m(VLLMEngine pid=48000)[0m INFO:     Waiting for application startup.
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [entry.py:139] Starting vLLM server on http://10.200.0.2:15000
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:188] Available routes are:
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /openapi.json, Methods: GET, HEAD
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /docs, Methods: GET, HEAD
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /docs/oauth2-redirect, Methods: GET, HEAD
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /redoc, Methods: GET, HEAD
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /load, Methods: GET
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /version, Methods: GET
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /kv_event_sources, Methods: GET
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /health, Methods: GET
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /health_generate, Methods: GET
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /metrics, Methods: GET
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /tokenize, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /detokenize, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /v1/models, Methods: GET
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /v1/systemone, Methods: POST
+[36m(VLLMEngine pid=48000)[0m (APIServer pid=48300) INFO 12-21 10:52:19 [launcher.py:197] Route: /v1/decisions, Methods: POST
+[
