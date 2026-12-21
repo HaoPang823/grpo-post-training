@@ -1,0 +1,72 @@
+########## ROOT CAUSE (EngineCore fatal) ##########
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574] EngineCore encountered a fatal error.
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574] Traceback (most recent call last):
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 1558, in run_engine_core
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]     engine_core.run_busy_loop()
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/fault_tolerance/engine_core_sentinel.py", line 213, in run_with_fault_tolerance
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]     busy_loop_func(self)
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 1617, in run_busy_loop
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]     self._process_engine_step()
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 1671, in _process_engine_step
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]     outputs, model_executed = self.step_fn()
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]                               ^^^^^^^^^^^^^^
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 773, in step_with_batch_queue
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]     model_output = future.result()
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]                    ^^^^^^^^^^^^^^^
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/multiproc_executor.py", line 113, in result
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]     return super().result()
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]            ^^^^^^^^^^^^^^^^
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]   File "/usr/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]     return self.__get_result()
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]            ^^^^^^^^^^^^^^^^^^^
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]   File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]     raise self._exception
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/multiproc_executor.py", line 117, in _wait_for_response
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]     response = self.aggregate(self.get_response())
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]                               ^^^^^^^^^^^^^^^^^^^
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/multiproc_executor.py", line 525, in get_response
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574]     raise RuntimeError(
+(VLLMEngine pid=16371) (EngineCore pid=17627) ERROR 12-21 10:46:47 [core.py:1574] RuntimeError: Worker failed with error '_C::rotary_embedding: attempted to run this operator with Meta tensors, but there was no fake impl or Meta kernel registered. You may have run into this message while using an operator with PT2 compilation APIs (torch.compile/torch.export); in order to use this operator with those APIs you'll need to add a fake impl. Please see the following for next steps:  https://pytorch.org/tutorials/advanced/custom_ops_landing_page.html', please check the stack trace above for the root cause
+
+########## WORKER STACK (rotary_embedding) ##########
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189] Traceback (most recent call last):
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/multiproc_executor.py", line 1177, in _execute_worker_rpc
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]     output = func(*args, **kwargs)
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]              ^^^^^^^^^^^^^^^^^^^^^
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]   File "/usr/local/lib/python3.12/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]     return func(*args, **kwargs)
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]            ^^^^^^^^^^^^^^^^^^^^^
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu_worker.py", line 1342, in sample_tokens
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]     return self.model_runner.sample_tokens(grammar_output)
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]   File "/usr/local/lib/python3.12/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]     return func(*args, **kwargs)
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]            ^^^^^^^^^^^^^^^^^^^^^
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu/eplb_utils.py", line 57, in wrapper
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]     result = fn(self, *args, **kwargs)
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]              ^^^^^^^^^^^^^^^^^^^^^^^^^
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu/model_runner.py", line 2294, in sample_tokens
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]     draft_tokens = self.speculator.propose(
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]                    ^^^^^^^^^^^^^^^^^^^^^^^^
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]   File "/usr/local/lib/python3.12/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]     return func(*args, **kwargs)
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]            ^^^^^^^^^^^^^^^^^^^^^
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu/spec_decode/dflash/speculator.py", line 582, in propose
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]     self._prepare_graph_replay(
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu/spec_decode/dflash/speculator.py", line 237, in _prepare_graph_replay
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]     self._precompute_context_kv(num_context, num_target_tokens)
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu/spec_decode/dflash/speculator.py", line 391, in _precompute_context_kv
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]     self.model.precompute_and_store_context_kv(
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/qwen3_dflash.py", line 841, in precompute_and_store_context_kv
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]     self.model.precompute_and_store_context_kv(
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/qwen3_dflash.py", line 691, in precompute_and_store_context_kv
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]     ops.rotary_embedding(
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]   File "/usr/local/lib/python3.12/dist-packages/vllm/_custom_ops.py", line 223, in rotary_embedding
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]     torch.ops._C.rotary_embedding(
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]   File "/usr/local/lib/python3.12/dist-packages/torch/_ops.py", line 1350, in __call__
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]     return self._op(*args, **kwargs)
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+(VLLMEngine pid=16371) (Worker_TP2 pid=17878) ERROR 12-21 10:46:47 [multiproc_executor.py:1189] NotImplementedError: _C::rotary_embedding: attempted to run this operator with Meta tensors, but there was no fake impl or Meta kernel registered. You may have run into this message while using an operator with PT2 compilation APIs (torch.compile/torch.export); in order to use this operator with those APIs you'll need to add a fake impl. Please see the following for next steps:  https://pytorch.org/tutorials/advanced/custom_ops_landing_page.html
+
+########## DRAFT TRAINING SUCCESS BEFORE CRASH ##########
+[2026-12-21 10:46:11] draft_group.py:228 - External Draft training: {'trained': 1, 'algorithm': 'dspark', 'draft_version': 1, 'target_weight_version': '1', 'successful_steps': 1, 'loss': 0.8112014349839443, 'top1_accuracy': 0.41854636591478694, 'valid_tokens': 399, 'grad_norm': 7.122293472290039, 'optimizer_steps': 1, 'queue_samples': 2, 'learning_rate': 1e-05, 'accept_rate': 0.4002305798064497, 'expected_accept_length': 2.339023790861431, 'ce_loss': 1.5966662168502808, 'tv_loss': 0.2817499339580536, 'confidence_loss': 0.3979599177837372}
