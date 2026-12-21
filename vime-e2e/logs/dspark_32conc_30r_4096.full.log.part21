@@ -1,0 +1,423 @@
+ne pid=1153337)[0m INFO:     10.200.0.3:38022 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:37938 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38056 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38232 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38214 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:37952 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:   6%|▋         | 16/256 [00:20<05:26,  1.36s/it]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38220 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38236 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:37920 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:37974 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38036 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38052 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:34:38 [loggers.py:335] Engine 000: Avg prompt throughput: 37.6 tokens/s, Avg generation throughput: 5652.0 tokens/s, Running: 32 reqs, Waiting: 200 reqs, GPU KV cache usage: 8.0%, Prefix cache hit rate: 84.0%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:34:38 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.39, Accepted throughput: 3990.54 tokens/s, Drafted throughput: 11665.55 tokens/s, Accepted: 39922 tokens, Drafted: 116704 tokens, Per-position acceptance rate: 0.701, 0.504, 0.377, 0.289, 0.224, 0.170, 0.130, Avg Draft acceptance rate: 34.2%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38280 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38256 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38154 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38246 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38072 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38166 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38142 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:37996 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:37962 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38084 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38148 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:   9%|▉         | 24/256 [00:26<04:16,  1.11s/it]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38250 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  12%|█▎        | 32/256 [00:27<02:41,  1.39it/s]
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:34:48 [loggers.py:335] Engine 000: Avg prompt throughput: 16.9 tokens/s, Avg generation throughput: 5928.5 tokens/s, Running: 32 reqs, Waiting: 188 reqs, GPU KV cache usage: 9.3%, Prefix cache hit rate: 85.0%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:34:48 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.26, Accepted throughput: 4111.65 tokens/s, Drafted throughput: 12725.50 tokens/s, Accepted: 41134 tokens, Drafted: 127309 tokens, Per-position acceptance rate: 0.697, 0.489, 0.356, 0.267, 0.198, 0.147, 0.108, Avg Draft acceptance rate: 32.3%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38344 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38260 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38360 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38512 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38290 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38330 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38558 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38524 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38544 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38410 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38384 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38276 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38286 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38426 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38370 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38400 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38404 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38438 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38396 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  16%|█▌        | 40/256 [00:41<03:55,  1.09s/it]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38418 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:34:58 [loggers.py:335] Engine 000: Avg prompt throughput: 41.5 tokens/s, Avg generation throughput: 5690.6 tokens/s, Running: 32 reqs, Waiting: 168 reqs, GPU KV cache usage: 6.7%, Prefix cache hit rate: 85.6%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:34:58 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.39, Accepted throughput: 4018.12 tokens/s, Drafted throughput: 11751.07 tokens/s, Accepted: 40195 tokens, Drafted: 117551 tokens, Per-position acceptance rate: 0.710, 0.502, 0.374, 0.284, 0.220, 0.171, 0.132, Avg Draft acceptance rate: 34.2%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38532 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38460 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38450 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38484 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38474 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  19%|█▉        | 48/256 [00:45<03:02,  1.14it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38496 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38552 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38560 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38302 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38592 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38314 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38308 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38326 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  22%|██▏       | 56/256 [00:50<02:36,  1.28it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38600 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:35:08 [loggers.py:335] Engine 000: Avg prompt throughput: 31.4 tokens/s, Avg generation throughput: 5483.0 tokens/s, Running: 32 reqs, Waiting: 154 reqs, GPU KV cache usage: 6.7%, Prefix cache hit rate: 85.0%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:35:08 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 2.98, Accepted throughput: 3644.73 tokens/s, Drafted throughput: 12877.97 tokens/s, Accepted: 36461 tokens, Drafted: 128828 tokens, Per-position acceptance rate: 0.657, 0.439, 0.304, 0.217, 0.159, 0.118, 0.087, Avg Draft acceptance rate: 28.3%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38576 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  25%|██▌       | 64/256 [00:53<02:07,  1.50it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38838 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38836 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38860 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38598 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  28%|██▊       | 72/256 [00:58<02:02,  1.51it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38756 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38804 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38770 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38782 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38780 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38796 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38848 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:35:18 [loggers.py:335] Engine 000: Avg prompt throughput: 29.6 tokens/s, Avg generation throughput: 5625.9 tokens/s, Running: 32 reqs, Waiting: 142 reqs, GPU KV cache usage: 9.1%, Prefix cache hit rate: 84.7%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:35:18 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.26, Accepted throughput: 3900.43 tokens/s, Drafted throughput: 12097.04 tokens/s, Accepted: 39019 tokens, Drafted: 121016 tokens, Per-position acceptance rate: 0.685, 0.479, 0.346, 0.263, 0.206, 0.159, 0.119, Avg Draft acceptance rate: 32.2%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38880 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38866 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38870 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38714 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38694 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38704 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38826 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38740 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38724 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38812 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  31%|███▏      | 80/256 [01:08<02:25,  1.21it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38744 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38708 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38754 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  34%|███▍      | 88/256 [01:10<01:48,  1.55it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38882 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  38%|███▊      | 96/256 [01:11<01:16,  2.08it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38620 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:35:28 [loggers.py:335] Engine 000: Avg prompt throughput: 42.7 tokens/s, Avg generation throughput: 5642.8 tokens/s, Running: 32 reqs, Waiting: 127 reqs, GPU KV cache usage: 9.3%, Prefix cache hit rate: 85.1%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:35:28 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.19, Accepted throughput: 3873.85 tokens/s, Drafted throughput: 12407.00 tokens/s, Accepted: 38751 tokens, Drafted: 124110 tokens, Per-position acceptance rate: 0.693, 0.479, 0.341, 0.248, 0.184, 0.138, 0.102, Avg Draft acceptance rate: 31.2%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38660 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38648 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38622 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38670 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38888 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38616 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38684 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38634 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  41%|████      | 104/256 [01:15<01:18,  1.94it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38972 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38996 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38980 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38994 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39020 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38962 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39012 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38948 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  44%|████▍     | 112/256 [01:19<01:13,  1.97it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38918 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38896 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38900 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38920 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38912 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38938 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:38934 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  47%|████▋     | 120/256 [01:22<01:00,  2.26it/s]
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:35:38 [loggers.py:335] Engine 000: Avg prompt throughput: 49.1 tokens/s, Avg generation throughput: 6305.3 tokens/s, Running: 32 reqs, Waiting: 104 reqs, GPU KV cache usage: 6.1%, Prefix cache hit rate: 85.4%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:35:38 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.49, Accepted throughput: 4497.99 tokens/s, Drafted throughput: 12668.01 tokens/s, Accepted: 44982 tokens, Drafted: 126686 tokens, Per-position acceptance rate: 0.726, 0.526, 0.393, 0.298, 0.230, 0.178, 0.134, Avg Draft acceptance rate: 35.5%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39036 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39026 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39050 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39118 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39138 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39090 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39064 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39076 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39182 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39102 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39150 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39122 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39128 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39156 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:35:48 [loggers.py:335] Engine 000: Avg prompt throughput: 33.4 tokens/s, Avg generation throughput: 6159.4 tokens/s, Running: 32 reqs, Waiting: 90 reqs, GPU KV cache usage: 6.7%, Prefix cache hit rate: 85.3%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:35:48 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.51, Accepted throughput: 4405.59 tokens/s, Drafted throughput: 12296.46 tokens/s, Accepted: 44070 tokens, Drafted: 123004 tokens, Per-position acceptance rate: 0.717, 0.522, 0.398, 0.306, 0.239, 0.186, 0.140, Avg Draft acceptance rate: 35.8%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39180 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  50%|█████     | 128/256 [01:33<01:34,  1.35it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39116 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  53%|█████▎    | 136/256 [01:33<01:02,  1.91it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39342 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39368 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39358 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39366 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39384 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39392 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39408 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39430 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  56%|█████▋    | 144/256 [01:36<00:53,  2.09it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39282 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39294 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39248 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39306 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39320 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39256 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39322 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39338 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  59%|█████▉    | 152/256 [01:42<00:55,  1.87it/s]
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:35:58 [loggers.py:335] Engine 000: Avg prompt throughput: 26.6 tokens/s, Avg generation throughput: 5932.6 tokens/s, Running: 32 reqs, Waiting: 72 reqs, GPU KV cache usage: 7.6%, Prefix cache hit rate: 85.4%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:35:58 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.33, Accepted throughput: 4150.66 tokens/s, Drafted throughput: 12491.77 tokens/s, Accepted: 41522 tokens, Drafted: 124964 tokens, Per-position acceptance rate: 0.714, 0.506, 0.369, 0.270, 0.201, 0.152, 0.114, Avg Draft acceptance rate: 33.2%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39224 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39170 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39580 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39418 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39164 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39570 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39412 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39642 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:36:08 [loggers.py:335] Engine 000: Avg prompt throughput: 8.8 tokens/s, Avg generation throughput: 5638.0 tokens/s, Running: 32 reqs, Waiting: 64 reqs, GPU KV cache usage: 11.2%, Prefix cache hit rate: 85.6%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:36:08 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.33, Accepted throughput: 3946.07 tokens/s, Drafted throughput: 11862.31 tokens/s, Accepted: 39472 tokens, Drafted: 118657 tokens, Per-position acceptance rate: 0.712, 0.511, 0.369, 0.274, 0.205, 0.150, 0.108, Avg Draft acceptance rate: 33.3%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39434 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39210 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  59%|█████▉    | 152/256 [01:53<00:55,  1.87it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39192 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39470 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39632 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39524 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39612 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39458 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39444 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39278 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39620 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39240 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39488 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39482 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39500 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  62%|██████▎   | 160/256 [01:55<01:25,  1.12it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39264 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  66%|██████▌   | 168/256 [01:55<00:55,  1.59it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39516 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39646 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39596 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  69%|██████▉   | 176/256 [01:57<00:38,  2.07it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39552 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39568 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39560 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39540 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39578 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  72%|███████▏  | 184/256 [02:00<00:33,  2.13it/s]
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:36:18 [loggers.py:335] Engine 000: Avg prompt throughput: 58.6 tokens/s, Avg generation throughput: 6246.7 tokens/s, Running: 32 reqs, Waiting: 40 reqs, GPU KV cache usage: 7.0%, Prefix cache hit rate: 85.1%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:36:18 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.41, Accepted throughput: 4418.19 tokens/s, Drafted throughput: 12823.11 tokens/s, Accepted: 44197 tokens, Drafted: 128275 tokens, Per-position acceptance rate: 0.744, 0.535, 0.383, 0.280, 0.206, 0.153, 0.112, Avg Draft acceptance rate: 34.5%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39770 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39762 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39730 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39732 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39820 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39856 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39838 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39746 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39662 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39800 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:36:28 [loggers.py:335] Engine 000: Avg prompt throughput: 19.2 tokens/s, Avg generation throughput: 5253.2 tokens/s, Running: 32 reqs, Waiting: 30 reqs, GPU KV cache usage: 9.5%, Prefix cache hit rate: 85.2%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:36:28 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.08, Accepted throughput: 3548.19 tokens/s, Drafted throughput: 11944.57 tokens/s, Accepted: 35495 tokens, Drafted: 119490 tokens, Per-position acceptance rate: 0.697, 0.477, 0.330, 0.224, 0.157, 0.112, 0.083, Avg Draft acceptance rate: 29.7%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39668 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  72%|███████▏  | 184/256 [02:13<00:33,  2.13it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39798 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  75%|███████▌  | 192/256 [02:13<00:52,  1.22it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39760 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39764 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39674 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39686 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39870 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39822 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39854 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39784 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  78%|███████▊  | 200/256 [02:16<00:38,  1.47it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39676 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39714 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39698 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39702 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  81%|████████▏ | 208/256 [02:17<00:25,  1.89it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39898 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39888 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:36:38 [loggers.py:335] Engine 000: Avg prompt throughput: 39.8 tokens/s, Avg generation throughput: 5620.1 tokens/s, Running: 32 reqs, Waiting: 14 reqs, GPU KV cache usage: 8.3%, Prefix cache hit rate: 85.4%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:36:38 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.09, Accepted throughput: 3806.25 tokens/s, Drafted throughput: 12718.70 tokens/s, Accepted: 38076 tokens, Drafted: 127232 tokens, Per-position acceptance rate: 0.684, 0.469, 0.328, 0.233, 0.168, 0.122, 0.089, Avg Draft acceptance rate: 29.9%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40018 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39872 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39926 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39912 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39924 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40056 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40022 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40010 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39932 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39946 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40066 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40048 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:36:48 [loggers.py:335] Engine 000: Avg prompt throughput: 40.7 tokens/s, Avg generation throughput: 5507.6 tokens/s, Running: 32 reqs, Waiting: 2 reqs, GPU KV cache usage: 9.8%, Prefix cache hit rate: 85.4%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:36:48 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.20, Accepted throughput: 3790.28 tokens/s, Drafted throughput: 12032.93 tokens/s, Accepted: 37978 tokens, Drafted: 120568 tokens, Per-position acceptance rate: 0.697, 0.486, 0.347, 0.253, 0.184, 0.136, 0.102, Avg Draft acceptance rate: 31.5%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39950 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40020 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40110 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40012 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40076 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40064 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39966 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40124 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40080 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40094 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39964 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  84%|████████▍ | 216/256 [02:36<00:43,  1.08s/it]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40102 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40036 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  91%|█████████ | 232/256 [02:37<00:14,  1.69it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39954 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39992 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39974 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39986 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40126 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40140 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:39994 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  94%|█████████▍| 240/256 [02:42<00:09,  1.65it/s]
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:36:58 [loggers.py:335] Engine 000: Avg prompt throughput: 0.8 tokens/s, Avg generation throughput: 5174.4 tokens/s, Running: 14 reqs, Waiting: 0 reqs, GPU KV cache usage: 5.8%, Prefix cache hit rate: 85.7%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:36:58 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.46, Accepted throughput: 3683.60 tokens/s, Drafted throughput: 10469.73 tokens/s, Accepted: 36844 tokens, Drafted: 104720 tokens, Per-position acceptance rate: 0.728, 0.534, 0.397, 0.297, 0.221, 0.165, 0.121, Avg Draft acceptance rate: 35.2%
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40138 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40142 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40146 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40156 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40168 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40180 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation:  97%|█████████▋| 248/256 [02:44<00:04,  1.88it/s]
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40186 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40188 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40216 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40220 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40202 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40246 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40234 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:40252 - "POST /inference/v1/generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m 
+Rollout generation: 100%|██████████| 256/256 [02:47<00:00,  2.16it/s]
+Rollout generation: 100%|██████████| 256/256 [02:47<00:00,  1.53it/s]
+[36m(RolloutManager pid=1156085)[0m [2026-12-14 12:37:02] vllm_rollout.py:844 - Finish rollout: ['<|im_start|>user\nSolve the following math problem step by step. The last line of your response should be of the form Answer: \\boxed{$Answer} where $Answer is the answer to the problem.\n\nThe sequence of integers in the row of squares and in each of the two columns of squares form three distinct arithmetic sequences. What is the value of $N$?\n\n[asy]\nunitsize(0.35inch);\ndraw((0,0)--(7,0)--(7,1)--(0,1)--cycle);\ndraw((1,0)--(1,1));\ndraw((2,0)--(2,1));\ndraw((3,0)--(3,1));\ndraw((4,0)--(4,1));\ndraw((5,0)--(5,1));\ndraw((6,0)--(6,1));\ndraw((6,2)--(7,2)--(7,-4)--(6,-4)--cycle);\ndraw((6,-1)--(7,-1));\ndraw((6,-2)--(7,-2));\ndraw((6,-3)--(7,-3));\ndraw((3,0)--(4,0)--(4,-3)--(3,-3)--cycle);\ndraw((3,-1)--(4,-1));\ndraw((3,-2)--(4,-2));\nlabel("21",(0.5,0.8),S);\nlabel("14",(3.5,-1.2),S);\nlabel("18",(3.5,-2.2),S);\nlabel("$N$",(6.5,1.8),S);\nlabel("-17",(6.5,-3.2),S);\n[/asy]\n\nRemember to put your answer on its own line after "Answer:".<|im_end|>\n<|im_start|>assistant\n<think>\nOkay, let me try to figure out this problem. So, there\'s an Asymptote figure provided, and I need to find the value of N. The problem says that the sequence of integers in the row of squares and in each of the two columns of squares form three distinct arithmetic sequences. \n\nFirst, I need to visualize the diagram based on the Asymptote code. Let me parse the Asymptote code to understand the structure. The first part draws a row of squares from (0,0) to (7,0) to (7,1) to (0,1), which seems to be a horizontal row of 7 squares? Wait, the coordinates go from 0 to 7 in the x-direction, but the y-direction is from 0 to 1. Then there are vertical lines at x=1,2,3,4,5,6, dividing the row into 7 squares? Wait, if it\'s from (0,0) to (7,0) to (7,1) to (0,1), then that\'s a rectangle of width 7 units and height 1 unit. Divided into seven squares? Each square would be 1 unit in width and 1 unit in height. But the coordinates are from 0 to 7 in the x-direction, so that would be 7 squares along the row. Then there are lines drawn at x=1,2,3,4,5,6, which are vertical lines dividing the rectangle into seven columns. So, the top row is seven squares, each labeled from left to right as positions 0 to 6? Wait, but the Asymptote labels are at positions (0.5, 0.8) for "21", which is the first square in the top row. Then there are labels for "14", "18" in the lower part, and N at (6.5,1.8), which is the top right square? Wait, the Asymptote code also draws some vertical lines on the right side. There\'s a rectangle from (6,2) to (7,2) to (7,-4) to (6,-4), so that\'s a vertical column on the right side, going down from y=2 to y=-4, which is 6 units long. Then there are horizontal lines at y=-1, -2, -3, dividing that column into 4 sections? Wait, from y=2 to y=-4 is a total vertical length of 6 units. But with lines at -1, -2, -3, so maybe 4 segments? Wait, from y=2 down to y=-4 is 6 units. The lines are drawn at y=-1, -2, -3, which would divide that column into segments between 2 to -1, -1 to -2, -2 to -3, and -3 to -4. So that\'s four segments? So that column has four squares? Then there\'s another rectangle drawn from (3,0) to (4,0) to (4,-3) to (3,-3), which is another column on the left side, going down from y=0 to y=-3. That column is divided into horizontal segments at y=-1 and -2, so three segments? So that\'s three squares? Hmm. \n\nSo, the problem mentions that the row of squares and each of the two columns of squares form three distinct arithmetic sequences. So, there\'s one row (the top row with seven squares?), and two columns (the right column with four squares? Or maybe the left column with three squares? But the problem says "each of the two columns"—so maybe the two columns are the right column and the left column? Wait, but the Asymptote code shows a row on top, and then a vertical column on the right side, and another vertical column on the left? Or maybe there\'s another column? Let me try to reconstruct the diagram.\n\nThe Asymptote code draws:\n\n- A horizontal row from (0,0) to (7,0) to (7,1) to (0,1). So that\'s the top row, seven squares in a row, each of size 1x1.\n\n- Then, vertical lines at x=1,2,3,4,5,6 dividing the top row into seven squares.\n\n- Then, on the right side, a vertical rectangle from (6,2) to (7,2) to (7,-4) to (6,-4). So that\'s a vertical column starting at (6,2) going down to (6,-4). Then with horizontal lines at (6,-1), (6,-2), (6,-3). So that\'s four squares: from y=2 to y=-1, then y=-1 to y=-2, y=-2 to y=-3, and y=-3 to y=-4. So four squares in that column. But the labels given are N at (6.5,1.8), which is in the top part of the right column. The label "-17" is at (6.5, -3.2), which is the bottom of that column? So that column is four squares, with the first one (top) being N, then the next one, then the next, then -17. \n\nThen, another rectangle from (3,0) to (4,0) to (4,-3) to (3,-3). So that\'s a vertical column on the left side, from x=3 to x=4, from y=0 down to y=-3. It\'s divided by horizontal lines at y=-1 and y=-2. So that column has three squares: from y=0 to y=-1, y=-1 to y=-2, and y=-2 to y=-3. The label "14" is at (3.5, -1.2), which is the middle of the second square (since -1.2 is between -1 and -2? Wait, (3.5, -1.2) is in the middle of the square from y=-1 to y=-2? Wait, the square is from y=-1 to y=-2? Wait, if the square is between y=-1 and y=-2, then the center would be at y=-1.5. But the label is at -1.2, which is a bit higher. Maybe the coordinate system is different. Alternatively, maybe it\'s the square from y=0 to y=-1, then y=-1 to y=-2, then y=-2 to y=-3. The label "14" is at (3.5, -1.2), which is just below the middle of the second square (from y=-1 to y=-2). So that\'s the middle square of the left column? Wait, but the label is 14. Also, there is another label "18" at (3.5, -2.2), which would be in the third square, the bottom one?\n\nSo, the left column has three squares. The top one is from y=0 to y=-1, middle from -1 to -2, bottom from -2 to -3. The label "14" is in the middle square, and "18" is in the bottom square. Also, the top row has a label "21" in the first square (leftmost) of the top row.\n\nNow, the problem says that the row of squares and each of the two columns form three distinct arithmetic sequences. So, the top row is an arithmetic sequence, the right column is an arithmetic sequence, and the left column is also an arithmetic sequence. The three sequences are distinct.\n\nSo, the top row has 7 squares. Let me denote them as a1, a2, a3, a4, a5, a6, a7. The right column (the vertical column on the right side) has four squares: N (top), let\'s call them b1, b2, b3, b4. The left column (the vertical column on the left side) has three squares: c1, c2, c3. \n\nWait, but the problem says "the sequence of integers in the row of squares and in each of the two columns of squares form three distinct arithmetic sequences." So the three sequences are the row (7 elements), the right column (4 elements), and the left column (3 elements). These are three distinct arithmetic sequences. Therefore, each of these sequences must be arithmetic.\n\nGiven that, we need to find N, which is the top square of the right column.\n\nWe are given labels:\n\n- In the top row, the first square is 21. So a1 = 21.\n\n- In the left column, the middle square (c2) is 14.\n\n- In the left column, the bottom square (c3) is 18.\n\n- In the right column, the bottom square (b4) is -17.\n\nAlso, N is the top square of the right column (b1).\n\nSo, let\'s try to write equations based on the arithmetic sequences.\n\nFirst, the left column (c1, c2, c3) is an arithmetic sequence. Given that c2 = 14, c3 = 18. Let\'s denote the common difference as d1.\n\nIn an arithmetic sequence, each term is the previous plus d. So, c2 = c1 + d1, and c3 = c2 + d1.\n\nSo, c3 = c1 + 2d1. But we know c3 is 18, c2 is 14. Therefore, 14 + d1 = 18. So, d1 = 18 - 14 = 4. Therefore, the common difference for the left column is 4.\n\nSo, c1 = c2 - d1 = 14 - 4 = 10. Therefore, the left column is 10, 14, 18.\n\nNow, we need to check if this is consistent with other parts. But maybe not yet. Let\'s look at the right column. The right column is b1 (N), b2, b3, b4 (-17). This is an arithmetic sequence. Let\'s denote the common difference as d2. Then:\n\nb4 = b1 + 3d2 = -17.\n\nSo, N + 3d2 = -17. Equation (1): N + 3d2 = -17.\n\nNow, the top row is a1, a2, a3, a4, a5, a6, a7, which is arithmetic. The first term is 21. Let\'s denote the common difference as d3. So, a1 = 21, a2 = 21 + d3, a3 = 21 + 2d3, ..., a7 = 21 + 6d3.\n\nBut how do we relate the top row to the columns? Because the left column is connected to the top row? Wait, the left column\'s first square (c1) is in the same row as the top squares? Wait, the left column is the vertical column on the left side. The bottom of that column is at y=-3. But the top row is at y=0. So, the c1 is in the square from (3,0) to (4,0) to (4,-1) to (3,-1), so that is the top square of the left column. Therefore, c1 is the top square of the left column, which is in the top row? Wait, the top row is from y=0 to y=1. The left column\'s top square is at y=0 to y=-1? Wait, coordinates are a bit confusing here.\n\nAlternatively, maybe each square is a unit square. The top row is horizontal, so the top row has squares in the same row. The left column is vertical, starting at (3,0) to (4,0) to (4,-3) to (3,-3). So the top square of the left column is from (3,0) to (4,0) to (4,-1) to (3,-1). Therefore, this square is located at the top of the left column, but that square is also in the same row as the top row? Wait, if the top row is at y between 0 and 1, then the square from (3,0) to (4,0) to (4,-1) to (3,-1) is partially overlapping with the top row? Maybe the square is in the same column? Wait, maybe the top row is separate from the columns? Maybe the columns are separate from the top row?\n\nWait, maybe the Asymptote code is drawing the top row as a horizontal row of squares, then on the right side, a vertical column, and on the left side, another vertical column, but these columns might not be connected to the top row. However, the problem says "the sequence of integers in the row of squares and in each of the two columns of squares form three distinct arithmetic sequences." Therefore, the row and the two columns are separate sequences, but they might share some values? For example, maybe the top square of the left column is part of the top row? Let me think.\n\nLooking at the Asymptote code, the top row is drawn from (0,0) to (7,0) to (7,1) to (0,1). So that\'s a horizontal row. Then the left column is from (3,0) to (4,0) to (4,-3) to (3,-3). So, the square from (3,0) to (4,0) to (4,-1) to (3,-1) is part of both the top row and the left column? Wait, if the top row is from y=0 to y=1, then the square from (3,0) to (4,0) to (4,-1) to (3,-1) has a part in the top row (from y=0 to y=-1)? Wait, no, the square is between y=0 and y=-1? That would be below the top row (which is at y=0). Wait, maybe the top row is just the horizontal line at y=0 to y=1. Then the square at (3,0) to (4,0) to (4,-1) to (3,-1) is below the top row? So maybe these columns and the row are separate? Then, there are three sequences: the top row (separate), the left column (separate), and the right column (separate). But then how are they connected? Unless there are overlapping squares?\n\nAlternatively, maybe the top row is connected to the columns. For example, the left column\'s top square is part of the top row. The top row has seven squares, and the left column\'s top square would be one of them. Similarly, the right column\'s top square is part of the top row? Let\'s think.\n\nIf the top row is seven squares, labeled from left to right. The left column is on the left side, with its top square being the first square of the top row? Wait, but in the Asymptote code, the left column is drawn from (3,0) to (4,0) to (4,-3) to (3,-3). The square from x=3 to 4 and y=0 to -1 is the top square of the left column. However, the top row is from x=0 to 7, y=0 to 1. Therefore, the square at (3,0) to (4,0) to (4,-1) to (3,-1) is actually overlapping with the top row at y=0 to y=-1? Maybe the square is split between the top row and the column? But that complicates things. Alternatively, maybe the top row is only the horizontal row, and the columns are separate. Therefore, there\'s no overlap. However, the problem says the sequences are in the row and in each column, so they must be connected somehow. \n\nAlternatively, maybe there\'s a square that is in both the top row and the left column. For example, the square in position (3,0) to (4,0) to (4,-1) to (3,-1) is part of the top row? Wait, no, because the top row is at y=0 to y=1. If the square is from y=0 to y=-1, then it\'s below the top row. So maybe that square is not part of the top row. Therefore, perhaps the three sequences are separate: the top row (seven elements), the right column (four elements), and the left column (three elements). However, given that the problem says "the sequence of integers in the row of squares and in each of the two columns of squares form three distinct arithmetic sequences," it\'s possible that some numbers are shared between the sequences. \n\nWait, but maybe there is a square that is part of both the row and the column? For example, maybe the square at (3,0) is part of the top row and the left column? Wait, but the coordinates are confusing. Alternatively, maybe the top row is horizontal, and the columns are vertical, but they share some squares. For example, the top row is seven squares, and two columns, each with multiple squares. Maybe the left column is part of the top row and the right column is also part of the top row?\n\nAlternatively, maybe the top row is the first row, and the columns are vertical columns going down. For example, the right column has four squares, one of which is the top square, which is in the top row, and the left column has three squares, one of which is also in the top row. \n\nBut in the Asymptote code, the left column is drawn from (3,0) to (4,0) to (4,-3) to (3,-3). So the top square of that column is from (3,0) to (4,0) to (4,-1) to (3,-1). Therefore, if the top row is at y=0 to y=1, then this square is only partially in the top row. So maybe the square is considered part of the top row? If that\'s the case, then the top row includes the left column\'s top square and the right column\'s top square? Wait, but the right column\'s top square is at (6,0) to (7,0) to (7,-1) to (6,-1), which is also partially in the top row. So maybe the top row has seven squares, and the two columns each have squares that are in the top row. \n\nSo, in that case, the top row has squares that are also part of the left column and right column. Therefore, the left column\'s top square is part of the top row, and the right column\'s top square is also part of the top row. Let me try to think of that. \n\nSo, the top row has seven squares, which are labeled as a1 to a7 (left'], label: -7, reward: 0
+[36m(RolloutManager pid=1156085)[0m [2026-12-14 12:37:02] rollout_metrics.py:293 - perf 8: {'rollout/response_len/mean': 3719.0234375, 'rollout/response_len/median': 4096.0, 'rollout/response_len/max': 4096, 'rollout/response_len/min': 1009, 'rollout/zero_std/count_0': 14, 'rollout/zero_std/count_1': 7, 'rollout/spec_accept_rate': 0.35849325310387903, 'rollout/spec_accept_length': 3.5082903545077415, 'rollout/prefix_cache_hit_rate': 0.8566350710900474, 'rollout/avg_cached_tokens_per_sample': 135.5625, 'rollout/repetition_frac': 0.0, 'perf/rollout_time': 167.20153999328613, 'perf/tokens_per_gpu_per_sec': 2847.073059369638, 'perf/longest_sample_tokens_per_sec': 24.49738202270429, 'perf/effective_tokens_per_gpu_per_sec': 2847.073059369638, 'perf/longest_effective_sample_tokens_per_sec': 24.49738202270429, 'perf/request/e2e_latency/mean': 89.28423804050362, 'perf/request/e2e_latency/median': 90.33202750911005, 'perf/request/e2e_latency/max': 166.23613344784826, 'perf/request/e2e_latency/min': 4.321024967823178, 'perf/request/queue_time/mean': 69.22714317796454, 'perf/request/queue_time/median': 70.98994487943128, 'perf/request/queue_time/max': 153.31510837282985, 'perf/request/queue_time/min': 8.251052349805832e-06, 'perf/decode/throughput/mean': 198.7225286830799, 'perf/decode/throughput/median': 201.93411854608848, 'perf/decode/throughput/max': 320.96528583774545, 'perf/decode/throughput/min': 110.01876593581716}
+[36m(ServingCluster pid=1152295)[0m [2026-12-14 12:37:03] health_monitor.py:81 - Pausing health monitor...
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:54996 - "GET /health_generate HTTP/1.1" 200 OK
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:03] timer.py:24 - Timer data_preprocess start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:03] timer.py:32 - Timer data_preprocess end (elapsed: 0.1s)
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:03] timer.py:32 - Timer train_wait end (elapsed: 197.2s)
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:03] timer.py:24 - Timer train start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:03] timer.py:24 - Timer log_probs start
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   0%|          | 0/94 [00:00<?, ?microbatch/s][2026-12-14 12:37:03] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:03] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   1%|          | 1/94 [00:00<00:52,  1.78microbatch/s][2026-12-14 12:37:04] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:04] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   2%|▏         | 2/94 [00:01<00:52,  1.76microbatch/s][2026-12-14 12:37:04] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:05] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   3%|▎         | 3/94 [00:01<00:52,  1.72microbatch/s][2026-12-14 12:37:05] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:05] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   4%|▍         | 4/94 [00:02<00:53,  1.69microbatch/s][rank0]:[W1214 12:37:05.533258696 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4668260352 bytes (free: 3523411968, total: 102087458816).
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:05] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:06] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.4s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   5%|▌         | 5/94 [00:03<00:55,  1.61microbatch/s][2026-12-14 12:37:06] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:06] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   6%|▋         | 6/94 [00:03<00:54,  1.62microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:07] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:07] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   7%|▋         | 7/94 [00:04<00:53,  1.64microbatch/s][2026-12-14 12:37:07] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:08] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.4s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:   9%|▊         | 8/94 [00:04<00:45,  1.87microbatch/s]
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:37:08 [loggers.py:335] Engine 000: Avg prompt throughput: 0.1 tokens/s, Avg generation throughput: 1384.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 85.7%
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 12:37:08 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 3.63, Accepted throughput: 1005.36 tokens/s, Drafted throughput: 2672.23 tokens/s, Accepted: 10055 tokens, Drafted: 26726 tokens, Per-position acceptance rate: 0.752, 0.568, 0.427, 0.325, 0.243, 0.182, 0.136, Avg Draft acceptance rate: 37.6%
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:08] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:08] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  10%|▉         | 9/94 [00:05<00:46,  1.84microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:08] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:09] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  11%|█         | 10/94 [00:05<00:45,  1.84microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:09] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:09] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  12%|█▏        | 11/94 [00:06<00:45,  1.81microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:10] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:11] timer.py:32 - Timer draft_feature_forward end (elapsed: 1.7s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  13%|█▎        | 12/94 [00:08<01:19,  1.03microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:11] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:12] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  14%|█▍        | 13/94 [00:08<01:04,  1.27microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:12] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:12] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  15%|█▍        | 14/94 [00:09<00:58,  1.36microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:12] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:13] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  16%|█▌        | 15/94 [00:09<00:54,  1.46microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:13] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:13] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  17%|█▋        | 16/94 [00:10<00:50,  1.55microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:14] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:14] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  18%|█▊        | 17/94 [00:10<00:47,  1.63microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:14] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:14] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  19%|█▉        | 18/94 [00:11<00:45,  1.67microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:15] timer.py:24 - Timer draft_feature_forward start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:15] timer.py:32 - Timer draft_feature_forward end (elapsed: 0.3s)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+actor forward:  20%|██        | 19/94 [00:12<00:44,  1.67microbatch/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 12:37:15] timer.py:24 - Timer draft_feat
