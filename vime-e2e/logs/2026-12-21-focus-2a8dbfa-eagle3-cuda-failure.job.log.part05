@@ -1,0 +1,556 @@
+   raise ValueError(
+torch._inductor.exc.InductorError: LoweringException: ValueError: Invalid FlexAttention decode kernel options: Q and KV block sizes must be divisible by the selected tile sizes. Got SPARSE_Q_BLOCK_SIZE=128, SPARSE_KV_BLOCK_SIZE=128, and BLOCK_M=256, BLOCK_N=64. Pass compatible values with kernel_options. Available decode tuning options are BLOCK_M, BLOCK_N, num_warps, and num_stages; use the fwd_ prefix to set decode-only options. For example: kernel_options={'fwd_BLOCK_M': 32, 'fwd_BLOCK_N': 64, 'fwd_num_stages': 1, 'fwd_num_warps': 4}. If you did not pin these options, compiling with mode='max-autotune-no-cudagraphs' can also fix this by trying more FlexAttention configs.
+  target: flex_attention
+  args[0]: TensorBox(StorageBox(
+    ComputedBuffer(name='buf8', layout=FixedLayout('cuda:0', torch.bfloat16, size=[1, 32, 62, 128], stride=[253952, 7936, 128, 1]), data=Pointwise(
+      'cuda',
+      torch.bfloat16,
+      def inner_fn(index):
+          _, i1, i2, i3 = index
+          tmp0 = ops.load(buf2, i3 + 128 * i1 + 4096 * i2)
+          tmp1 = ops.load(primals_5, i3 + 128 * i2)
+          tmp2 = tmp0 * tmp1
+          tmp3 = ops.index_expr(i3, torch.int64)
+          tmp4 = ops.constant(0, torch.int64)
+          tmp5 = ops.index_expr(64, torch.int64)
+          tmp6 = tmp3 >= tmp4
+          tmp7 = tmp3 < tmp5
+          tmp8 = ops.load(buf2, 64 + 128 * i1 + 4096 * i2 + Identity(i3))
+          tmp9 = -tmp8
+          tmp10 = ops.masked(tmp7, tmp9, 0.0)
+          tmp11 = ops.index_expr(64, torch.int64)
+          tmp12 = ops.index_expr(128, torch.int64)
+          tmp13 = tmp3 >= tmp11
+          tmp14 = tmp3 < tmp12
+          tmp15 = ops.load(buf2, 128 * i1 + 4096 * i2 + Identity(-64 + i3))
+          tmp16 = ops.masked(tmp13, tmp15, 0.0)
+          tmp17 = ops.where(tmp7, tmp10, tmp16)
+          tmp18 = ops.load(primals_6, i3 + 128 * i2)
+          tmp19 = tmp17 * tmp18
+          tmp20 = tmp2 + tmp19
+          return tmp20
+      ,
+      ranges=[1, 32, 62, 128],
+      origin_node=clone_2,
+      origins=OrderedSet([clone_2, add, mul, permute_1, view_2, vie...,
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 257, in forward,
+          attn_output, attn_weights = attention_interface(,
+                                      ^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/attention.py", line 51, in flex_attention_forward,
+          query = query.contiguous(),
+                  ^^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 248, in forward,
+          query_states, key_states = apply_rotary_pos_emb(query_states, key_states, cos, sin),
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 147, in apply_rotary_pos_emb,
+          q_embed = (q * cos) + (rotate_half(q) * sin),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 248, in forward,
+          query_states, key_states = apply_rotary_pos_emb(query_states, key_states, cos, sin),
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 147, in apply_rotary_pos_emb,
+          q_embed = (q * cos) + (rotate_half(q) * sin),
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 243, in forward,
+          query_states = self.q_proj(hidden_states).view(hidden_shape).transpose(1, 2),
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 248, in forward,
+          query_states, key_states = apply_rotary_pos_emb(query_states, key_states, cos, sin),
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 145, in apply_rotary_pos_emb,
+          cos = cos.unsqueeze(unsqueeze_dim),
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 248, in forward,
+          query_states, key_states = apply_rotary_pos_emb(query_states, key_states, cos, sin),
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 147, in apply_rotary_pos_emb,
+          q_embed = (q * cos) + (rotate_half(q) * sin),
+                                 ^^^^^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 248, in forward,
+          query_states, key_states = apply_rotary_pos_emb(query_states, key_states, cos, sin),
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 147, in apply_rotary_pos_emb,
+          q_embed = (q * cos) + (rotate_half(q) * sin),
+                                 ^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 123, in rotate_half,
+          return torch.cat((-x2, x1), dim=-1),
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 248, in forward,
+          query_states, key_states = apply_rotary_pos_emb(query_states, key_states, cos, sin),
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 147, in apply_rotary_pos_emb,
+          q_embed = (q * cos) + (rotate_half(q) * sin),
+                                 ^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 123, in rotate_half,
+          return torch.cat((-x2, x1), dim=-1),
+                            ^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 248, in forward,
+          query_states, key_states = apply_rotary_pos_emb(query_states, key_states, cos, sin),
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 147, in apply_rotary_pos_emb,
+          q_embed = (q * cos) + (rotate_half(q) * sin),
+                                 ^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 122, in rotate_half,
+          x2 = x[..., x.shape[-1] // 2 :],
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 248, in forward,
+          query_states, key_states = apply_rotary_pos_emb(query_states, key_states, cos, sin),
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 147, in apply_rotary_pos_emb,
+          q_embed = (q * cos) + (rotate_half(q) * sin),
+                                 ^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 121, in rotate_half,
+          x1 = x[..., : x.shape[-1] // 2],
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 248, in forward,
+          query_states, key_states = apply_rotary_pos_emb(query_states, key_states, cos, sin),
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 146, in apply_rotary_pos_emb,
+          sin = sin.unsqueeze(unsqueeze_dim),
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+      ,
+      }
+    ), _split_size=None, _original_inner_fn=None, _original_ranges=None, _original_reduction_ranges=None)
+  ))
+  args[1]: TensorBox(StorageBox(
+    ComputedBuffer(name='buf9', layout=FixedLayout('cuda:0', torch.bfloat16, size=[1, 8, 62, 128], stride=[63488, 7936, 128, 1]), data=Pointwise(
+      'cuda',
+      torch.bfloat16,
+      def inner_fn(index):
+          _, i1, i2, i3 = index
+          tmp0 = ops.load(buf7, i3 + 128 * i1 + 1024 * i2)
+          return tmp0
+      ,
+      ranges=[1, 8, 62, 128],
+      origin_node=clone_3,
+      origins=OrderedSet([clone_3]),
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 257, in forward,
+          attn_output, attn_weights = attention_interface(,
+                                      ^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/attention.py", line 52, in flex_attention_forward,
+          key = key.contiguous(),
+                ^^^^^^^^^^^^^^^^,
+      ,
+      }
+    ), _split_size=None, _original_inner_fn=None, _original_ranges=None, _original_reduction_ranges=None)
+  ))
+  args[2]: TensorBox(StorageBox(
+    ComputedBuffer(name='buf10', layout=FixedLayout('cuda:0', torch.bfloat16, size=[1, 8, 62, 128], stride=[63488, 7936, 128, 1]), data=Pointwise(
+      'cuda',
+      torch.bfloat16,
+      def inner_fn(index):
+          _, i1, i2, i3 = index
+          tmp0 = ops.load(buf6, i3 + 128 * i1 + 1024 * i2)
+          return tmp0
+      ,
+      ranges=[1, 8, 62, 128],
+      origin_node=clone_4,
+      origins=OrderedSet([clone_4, permute_5, view_8, view_7]),
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 257, in forward,
+          attn_output, attn_weights = attention_interface(,
+                                      ^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/attention.py", line 53, in flex_attention_forward,
+          value = value.contiguous(),
+                  ^^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 245, in forward,
+          value_states = self.v_proj(hidden_states).view(hidden_shape).transpose(1, 2),
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+      ,
+      }
+    ), _split_size=None, _original_inner_fn=None, _original_ranges=None, _original_reduction_ranges=None)
+  ))
+  args[3]: Subgraph(name='sdpa_score0', graph_module=<lambda>(), inductor_config_patches=None, graph=None)
+  args[4]: (62, 62, TensorBox(StorageBox(
+    InputBuffer(name='primals_8', layout=FixedLayout('cuda:0', torch.int32, size=[1, 1, 1], stride=[1, 1, 1]))
+  )), TensorBox(StorageBox(
+    InputBuffer(name='primals_7', layout=FixedLayout('cuda:0', torch.int32, size=[1, 1, 1, 1], stride=[1, 1, 1, 1]))
+  )), TensorBox(StorageBox(
+    InputBuffer(name='primals_10', layout=FixedLayout('cuda:0', torch.int32, size=[1, 1, 1], stride=[1, 1, 1]))
+  )), TensorBox(StorageBox(
+    InputBuffer(name='primals_11', layout=FixedLayout('cuda:0', torch.int32, size=[1, 1, 1, 1], stride=[1, 1, 1, 1]))
+  )), TensorBox(StorageBox(
+    InputBuffer(name='primals_12', layout=FixedLayout('cuda:0', torch.int32, size=[1, 1, 1], stride=[1, 1, 1]))
+  )), TensorBox(StorageBox(
+    InputBuffer(name='primals_13', layout=FixedLayout('cuda:0', torch.int32, size=[1, 1, 1, 1], stride=[1, 1, 1, 1]))
+  )), TensorBox(StorageBox(
+    InputBuffer(name='primals_14', layout=FixedLayout('cuda:0', torch.int32, size=[1, 1, 1], stride=[1, 1, 1]))
+  )), TensorBox(StorageBox(
+    InputBuffer(name='primals_15', layout=FixedLayout('cuda:0', torch.int32, size=[1, 1, 1, 1], stride=[1, 1, 1, 1]))
+  )), None, None, None, None, 128, 128, Subgraph(name='sdpa_mask0', graph_module=<lambda>(), inductor_config_patches=None, graph=None))
+  args[5]: 0.08838834764831845
+  args[6]: {'BACKEND': 'AUTO', 'PRESCALE_QK': False, 'ROWS_GUARANTEED_SAFE': False, 'BLOCKS_ARE_CONTIGUOUS': False, 'WRITE_DQ': True, 'OUTPUT_LOGSUMEXP': True, 'OUTPUT_MAX': False}
+  args[7]: ()
+  args[8]: (TensorBox(StorageBox(
+    InputBuffer(name='primals_9', layout=FixedLayout('cuda:0', torch.int64, size=[62], stride=[1]))
+  )),)ValueError: Invalid FlexAttention decode kernel options: Q and KV block sizes must be divisible by the selected tile sizes. Got SPARSE_Q_BLOCK_SIZE=128, SPARSE_KV_BLOCK_SIZE=128, and BLOCK_M=256, BLOCK_N=64. Pass compatible values with kernel_options. Available decode tuning options are BLOCK_M, BLOCK_N, num_warps, and num_stages; use the fwd_ prefix to set decode-only options. For example: kernel_options={'fwd_BLOCK_M': 32, 'fwd_BLOCK_N': 64, 'fwd_num_stages': 1, 'fwd_num_warps': 4}. If you did not pin these options, compiling with mode='max-autotune-no-cudagraphs' can also fix this by trying more FlexAttention configs.
+  target: flex_attention
+  args[0]: TensorBox(StorageBox(
+    ComputedBuffer(name='buf8', layout=FixedLayout('cuda:0', torch.bfloat16, size=[1, 32, 62, 128], stride=[253952, 7936, 128, 1]), data=Pointwise(
+      'cuda',
+      torch.bfloat16,
+      def inner_fn(index):
+          _, i1, i2, i3 = index
+          tmp0 = ops.load(buf2, i3 + 128 * i1 + 4096 * i2)
+          tmp1 = ops.load(primals_5, i3 + 128 * i2)
+          tmp2 = tmp0 * tmp1
+          tmp3 = ops.index_expr(i3, torch.int64)
+          tmp4 = ops.constant(0, torch.int64)
+          tmp5 = ops.index_expr(64, torch.int64)
+          tmp6 = tmp3 >= tmp4
+          tmp7 = tmp3 < tmp5
+          tmp8 = ops.load(buf2, 64 + 128 * i1 + 4096 * i2 + Identity(i3))
+          tmp9 = -tmp8
+          tmp10 = ops.masked(tmp7, tmp9, 0.0)
+          tmp11 = ops.index_expr(64, torch.int64)
+          tmp12 = ops.index_expr(128, torch.int64)
+          tmp13 = tmp3 >= tmp11
+          tmp14 = tmp3 < tmp12
+          tmp15 = ops.load(buf2, 128 * i1 + 4096 * i2 + Identity(-64 + i3))
+          tmp16 = ops.masked(tmp13, tmp15, 0.0)
+          tmp17 = ops.where(tmp7, tmp10, tmp16)
+          tmp18 = ops.load(primals_6, i3 + 128 * i2)
+          tmp19 = tmp17 * tmp18
+          tmp20 = tmp2 + tmp19
+          return tmp20
+      ,
+      ranges=[1, 32, 62, 128],
+      origin_node=clone_2,
+      origins=OrderedSet([clone_2, add, mul, permute_1, view_2, vie...,
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 257, in forward,
+          attn_output, attn_weights = attention_interface(,
+                                      ^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/attention.py", line 51, in flex_attention_forward,
+          query = query.contiguous(),
+                  ^^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 248, in forward,
+          query_states, key_states = apply_rotary_pos_emb(query_states, key_states, cos, sin),
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 147, in apply_rotary_pos_emb,
+          q_embed = (q * cos) + (rotate_half(q) * sin),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 248, in forward,
+          query_states, key_states = apply_rotary_pos_emb(query_states, key_states, cos, sin),
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 147, in apply_rotary_pos_emb,
+          q_embed = (q * cos) + (rotate_half(q) * sin),
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 243, in forward,
+          query_states = self.q_proj(hidden_states).view(hidden_shape).transpose(1, 2),
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 248, in forward,
+          query_states, key_states = apply_rotary_pos_emb(query_states, key_states, cos, sin),
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 145, in apply_rotary_pos_emb,
+          cos = cos.unsqueeze(unsqueeze_dim),
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 248, in forward,
+          query_states, key_states = apply_rotary_pos_emb(query_states, key_states, cos, sin),
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 147, in apply_rotary_pos_emb,
+          q_embed = (q * cos) + (rotate_half(q) * sin),
+                                 ^^^^^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 248, in forward,
+          query_states, key_states = apply_rotary_pos_emb(query_states, key_states, cos, sin),
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 147, in apply_rotary_pos_emb,
+          q_embed = (q * cos) + (rotate_half(q) * sin),
+                                 ^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 123, in rotate_half,
+          return torch.cat((-x2, x1), dim=-1),
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 248, in forward,
+          query_states, key_states = apply_rotary_pos_emb(query_states, key_states, cos, sin),
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 147, in apply_rotary_pos_emb,
+          q_embed = (q * cos) + (rotate_half(q) * sin),
+                                 ^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 123, in rotate_half,
+          return torch.cat((-x2, x1), dim=-1),
+                            ^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 248, in forward,
+          query_states, key_states = apply_rotary_pos_emb(query_states, key_states, cos, sin),
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 147, in apply_rotary_pos_emb,
+          q_embed = (q * cos) + (rotate_half(q) * sin),
+                                 ^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 122, in rotate_half,
+          x2 = x[..., x.shape[-1] // 2 :],
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 248, in forward,
+          query_states, key_states = apply_rotary_pos_emb(query_states, key_states, cos, sin),
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 147, in apply_rotary_pos_emb,
+          q_embed = (q * cos) + (rotate_half(q) * sin),
+                                 ^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 121, in rotate_half,
+          x1 = x[..., : x.shape[-1] // 2],
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 248, in forward,
+          query_states, key_states = apply_rotary_pos_emb(query_states, key_states, cos, sin),
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 146, in apply_rotary_pos_emb,
+          sin = sin.unsqueeze(unsqueeze_dim),
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+      ,
+      }
+    ), _split_size=None, _original_inner_fn=None, _original_ranges=None, _original_reduction_ranges=None)
+  ))
+  args[1]: TensorBox(StorageBox(
+    ComputedBuffer(name='buf9', layout=FixedLayout('cuda:0', torch.bfloat16, size=[1, 8, 62, 128], stride=[63488, 7936, 128, 1]), data=Pointwise(
+      'cuda',
+      torch.bfloat16,
+      def inner_fn(index):
+          _, i1, i2, i3 = index
+          tmp0 = ops.load(buf7, i3 + 128 * i1 + 1024 * i2)
+          return tmp0
+      ,
+      ranges=[1, 8, 62, 128],
+      origin_node=clone_3,
+      origins=OrderedSet([clone_3]),
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 257, in forward,
+          attn_output, attn_weights = attention_interface(,
+                                      ^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/attention.py", line 52, in flex_attention_forward,
+          key = key.contiguous(),
+                ^^^^^^^^^^^^^^^^,
+      ,
+      }
+    ), _split_size=None, _original_inner_fn=None, _original_ranges=None, _original_reduction_ranges=None)
+  ))
+  args[2]: TensorBox(StorageBox(
+    ComputedBuffer(name='buf10', layout=FixedLayout('cuda:0', torch.bfloat16, size=[1, 8, 62, 128], stride=[63488, 7936, 128, 1]), data=Pointwise(
+      'cuda',
+      torch.bfloat16,
+      def inner_fn(index):
+          _, i1, i2, i3 = index
+          tmp0 = ops.load(buf6, i3 + 128 * i1 + 1024 * i2)
+          return tmp0
+      ,
+      ranges=[1, 8, 62, 128],
+      origin_node=clone_4,
+      origins=OrderedSet([clone_4, permute_5, view_8, view_7]),
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 257, in forward,
+          attn_output, attn_weights = attention_interface(,
+                                      ^^^^^^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/attention.py", line 53, in flex_attention_forward,
+          value = value.contiguous(),
+                  ^^^^^^^^^^^^^^^^^^,
+      ,
+      },
+      stack_traces = {,
+        File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88,
+          hidden_states, _ = self.self_attn(,
+                             ^^^^^^^^^^^^^^^,
+        File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 245, in forward,
+          value_states = self.v_proj(hidden_states).view(hidden_shape).transpose(1, 2),
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^,
+      ,
+      }
+    ), _split_size=None, _original_inner_fn=None, _original_ranges=None, _original_reduction_ranges=None)
+  ))
+  args[3]: Subgraph(name='sdpa_score0', graph_module=<lambda>(), inductor_config_patches=None, graph=None)
+  args[4]: (62, 62, TensorBox(StorageBox(
+    InputBuffer(name='primals_8', layout=FixedLayout('cuda:0', torch.int32, size=[1, 1, 1], stride=[1, 1, 1]))
+  )), TensorBox(StorageBox(
+    InputBuffer(name='primals_7', layout=FixedLayout('cuda:0', torch.int32, size=[1, 1, 1, 1], stride=[1, 1, 1, 1]))
+  )), TensorBox(StorageBox(
+    InputBuffer(name='primals_10', layout=FixedLayout('cuda:0', torch.int32, size=[1, 1, 1], stride=[1, 1, 1]))
+  )), TensorBox(StorageBox(
+    InputBuffer(name='primals_11', layout=FixedLayout('cuda:0', torch.int32, size=[1, 1, 1, 1], stride=[1, 1, 1, 1]))
+  )), TensorBox(StorageBox(
+    InputBuffer(name='primals_12', layout=FixedLayout('cuda:0', torch.int32, size=[1, 1, 1], stride=[1, 1, 1]))
+  )), TensorBox(StorageBox(
+    InputBuffer(name='primals_13', layout=FixedLayout('cuda:0', torch.int32, size=[1, 1, 1, 1], stride=[1, 1, 1, 1]))
+  )), TensorBox(StorageBox(
+    InputBuffer(name='primals_14', layout=FixedLayout('cuda:0', torch.int32, size=[1, 1, 1], stride=[1, 1, 1]))
+  )), TensorBox(StorageBox(
+    InputBuffer(name='primals_15', layout=FixedLayout('cuda:0', torch.int32, size=[1, 1, 1, 1], stride=[1, 1, 1, 1]))
+  )), None, None, None, None, 128, 128, Subgraph(name='sdpa_mask0', graph_module=<lambda>(), inductor_config_patches=None, graph=None))
+  args[5]: 0.08838834764831845
+  args[6]: {'BACKEND': 'AUTO', 'PRESCALE_QK': False, 'ROWS_GUARANTEED_SAFE': False, 'BLOCKS_ARE_CONTIGUOUS': False, 'WRITE_DQ': True, 'OUTPUT_LOGSUMEXP': True, 'OUTPUT_MAX': False}
+  args[7]: ()
+  args[8]: (TensorBox(StorageBox(
+    InputBuffer(name='primals_9', layout=FixedLayout('cuda:0', torch.int64, size=[62], stride=[1]))
+  )),)
+Found from : 
+   File "/usr/local/lib/python3.12/dist-packages/speculators/models/eagle3/model_definitions.py", line 93, in torch_dynamo_resume_in_forward_at_88
+    hidden_states, _ = self.self_attn(
+                       ^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/models/llama/modeling_llama.py", line 257, in forward
+    attn_output, attn_weights = attention_interface(
+                                ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/speculators/models/attention.py", line 55, in flex_attention_forward
+    flex_attention_output = flex_attention(
+                            ^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/attention/flex_attention.py", line 2577, in flex_attention
+    out, lse, max_scores = flex_attention_hop(
+                           ^^^^^^^^^^^^^^^^^^^
+
+
+Set TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS="+dynamo"
+2026-12-21 10:54:27,311	INFO sdk.py:520 -- WebSocket closed for job raysubmit_YFn4QsuPubPNAqVD with close code 1000
+2026-12-21 10:54:27,322	ERR cli.py:74 -- [31m---------------------------------------[39m
+2026-12-21 10:54:27,323	ERR cli.py:75 -- [31mJob 'raysubmit_YFn4QsuPubPNAqVD' failed[39m
+2026-12-21 10:54:27,323	ERR cli.py:76 -- [31m---------------------------------------[39m
+2026-12-21 10:54:27,323	INFO cli.py:89 -- Status message: Job entrypoint command failed with exit code 1, last available logs (truncated to 20,000 chars):
+                                ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/speculators/models/attention.py", line 55, in flex_attention_forward
+    flex_attention_output = flex_attention(
+                            ^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/nn/attention/flex_attention.py", line 2577, in flex_attention
+    out, lse, max_scores = flex_attention_hop(
+                           ^^^^^^^^^^^^^^^^^^^
+
+
+Set TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS="+dynamo"
+
