@@ -1,0 +1,537 @@
+1154415 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=1153337)[0m (VllmWorker-0 pid=1154415) INFO 12-14 11:37:08 [import_utils.py:508] deepep_v2 backend will not be available: The installed DeepEP predates v2 (no ElasticBuffer). See tools/ep_kernels/README.md.
+[36m(VLLMEngine pid=1153337)[0m (VllmWorker-1 pid=1154416) INFO 12-14 11:37:09 [import_utils.py:508] deepep_v2 backend will not be available: The installed DeepEP predates v2 (no ElasticBuffer). See tools/ep_kernels/README.md.
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:09.732000 1154415 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:09.733000 1154415 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:09.733000 1154415 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:09.734000 1154415 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:09.734000 1154415 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:09.734000 1154415 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:09.735000 1154415 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:09.735000 1154415 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:09.735000 1154415 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:09.736000 1154415 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:09.736000 1154415 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:09.736000 1154415 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=1153337)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+[36m(VLLMEngine pid=1153337)[0m   warnings.warn(
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:10.589000 1154416 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:10.590000 1154416 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:10.590000 1154416 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:10.590000 1154416 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:10.590000 1154416 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:10.591000 1154416 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:10.591000 1154416 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:10.591000 1154416 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:10.591000 1154416 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:10.592000 1154416 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:10.592000 1154416 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:10.592000 1154416 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=1153337)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+[36m(VLLMEngine pid=1153337)[0m   warnings.warn(
+[36m(VLLMEngine pid=1153337)[0m (Worker pid=1154415) INFO 12-14 11:37:11 [parallel_state.py:1929] world_size=2 rank=0 local_rank=0 distributed_init_method=file:///tmp/vllm_dist_69dbd2500f3a46228f4aa45d23c0f21e backend=nccl
+[36m(VLLMEngine pid=1153337)[0m (Worker pid=1154416) INFO 12-14 11:37:12 [parallel_state.py:1929] world_size=2 rank=1 local_rank=1 distributed_init_method=file:///tmp/vllm_dist_69dbd2500f3a46228f4aa45d23c0f21e backend=nccl
+[36m(VLLMEngine pid=1153337)[0m (Worker pid=1154415) INFO 12-14 11:37:12 [pynccl.py:148] vLLM is using nccl==2.30.7
+[36m(VLLMEngine pid=1153337)[0m (Worker pid=1154415) INFO 12-14 11:37:13 [cuda_communicator.py:353] Using ['FLASHINFER', 'CUSTOM', 'SYMM_MEM', 'PYNCCL'] all-reduce backends (in dispatch order) for group 'tp:0' out of potential backends: ['FLASHINFER_PCIE_IPC', 'FLASHINFER', 'NCCL_SYMM_MEM', 'QUICK_REDUCE', 'AITER_CUSTOM', 'CUSTOM', 'SYMM_MEM', 'PYNCCL'].
+[36m(VLLMEngine pid=1153337)[0m (Worker pid=1154415) INFO 12-14 11:37:13 [parallel_state.py:2373] rank 0 in world size 2 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, ETP rank 0, EP rank N/A, EPLB rank N/A
+[36m(VLLMEngine pid=1153337)[0m (Worker pid=1154415) INFO 12-14 11:37:13 [gpu_worker.py:513] Using V2 Model Runner
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:14 [model_runner.py:401] Loading model from scratch...
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:15 [cuda.py:508] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:15 [flash_attn.py:1120] Using FlashAttention version 3
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:15 [base_loader.py:82] Initializing model took 0.469085 seconds
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:15 [weight_utils.py:1144] Filesystem type for checkpoints: EXT4. Checkpoint size: 7.49 GiB. Available RAM: 1723.85 GiB.
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:15 [weight_utils.py:1167] Auto-prefetch is disabled because the filesystem (EXT4) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+[36m(VLLMEngine pid=1153337)[0m 
+Loading safetensors checkpoint shards:   0% Completed | 0/3 [00:00<?, ?it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Loading safetensors checkpoint shards:  33% Completed | 1/3 [00:00<00:01,  1.97it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Loading safetensors checkpoint shards:  67% Completed | 2/3 [00:01<00:00,  1.76it/s]
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:16 [default_loader.py:506] Loading weights took 1.23 seconds
+[36m(VLLMEngine pid=1153337)[0m 
+Loading safetensors checkpoint shards: 100% Completed | 3/3 [00:01<00:00,  2.80it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Loading safetensors checkpoint shards: 100% Completed | 3/3 [00:01<00:00,  2.45it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:17 [eagle3_utils.py:37] Using Eagle3 auxiliary layers from config: (2, 10, 18, 26, 34)
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:17 [kernel.py:477] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:17 [eagle3_utils.py:37] Using Eagle3 auxiliary layers from config: (2, 10, 18, 26, 34)
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:17 [kernel.py:477] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:17 [compilation.py:317] Enabled custom fusions: allreduce_rms
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:17 [base_loader.py:82] Initializing model took 0.034145 seconds
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:17 [weight_utils.py:1144] Filesystem type for checkpoints: EXT4. Checkpoint size: 2.59 GiB. Available RAM: 1723.79 GiB.
+[36m(VLLMEngine pid=1153337)[0m 
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00, 534.10it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:17 [default_loader.py:506] Loading weights took 0.36 seconds
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:19 [model_runner.py:436] Model loading took 4.53 GiB memory and 4.778922 seconds
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:19 [factory.py:116] Creating weight transfer engine: NCCLWeightTransferEngine
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:19 [model_runner.py:436] Model loading took 4.53 GiB memory and 4.912038 seconds
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:19 [topk_topp_sampler.py:149] Using FlashInfer for top-p & top-k sampling.
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:19 [factory.py:116] Creating weight transfer engine: NCCLWeightTransferEngine
+[36m(VLLMEngine pid=1153337)[0m (EngineCore pid=1154160) INFO 12-14 11:37:19 [utils.py:380] Using LBNHC KV cache layout.
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:20 [caching.py:342] reconstructed serializable fn from standalone compile artifacts. num_artifacts=4 num_submods=37
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:20 [decorators.py:326] [backbone] Directly load AOT compilation from path /root/.cache/vllm/torch_compile_cache/torch_aot_compile/264f1c2b0d974b8e93dea92f52a61d9f58991f9e3ceaf0f1955d33cd5eee113d/rank_1_0/model
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:20 [monitor.py:62] [backbone] torch.compile took 0.26 s in total
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:20 [caching.py:342] reconstructed serializable fn from standalone compile artifacts. num_artifacts=4 num_submods=37
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:20 [decorators.py:326] [backbone] Directly load AOT compilation from path /root/.cache/vllm/torch_compile_cache/torch_aot_compile/264f1c2b0d974b8e93dea92f52a61d9f58991f9e3ceaf0f1955d33cd5eee113d/rank_0_0/model
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:20 [monitor.py:62] [backbone] torch.compile took 0.34 s in total
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:20 [flashinfer_all_reduce.py:236] Initialized FlashInfer Allreduce norm fusion workspace with backend=mnnvl
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:21 [monitor.py:91] [backbone] Initial profiling/warmup run took 0.28 s
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:21 [monitor.py:91] [backbone] Initial profiling/warmup run took 0.23 s
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:21 [caching.py:342] reconstructed serializable fn from standalone compile artifacts. num_artifacts=3 num_submods=6
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:21 [decorators.py:326] [dspark_head] Directly load AOT compilation from path /root/.cache/vllm/torch_compile_cache/torch_aot_compile/4f25fd89c1dc476d7ba7c588bcfc4b975065ed0b0497201d196d3df9dc965a09/rank_0_0/model
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:21 [monitor.py:62] [dspark_head] torch.compile took 0.09 s in total
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:21 [caching.py:342] reconstructed serializable fn from standalone compile artifacts. num_artifacts=3 num_submods=6
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:21 [decorators.py:326] [dspark_head] Directly load AOT compilation from path /root/.cache/vllm/torch_compile_cache/torch_aot_compile/4f25fd89c1dc476d7ba7c588bcfc4b975065ed0b0497201d196d3df9dc965a09/rank_1_0/model
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:21 [monitor.py:62] [dspark_head] torch.compile took 0.10 s in total
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:21 [monitor.py:91] [dspark_head] Initial profiling/warmup run took 0.02 s
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:21 [monitor.py:91] [dspark_head] Initial profiling/warmup run took 0.03 s
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/51 [00:00<?, ?it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):   2%|▏         | 1/51 [00:00<00:06,  7.83it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):   4%|▍         | 2/51 [00:00<00:05,  8.60it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):   6%|▌         | 3/51 [00:00<00:05,  8.65it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):   8%|▊         | 4/51 [00:00<00:05,  8.83it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  12%|█▏        | 6/51 [00:00<00:04,  9.61it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  16%|█▌        | 8/51 [00:00<00:04, 10.10it/s]
+Capturing CUDA graphs (PIECEWISE):  18%|█▊        | 9/51 [00:00<00:04, 10.06it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  22%|██▏       | 11/51 [00:01<00:06,  6.48it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  24%|██▎       | 12/51 [00:01<00:06,  6.00it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  25%|██▌       | 13/51 [00:01<00:05,  6.54it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  29%|██▉       | 15/51 [00:01<00:04,  7.65it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  33%|███▎      | 17/51 [00:02<00:04,  8.24it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  37%|███▋      | 19/51 [00:02<00:03,  8.89it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  41%|████      | 21/51 [00:02<00:03,  9.43it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  45%|████▌     | 23/51 [00:02<00:02,  9.73it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  47%|████▋     | 24/51 [00:02<00:02,  9.02it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  49%|████▉     | 25/51 [00:02<00:02,  9.04it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  53%|█████▎    | 27/51 [00:03<00:02,  9.43it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  55%|█████▍    | 28/51 [00:03<00:02,  9.43it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  59%|█████▉    | 30/51 [00:03<00:02,  9.56it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  61%|██████    | 31/51 [00:03<00:02,  9.56it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  63%|██████▎   | 32/51 [00:03<00:01,  9.60it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  65%|██████▍   | 33/51 [00:03<00:01,  9.58it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  69%|██████▊   | 35/51 [00:03<00:01,  9.78it/s]
+Capturing CUDA graphs (PIECEWISE):  71%|███████   | 36/51 [00:04<00:01,  9.76it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  73%|███████▎  | 37/51 [00:04<00:01,  9.71it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  75%|███████▍  | 38/51 [00:04<00:01,  9.73it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  78%|███████▊  | 40/51 [00:04<00:01,  9.81it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  80%|████████  | 41/51 [00:04<00:01,  9.74it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  84%|████████▍ | 43/51 [00:04<00:00,  9.89it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  86%|████████▋ | 44/51 [00:04<00:00,  9.86it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  88%|████████▊ | 45/51 [00:04<00:00,  9.87it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  90%|█████████ | 46/51 [00:05<00:00,  9.87it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  92%|█████████▏| 47/51 [00:05<00:00,  9.82it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  94%|█████████▍| 48/51 [00:05<00:00,  9.79it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  98%|█████████▊| 50/51 [00:05<00:00, 10.13it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE): 100%|██████████| 51/51 [00:05<00:00,  9.12it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (FULL):   0%|          | 0/2 [00:00<?, ?it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00, 19.72it/s]
+Capturing CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00, 19.67it/s]
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:28 [speculator.py:170] Capturing model for DSpark speculator...
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:28 [speculator.py:170] Capturing model for DSpark speculator...
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing dspark CUDA graphs (FULL):   0%|          | 0/29 [00:00<?, ?it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing dspark CUDA graphs (FULL):  21%|██        | 6/29 [00:00<00:00, 53.76it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing dspark CUDA graphs (FULL):  41%|████▏     | 12/29 [00:00<00:00, 47.08it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing dspark CUDA graphs (FULL):  59%|█████▊    | 17/29 [00:00<00:00, 37.08it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing dspark CUDA graphs (FULL):  72%|███████▏  | 21/29 [00:00<00:00, 34.69it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing dspark CUDA graphs (FULL):  86%|████████▌ | 25/29 [00:00<00:00, 34.46it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing dspark CUDA graphs (FULL): 100%|██████████| 29/29 [00:00<00:00, 38.17it/s]
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:30 [model_runner.py:1156] Graph capturing finished in 7 secs, took 0.80 GiB
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:30 [model_runner.py:1156] Graph capturing finished in 7 secs, took 0.80 GiB
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:30 [gpu_worker.py:784] Available KV cache memory: 60.12 GiB
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:30 [gpu_worker.py:799] CUDA graph memory profiling is enabled (default since v0.21.0). The current --gpu-memory-utilization=0.7000 is equivalent to --gpu-memory-utilization=0.6912 without CUDA graph memory profiling. To maintain the same effective KV cache size as before, increase --gpu-memory-utilization to 0.7088. To disable, set VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=0.
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:30 [gpu_worker.py:799] CUDA graph memory profiling is enabled (default since v0.21.0). The current --gpu-memory-utilization=0.7000 is equivalent to --gpu-memory-utilization=0.6912 without CUDA graph memory profiling. To maintain the same effective KV cache size as before, increase --gpu-memory-utilization to 0.7088. To disable, set VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=0.
+[36m(VLLMEngine pid=1153337)[0m (EngineCore pid=1154160) INFO 12-14 11:37:30 [kv_cache_utils.py:1101] GPU KV cache size: 768,768 tokens, Maximum concurrency for 40,960 tokens per request: 18.77x
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:30 [kernel_warmup.py:179] JIT kernel warmup starting.
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:30 [kernel_warmup.py:179] JIT kernel warmup starting.
+[36m(VLLMEngine pid=1153337)[0m 
+JIT kernel warmup (44 compile keys):   0%|          | 0/4 [00:00<?, ?kernel/s]
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:30 [kernel_warmup.py:192] JIT kernel warmup finished in 0.20s.
+[36m(VLLMEngine pid=1153337)[0m 
+JIT kernel warmup (44 compile keys): 100%|██████████| 4/4 [00:00<00:00, 37.26kernel/s, _DecoratedTritonJitKernel (8 keys)]
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:31 [kernel_warmup.py:192] JIT kernel warmup finished in 0.24s.
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:31 [flashinfer_autotune_cache.py:88] Using legacy FlashInfer autotune cache synchronization for multi-rank deployments until FlashInfer coordinates cache hits.
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:31 [kernel.py:477] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:31 [kernel_warmup.py:479] Using FlashInfer autotune cache file: /root/.cache/vllm/flashinfer_autotune_cache/0.7.2/90a/4365f8341b71e4b51e9dbadd8253f04d164aa2076e6e7b9848675e39b3037f4b/autotune_configs_dp0_rank0.json. Pass --disable-flashinfer-autotune to skip autotuning.
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:31 [kernel.py:477] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:31 [kernel_warmup.py:371] Running FlashInfer autotune with 8192 tokens and token buckets (1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 768, 1024, 1280, 1536, 1792, 2048, 2560, 3072, 3584, 4096, 8192).
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:31 [kernel_warmup.py:371] Running FlashInfer autotune with 8192 tokens and token buckets (1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 768, 1024, 1280, 1536, 1792, 2048, 2560, 3072, 3584, 4096, 8192).
+[36m(VLLMEngine pid=1153337)[0m 2026-12-14 11:37:31,139 - INFO - autotuner.py:1048 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+[36m(VLLMEngine pid=1153337)[0m 2026-12-14 11:37:31,139 - INFO - autotuner.py:1048 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+[36m(VLLMEngine pid=1153337)[0m 2026-12-14 11:37:31,408 - INFO - autotuner.py:1071 - flashinfer.jit: [Autotuner]: Autotuning process ends
+[36m(VLLMEngine pid=1153337)[0m 2026-12-14 11:37:31,408 - INFO - autotuner.py:1071 - flashinfer.jit: [Autotuner]: Autotuning process ends
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/51 [00:00<?, ?it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):   2%|▏         | 1/51 [00:00<00:05,  8.65it/s]
+Capturing CUDA graphs (PIECEWISE):   4%|▍         | 2/51 [00:00<00:05,  9.05it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):   6%|▌         | 3/51 [00:00<00:05,  9.18it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):   8%|▊         | 4/51 [00:00<00:05,  9.21it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  12%|█▏        | 6/51 [00:00<00:04, 10.25it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  16%|█▌        | 8/51 [00:00<00:04, 10.65it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  20%|█▉        | 10/51 [00:00<00:03, 10.81it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  24%|██▎       | 12/51 [00:01<00:03, 10.94it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  27%|██▋       | 14/51 [00:01<00:03, 10.97it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  31%|███▏      | 16/51 [00:01<00:03, 11.00it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  35%|███▌      | 18/51 [00:01<00:03, 10.98it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  39%|███▉      | 20/51 [00:01<00:02, 10.38it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  43%|████▎     | 22/51 [00:02<00:03,  9.16it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  47%|████▋     | 24/51 [00:02<00:02,  9.60it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  51%|█████     | 26/51 [00:02<00:02,  9.87it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  55%|█████▍    | 28/51 [00:02<00:02, 10.10it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  59%|█████▉    | 30/51 [00:02<00:02, 10.27it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  63%|██████▎   | 32/51 [00:03<00:02,  7.59it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  67%|██████▋   | 34/51 [00:03<00:02,  8.29it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  71%|███████   | 36/51 [00:03<00:01,  8.86it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  75%|███████▍  | 38/51 [00:03<00:01,  9.34it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  78%|███████▊  | 40/51 [00:04<00:01,  9.70it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  82%|████████▏ | 42/51 [00:04<00:00, 10.00it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  86%|████████▋ | 44/51 [00:04<00:00,  9.51it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  90%|█████████ | 46/51 [00:04<00:00,  9.85it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  94%|█████████▍| 48/51 [00:04<00:00, 10.12it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE):  98%|█████████▊| 50/51 [00:05<00:00, 10.33it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (PIECEWISE): 100%|██████████| 51/51 [00:05<00:00,  9.84it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (FULL):   0%|          | 0/32 [00:00<?, ?it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (FULL):   6%|▋         | 2/32 [00:00<00:01, 19.33it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (FULL):  12%|█▎        | 4/32 [00:00<00:01, 19.20it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (FULL):  19%|█▉        | 6/32 [00:00<00:01, 19.44it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (FULL):  25%|██▌       | 8/32 [00:00<00:01, 19.49it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (FULL):  31%|███▏      | 10/32 [00:00<00:01, 18.99it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (FULL):  38%|███▊      | 12/32 [00:00<00:01, 18.76it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (FULL):  44%|████▍     | 14/32 [00:00<00:00, 18.62it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (FULL):  50%|█████     | 16/32 [00:00<00:00, 18.50it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (FULL):  56%|█████▋    | 18/32 [00:00<00:00, 18.51it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (FULL):  62%|██████▎   | 20/32 [00:01<00:00, 18.63it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (FULL):  69%|██████▉   | 22/32 [00:01<00:00, 18.65it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (FULL):  75%|███████▌  | 24/32 [00:01<00:00, 18.86it/s]
+Capturing CUDA graphs (FULL):  81%|████████▏ | 26/32 [00:01<00:00, 19.11it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (FULL):  88%|████████▊ | 28/32 [00:01<00:00, 19.29it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (FULL):  94%|█████████▍| 30/32 [00:01<00:00, 19.41it/s]
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:39 [speculator.py:170] Capturing model for DSpark speculator...
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:39 [speculator.py:170] Capturing model for DSpark speculator...
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing CUDA graphs (FULL): 100%|██████████| 32/32 [00:01<00:00, 19.38it/s]
+Capturing CUDA graphs (FULL): 100%|██████████| 32/32 [00:01<00:00, 19.03it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing dspark CUDA graphs (FULL):   0%|          | 0/29 [00:00<?, ?it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing dspark CUDA graphs (FULL):  17%|█▋        | 5/29 [00:00<00:00, 44.66it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing dspark CUDA graphs (FULL):  38%|███▊      | 11/29 [00:00<00:00, 45.34it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing dspark CUDA graphs (FULL):  59%|█████▊    | 17/29 [00:00<00:00, 49.54it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing dspark CUDA graphs (FULL):  83%|████████▎ | 24/29 [00:00<00:00, 56.52it/s]
+[36m(VLLMEngine pid=1153337)[0m 
+Capturing dspark CUDA graphs (FULL): 100%|██████████| 29/29 [00:00<00:00, 55.41it/s]
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:40 [model_runner.py:1156] Graph capturing finished in 8 secs, took 0.60 GiB
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:40 [gpu_worker.py:1015] CUDA graph pool memory: 0.6 GiB (actual), 0.84 GiB (estimated), difference: 0.24 GiB (39.6%).
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:40 [gpu_worker.py:1078] Free memory on device (93.53/95.08 GiB) on startup. Desired GPU memory utilization is (0.7, 66.55 GiB). Actual usage is 5.09 GiB for consumed memory (weights + non-torch), 1.34 GiB for peak activation, and 0.6 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=63751039796` (59.37 GiB) to fit into requested memory, or `--kv-cache-memory=92720592896` (86.35 GiB) to fully utilize gpu memory. Current kv cache memory in use is 60.12 GiB.
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:40 [model_runner.py:1156] Graph capturing finished in 8 secs, took 0.60 GiB
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:40 [gpu_worker.py:1015] CUDA graph pool memory: 0.6 GiB (actual), 0.84 GiB (estimated), difference: 0.24 GiB (39.6%).
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:40 [gpu_worker.py:1078] Free memory on device (93.53/95.08 GiB) on startup. Desired GPU memory utilization is (0.7, 66.55 GiB). Actual usage is 5.09 GiB for consumed memory (weights + non-torch), 1.34 GiB for peak activation, and 0.6 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=63751039796` (59.37 GiB) to fit into requested memory, or `--kv-cache-memory=92720592896` (86.35 GiB) to fully utilize gpu memory. Current kv cache memory in use is 60.12 GiB.
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP1 pid=1154416) INFO 12-14 11:37:40 [jit_monitor.py:84] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+[36m(VLLMEngine pid=1153337)[0m (Worker_TP0 pid=1154415) INFO 12-14 11:37:41 [jit_monitor.py:84] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+[36m(VLLMEngine pid=1153337)[0m (EngineCore pid=1154160) INFO 12-14 11:37:41 [core.py:395] init engine (profile, create kv cache, warmup model) took 22.14 s (compilation: 0.42 s)
+[36m(VLLMEngine pid=1153337)[0m (EngineCore pid=1154160) INFO 12-14 11:37:42 [kernel.py:477] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:43.006000 1154160 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:43.006000 1154160 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:43.006000 1154160 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:43.007000 1154160 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:43.007000 1154160 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:43.007000 1154160 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:43.009000 1154160 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:43.009000 1154160 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:43.009000 1154160 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:43.010000 1154160 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:43.010000 1154160 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(VLLMEngine pid=1153337)[0m W1214 11:37:43.010000 1154160 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(VLLMEngine pid=1153337)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+[36m(VLLMEngine pid=1153337)[0m   warnings.warn(
+[36m(VLLMEngine pid=1153337)[0m (EngineCore pid=1154160) INFO 12-14 11:37:45 [compilation.py:317] Enabled custom fusions: allreduce_rms
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:45 [entry.py:135] Supported tasks: ['generate']
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) WARNING 12-14 11:37:45 [__init__.py:48] SECURITY WARNING: Development endpoints are enabled! This should NOT be used in production!
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [hf.py:736] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) WARNING 12-14 11:37:46 [model.py:1917] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 0.6, 'top_k': 20, 'top_p': 0.95}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [entry.py:139] Starting vLLM server on http://10.200.0.3:15000
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:188] Available routes are:
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /openapi.json, Methods: HEAD, GET
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /docs, Methods: HEAD, GET
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /docs/oauth2-redirect, Methods: HEAD, GET
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /redoc, Methods: HEAD, GET
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /load, Methods: GET
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /version, Methods: GET
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /kv_event_sources, Methods: GET
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /health, Methods: GET
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /health_generate, Methods: GET
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /metrics, Methods: GET
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /tokenize, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /detokenize, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /v1/models, Methods: GET
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /v1/systemone, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /v1/decisions, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /ping, Methods: GET
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /ping, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /invocations, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /reset_prefix_cache, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /reset_mm_cache, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /reset_encoder_cache, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /collective_rpc, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /server_info, Methods: GET
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /sleep, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /release_kv_cache_memory, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /wake_up, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /is_sleeping, Methods: GET
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /pause, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /resume, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /abort_requests, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /is_paused, Methods: GET
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /init_weight_transfer_engine, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /shutdown_weight_transfer_engine, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /start_weight_update, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /start_draft_weight_update, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /update_weights, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /finish_weight_update, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /update_weight_version, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /weight_info, Methods: GET
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /weight_checker, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /get_world_size, Methods: GET
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /v1/chat/completions, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /v1/chat/completions/batch, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /v1/responses, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /v1/responses/{response_id}, Methods: GET
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /v1/responses/{response_id}/cancel, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /v1/completions, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /v1/messages, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /v1/messages/count_tokens, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /generative_scoring, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /scale_elastic_ep, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /is_scaling_elastic_ep, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /v1/chat/completions/render, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /v1/messages/render, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /v1/completions/render, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /v1/responses/render, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /v1/chat/completions/derender, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /v1/completions/derender, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /inference/v1/generate, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:46 [launcher.py:197] Route: /inference/v1/abort_requests, Methods: POST
+[36m(VLLMEngine pid=1153337)[0m INFO:     Started server process [1153881]
+[36m(VLLMEngine pid=1153337)[0m INFO:     Waiting for application startup.
+[36m(VLLMEngine pid=1153337)[0m INFO:     Application startup complete.
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) WARNING 12-14 11:37:47 [input_processor.py:401] Passing raw prompts to InputProcessor is deprecated and will be removed in the future. You should instead pass the outputs of Renderer.render_cmpl() or Renderer.render_chat().
+[36m(ServingCluster pid=1152295)[0m [2m2026-12-14 11:37:47[0m [32m INFO[0m [2mvllm_router_rs::routers::http::router[0m[2m:[0m [2msrc/routers/http/router.rs[0m[2m:[0m[2m1097:[0m Added worker: http://10.200.0.3:15000
+[36m(ServingCluster pid=1152295)[0m [2m2026-12-14 11:37:47[0m [32m INFO[0m [2mvllm_router_rs::policies::registry[0m[2m:[0m [2msrc/policies/registry.rs[0m[2m:[0m[2m83:[0m Assigning policy cache_aware to new model unknown
+[36m(ServingCluster pid=1152295)[0m [2m2026-12-14 11:37:47[0m [32m INFO[0m [2mvllm_router_rs::policies::cache_aware[0m[2m:[0m [2msrc/policies/cache_aware.rs[0m[2m:[0m[2m423:[0m Initializing workers for cache-aware policy: http://10.200.0.3:15000
+[36m(ServingCluster pid=1152295)[0m [2m2026-12-14 11:37:47[0m [32m INFO[0m [2mvllm_router_rs::policies::cache_aware[0m[2m:[0m [2msrc/policies/cache_aware.rs[0m[2m:[0m[2m442:[0m Creating tree for model key: 'default' with 1 workers
+[36m(ServingCluster pid=1152295)[0m [2026-12-14 11:37:47] health_monitor.py:49 - Starting RolloutHealthMonitor...
+[36m(ServingCluster pid=1152295)[0m [2026-12-14 11:37:47] health_monitor.py:59 - RolloutHealthMonitor started (in paused state).
+[36m(VLLMEngine pid=1153337)[0m INFO:     10.200.0.3:49798 - "GET /health_generate HTTP/1.1" 200 OK
+[36m(RolloutManager pid=1156085)[0m W1214 11:37:52.340000 1156085 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead[32m [repeated 4x across cluster] (Ray deduplicates logs by default. Set RAY_DEDUP_LOGS=0 to disable log deduplication, or see https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#log-deduplication for more options.)[0m
+[36m(RolloutManager pid=1156085)[0m W1214 11:37:52.340000 1156085 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead[32m [repeated 4x across cluster][0m
+[36m(RolloutManager pid=1156085)[0m W1214 11:37:52.340000 1156085 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead[32m [repeated 4x across cluster][0m
+[36m(RolloutManager pid=1156085)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+[36m(RolloutManager pid=1156085)[0m   warnings.warn(
+[36m(RolloutManager pid=1156085)[0m W1214 11:37:55.589000 1156085 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:37:56 [loggers.py:335] Engine 000: Avg prompt throughput: 0.1 tokens/s, Avg generation throughput: 0.1 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 0.0%
+[2026-12-14 11:38:00] placement_group.py:401 - Created serving session rollout:73f03eb0322839c5265c86b5fe3ec400801b28fe07186e7ca71b48b6040ac6b1
+[36m(RolloutManager pid=1156085)[0m [2026-12-14 11:38:00] rollout.py:144 - import vime.rollout.vllm_rollout.generate_rollout as generate_rollout function.
+[36m(RolloutManager pid=1156085)[0m [2026-12-14 11:38:00] rollout.py:145 - import vime.rollout.vllm_rollout.generate_rollout as eval_generate_rollout function.
+[36m(RolloutManager pid=1156085)[0m W1214 11:37:55.589000 1156085 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(RolloutManager pid=1156085)[0m W1214 11:37:55.590000 1156085 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(pid=1156476)[0m W1214 11:38:04.956000 1156476 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(pid=1156476)[0m W1214 11:38:04.958000 1156476 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(pid=1156476)[0m W1214 11:38:04.958000 1156476 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(pid=1156476)[0m W1214 11:38:04.959000 1156476 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(pid=1156476)[0m W1214 11:38:04.959000 1156476 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(pid=1156476)[0m W1214 11:38:04.959000 1156476 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(pid=1156476)[0m W1214 11:38:04.961000 1156476 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(pid=1156476)[0m W1214 11:38:04.961000 1156476 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(pid=1156476)[0m W1214 11:38:04.961000 1156476 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(pid=1156476)[0m W1214 11:38:04.962000 1156476 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(pid=1156476)[0m W1214 11:38:04.962000 1156476 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(pid=1156476)[0m W1214 11:38:04.962000 1156476 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(pid=1156476)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+[36m(pid=1156476)[0m   warnings.warn(
+[36m(VLLMEngine pid=1153337)[0m (APIServer pid=1153881) INFO 12-14 11:38:06 [loggers.py:335] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 0.0%
+[36m(pid=1156476)[0m /root/Megatron-LM/megatron/core/models/mimo/config/base_configs.py:12: UserWarning: MimoModelConfig is experimental and still under active development. The API may change without notice in future releases.
+[36m(pid=1156476)[0m   class MimoModelConfig:
+[36m(pid=1156476)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+[36m(pid=1156476)[0m   warnings.warn(
+[36m(pid=1156476)[0m W1214 11:38:16.931000 1156476 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[36m(pid=1156476)[0m W1214 11:38:16.932000 1156476 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(pid=1156476)[0m W1214 11:38:16.933000 1156476 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(pid=1156476)[0m INFO:vllm.utils.import_utils:deepep_v2 backend will not be available: The installed DeepEP predates v2 (no ElasticBuffer). See tools/ep_kernels/README.md.
+[36m(pid=1156476)[0m /usr/local/lib/python3.12/dist-packages/modelopt/torch/__init__.py:55: UserWarning: transformers 5.20.2 is not tested with current version of modelopt and may cause issues. Please install recommended version with `pip install -U nvidia-modelopt[hf]` if working with HF models.
+[36m(pid=1156476)[0m   _warnings.warn(
+[36m(RolloutManager pid=1156085)[0m /root/Megatron-LM/megatron/core/models/mimo/config/base_configs.py:12: UserWarning: MimoModelConfig is experimental and still under active development. The API may change without notice in future releases.
+[36m(RolloutManager pid=1156085)[0m   class MimoModelConfig:
+[36m(pid=1156476)[0m LANG_RL Log directory: None
+[36m(pid=1157041)[0m W1214 11:38:24.481000 1157041 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(pid=1157041)[0m W1214 11:38:24.483000 1157041 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(pid=1157041)[0m W1214 11:38:24.485000 1157041 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(pid=1157041)[0m W1214 11:38:24.486000 1157041 torch/_library/opaque_object.py:381] is_opaque_value_type is deprecated, use is_opaque_constant_type instead
+[36m(pid=1157041)[0m W1214 11:38:24.486000 1157041 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead[32m [repeated 4x across cluster][0m
+[36m(pid=1157041)[0m W1214 11:38:24.486000 1157041 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead[32m [repeated 4x across cluster][0m
+[36m(pid=1157041)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+[36m(pid=1157041)[0m   warnings.warn(
+[36m(RolloutManager pid=1156085)[0m [2026-12-14 11:38:29] import_utils.py:508 - deepep_v2 backend will not be available: The installed DeepEP predates v2 (no ElasticBuffer). See tools/ep_kernels/README.md.
+[36m(RolloutManager pid=1156085)[0m /usr/local/lib/python3.12/dist-packages/modelopt/torch/__init__.py:55: UserWarning: transformers 5.20.2 is not tested with current version of modelopt and may cause issues. Please install recommended version with `pip install -U nvidia-modelopt[hf]` if working with HF models.
+[36m(RolloutManager pid=1156085)[0m   _warnings.warn(
+[36m(ServingCluster pid=1152295)[0m /root/Megatron-LM/megatron/core/models/mimo/config/base_configs.py:12: UserWarning: MimoModelConfig is experimental and still under active development. The API may change without notice in future releases.
+[36m(ServingCluster pid=1152295)[0m   class MimoModelConfig:
+[36m(RolloutManager pid=1156085)[0m LANG_RL Log directory: None
+[36m(RolloutManager pid=1156085)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+[36m(RolloutManager pid=1156085)[0m   warnings.warn(
+[36m(ServingCluster pid=1152295)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+[36m(ServingCluster pid=1152295)[0m   warnings.warn(
+[36m(pid=1157041)[0m /root/Megatron-LM/megatron/core/models/mimo/config/base_configs.py:12: UserWarning: MimoModelConfig is experimental and still under active development. The API may change without notice in future releases.
+[36m(pid=1157041)[0m   class MimoModelConfig:
+[36m(ServingCluster pid=1152295)[0m [2026-12-14 11:38:38] import_utils.py:508 - deepep_v2 backend will not be available: The installed DeepEP predates v2 (no ElasticBuffer). See tools/ep_kernels/README.md.
+[36m(pid=1157041)[0m W1214 11:38:38.282000 1157041 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[36m(pid=1157041)[0m W1214 11:38:38.283000 1157041 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+[36m(pid=1157041)[0m W1214 11:38:38.284000 1157041 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[36m(ServingCluster pid=1152295)[0m LANG_RL Log directory: None
+[36m(ServingCluster pid=1152295)[0m /usr/local/lib/python3.12/dist-packages/modelopt/torch/__init__.py:55: UserWarning: transformers 5.20.2 is not tested with current version of modelopt and may cause issues. Please install recommended version with `pip install -U nvidia-modelopt[hf]` if working with HF models.
+[36m(ServingCluster pid=1152295)[0m   _warnings.warn(
+[36m(pid=1157041)[0m INFO:vllm.utils.import_utils:deepep_v2 backend will not be available: The installed DeepEP predates v2 (no ElasticBuffer). See tools/ep_kernels/README.md.
+[36m(pid=1157041)[0m /usr/local/lib/python3.12/dist-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+[36m(pid=1157041)[0m   warnings.warn(
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 11:38:42] train_actor.py:89 - Set NUMA affinity for GPU 0
+[36m(MegatronTrainRayActor pid=1156476)[0m /root/Megatron-LM/megatron/training/argument_utils.py:874: UserWarning: 
+[36m(MegatronTrainRayActor pid=1156476)[0m         It is recommended to use a ModelConfig (e.g. megatron.training.models.HybridModelConfig) instead
+[36m(MegatronTrainRayActor pid=1156476)[0m         of a model builder/model provider function pointer.
+[36m(MegatronTrainRayActor pid=1156476)[0m         
+[36m(MegatronTrainRayActor pid=1156476)[0m   warnings.warn(msg)
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 11:38:42] initialize.py:83 - > setting random seeds to 1234 ...
+[36m(MegatronTrainRayActor pid=1157041)[0m         
+[36m(MegatronTrainRayActor pid=1156476)[0m [transformers] The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.
+[36m(pid=1157041)[0m /usr/local/lib/python3.12/dist-packages/modelopt/torch/__init__.py:55: UserWarning: transformers 5.20.2 is not tested with current version of modelopt and may cause issues. Please install recommended version with `pip install -U nvidia-modelopt[hf]` if working with HF models.
+[36m(pid=1157041)[0m   _warnings.warn(
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 11:38:45] _rank_utils.py:127 - GPTModel IS DEPRECATED. GPTModel is only accepting critical bug fixes, no new features. Please reference the migration guide `docs/user-guide/hybrid-model-migration.md` for details on how to use `HybridModel`
+[36m(MegatronTrainRayActor pid=1156476)[0m  > number of parameters on (tensor, gtp_weight_remat, pipeline) model parallel rank (0, 0, 0): 4022468096
+[36m(pid=1157041)[0m LANG_RL Log directory: None
+[36m(MegatronTrainRayActor pid=1156476)[0m /usr/local/lib/python3.12/dist-packages/torch/distributed/checkpoint/utils.py:488: UserWarning: torch.distributed is disabled, unavailable or uninitialized, assuming the intent is to load in a single process.
+[36m(MegatronTrainRayActor pid=1156476)[0m   return func(*args, **kwargs)
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 11:38:46] utils.py:1218 - make_tp_sharded_tensor_for_checkpoint received extra kwargs: ['allow_shape_mismatch']
+[36m(MegatronTrainRayActor pid=1156476)[0m Job sharding has changed: RNG state will be ignored
+[36m(MegatronTrainRayActor pid=1156476)[0m sharded_state_dict metadata loaded from the checkpoint: {'distrib_optim_sharding_type': 'dp_reshardable', 'singleton_local_shards': False, 'chained_optim_avoid_prefix': True}
+[36m(MegatronTrainRayActor pid=1156476)[0m Job sharding has changed: Rerun state will be ignored
+[36m(MegatronTrainRayActor pid=1156476)[0m  loading release distributed checkpoint from /workspace/work/models/Qwen3-4B_torch_dist
+[36m(MegatronTrainRayActor pid=1156476)[0m /usr/local/lib/python3.12/dist-packages/torch/distributed/checkpoint/logger.py:90: UserWarning: The argument order of load has been changed. Please check the document to avoid future breakages.
+[36m(MegatronTrainRayActor pid=1156476)[0m   result = func(*args, **kwargs)
+[36m(MegatronTrainRayActor pid=1156476)[0m   return func(args[0], **kwargs)
+[36m(MegatronTrainRayActor pid=1156476)[0m /usr/local/lib/python3.12/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+[36m(MegatronTrainRayActor pid=1157041)[0m [2026-12-14 11:38:42] train_actor.py:89 - Set NUMA affinity for GPU 1
+[36m(MegatronTrainRayActor pid=1157041)[0m /root/Megatron-LM/megatron/training/argument_utils.py:874: UserWarning: 
+[36m(MegatronTrainRayActor pid=1157041)[0m         It is recommended to use a ModelConfig (e.g. megatron.training.models.HybridModelConfig) instead
+[36m(MegatronTrainRayActor pid=1157041)[0m         of a model builder/model provider function pointer.
+[36m(MegatronTrainRayActor pid=1157041)[0m   warnings.warn(msg)
+[36m(MegatronTrainRayActor pid=1157041)[0m [transformers] The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.
+[36m(MegatronTrainRayActor pid=1156476)[0m could not find arguments in the checkpoint ...
+[36m(MegatronTrainRayActor pid=1156476)[0m  checkpoint version 3.1
+[36m(MegatronTrainRayActor pid=1156476)[0m   successfully loaded checkpoint from /workspace/work/models/Qwen3-4B_torch_dist [ t 1/1, gtp_remat 1/1, p 1/1 ] at iteration 0
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 11:38:53] actor.py:178 - Initializing external Draft trainer on Actor rank 0 device
+[36m(MegatronTrainRayActor pid=1157041)[0m /usr/local/lib/python3.12/dist-packages/torch/distributed/checkpoint/utils.py:486: UserWarning: torch.distributed is disabled, unavailable or uninitialized, assuming the intent is to load in a single process.[32m [repeated 3x across cluster][0m
+[36m(MegatronTrainRayActor pid=1156476)[0m   return func(*args, **kwargs)[32m [repeated 2x across cluster][0m
+[36m(MegatronTrainRayActor pid=1157041)[0m [2026-12-14 11:38:46] utils.py:1218 - make_tp_sharded_tensor_for_checkpoint received extra kwargs: ['allow_shape_mismatch']
+[36m(MegatronTrainRayActor pid=1157041)[0m /usr/local/lib/python3.12/dist-packages/torch/distributed/checkpoint/logger.py:90: UserWarning: The argument order of load has been changed. Please check the document to avoid future breakages.
+[36m(MegatronTrainRayActor pid=1157041)[0m   result = func(*args, **kwargs)
+[36m(MegatronTrainRayActor pid=1157041)[0m   return func(args[0], **kwargs)
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+Loading weights:   0%|          | 0/64 [00:00<?, ?it/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m 
+Loading weights: 100%|██████████| 64/64 [00:00<00:00, 8184.01it/s]
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 11:38:55] timer.py:24 - Timer train_wait start
+[36m(ServingCluster pid=1152295)[0m [2026-12-14 11:38:55] health_monitor.py:81 - Pausing health monitor...
+[36m(RolloutManager pid=1156085)[0m [2026-12-14 11:38:55] data_source.py:181 - Checkpoint /workspace/work/models/Qwen3-4B_torch_dist/rollout/global_dataset_state_dict_-1.pt does not exist.
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 11:38:55] timer.py:24 - Timer update_weights start
+[36m(MegatronTrainRayActor pid=1156476)[0m [2026-12-14 1
