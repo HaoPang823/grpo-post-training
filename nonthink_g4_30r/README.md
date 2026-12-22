@@ -14,10 +14,21 @@ DSpark and EAGLE3 ran in parallel on the 8-GPU host; baseline started after both
 ## Files
 
 - `summary.md` — configuration and aggregate results.
-- `nonthink_g4_30r_metrics.csv` — per-round metrics for all three runs (61 columns × 90 rows).
-- `logs/*.full.log` — complete stdout/stderr of each run (Ray job logs included).
-- `tb/<run>/events.out.tfevents.*` — TensorBoard event files for each run.
-- `scripts/` — exact launcher scripts used.
+- `nonthink_g4_30r_metrics_slim.csv` — per-round metrics, all 61 columns × 90 rows,
+  numeric values rounded to 4 decimals so the file can be uploaded directly through
+  the corporate proxy (GitHub renders it as a table).
+- `archive/nonthink_g4_30r_artifacts.zip.part001 … part016` — complete artifacts:
+  the full-precision `nonthink_g4_30r_metrics.csv`, all three `*.full.log` files,
+  all TensorBoard event files, and the launcher scripts.
+- `archive/reassemble.sh` / `archive/reassemble.ps1` — concatenate the 16 parts,
+  verify SHA-256 (`AE1DFE89…B5B4`) and unpack.
+
+The corporate HTTP proxy blocks request bodies above ~100 KB, so large files are
+stored as 72,000-byte chunks. Reassemble once after cloning:
+
+```bash
+cd nonthink_g4_30r/archive && bash reassemble.sh
+```
 
 Notes:
 - `dspark` / `eagle3` logs end with Ray `Job ... succeeded`, but the shell wrapper's final
