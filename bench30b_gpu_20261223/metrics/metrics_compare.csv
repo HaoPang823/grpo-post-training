@@ -1,0 +1,12 @@
+metric,baseline,dspark,delta,delta_pct
+step_time,196.678,217.442,20.764,10.6
+rollout_time,111.364,114.059,2.695,2.4
+actor_train_time,63.922,63.313,-0.609,-1.0
+log_probs_time,,10.098,,
+train_wait_time,119.655,129.303,9.648,8.1
+train_time,77.023,88.139,11.116,14.4
+tokens_per_gpu_per_sec,833.386,821.547,-11.839,-1.4
+decode_tput_mean,131.729,283.438,151.709,115.2
+queue_time_mean,38.638,18.383,-20.255,-52.4
+spec_accept_length,,3.000,,
+spec_accept_rate,,0.667,,
