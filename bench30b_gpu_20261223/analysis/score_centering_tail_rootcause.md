@@ -25,7 +25,18 @@ max-num-seqs 32，max-num-batched-tokens 16384，spec tokens k=3，30 rollouts�
 | 引擎 idle 后的尾部 | **≈60s** | ≈0 |
 
 DSpark 的 vLLM 在 46s 内把 256 条全部生成完，但 VIME 到 ~106s 才收齐，中间 ~60s 是客户端处理。
-Baseline 同一份 score-centering 配置，但生成只有 ~4100 tok/s（~100s），把客户端解码藏进了生成窗口，所以看不到尾。
+
+**Baseline 也开了同一套 score-centering**（两侧 entrypoint 都是 `--rm-type deepscaler --use-score-centering --score-centering-top-k 128`），
+但它生成慢，客户端解码能在生成窗口内跟上，只留下很小的尾。
+
+30 轮统计（从日志逐轮解析：引擎第一个 `Running>0` → `Running: 0` 为生成窗口，tqdm 100% 减引擎 idle 为尾）：
+
+| | 引擎生成窗口 | 聚合生成吞吐 | 引擎 idle 后的尾（均值 / 中位 / min–max） |
+|---|---|---|---|
+| 30B Baseline | 95.8 s | 3899 tok/s | **14.3 / 14.0 / 2–24 s** |
+| 30B DSpark | 44.6 s | 7761 tok/s | **67.3 / 66.5 / 52–78 s** |
+
+两者 rollout 墙钟 ≈ 生成窗口 + 尾：baseline ≈ 110s，DSpark ≈ 112s。**尾的大小取决于响应到达速率，而不是总工作量。**
 
 ## 微基准（30B 容器，实际运行的 workspace 代码副本）
 
@@ -60,12 +71,16 @@ Baseline 同一份 score-centering 配置，但生成只有 ~4100 tok/s（~100s�
 4B 没有 score-centering，响应 payload 很小，所以 `rollout_time ≈ e2e_latency_max`（差值 ~1s）；
 30B 的 score-centering 才产生了这条尾部。**这是配置差异，不是模型尺寸导致的。**
 
-## 机制：为什么 DSpark 暴露了尾部
+## 机制：同一份开销，为什么只有 DSpark 的尾特别大
 
-- 同一 score-centering 配置下，Baseline 生成慢（~100s），客户端解码（串行约 ~30s CPU）被生成窗口覆盖；
-- DSpark 把生成提到 ~46s（decode 吞吐 131→283 tok/s，×2.15），响应在短时间内成批完成，
-  解码积压无法再被生成掩盖，于是变成 ~60s 的尾；
-- 这也正是 **DSpark rollout 墙钟没有提升**的直接原因：2.15× 的生成加速被这块固定的客户端解码成本吃掉。
+总客户端解码工作量两侧相同（256 条 × ~112ms ≈ 29s 单核 CPU），差别在**响应到达速率**：
+
+- Baseline 以 ~2.7 条/s 的速率完成响应（256 条 / 96s），解码器跟得上，尾部只残留 ~14s；
+- DSpark 以 ~5.7 条/s 完成（256 条 / 45s），且引擎把 waiting 队列快速排空，**末段一批响应几乎同时到达**；
+  `asyncio.to_thread` 会同时拉起最多 32 个解码线程，全部争抢 GIL，单条 112ms 的解码退化成
+  ~100s 级的总墙钟（微基准：256 条 @32 线程 = 106.7s）。积压排不掉，就成了引擎 idle 之后的 ~67s。
+- 换言之：GIL 单核“收银台”服务时间固定，Baseline 顾客来得慢、队列短；DSpark 顾客一批涌进来、门关了还在排队。
+- 这也正是 **DSpark rollout 墙钟没有提升**的直接原因：2.15× 的生成加速被这块客户端解码尾巴吃掉。
 
 ## 建议
 
