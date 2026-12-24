@@ -1,0 +1,4 @@
+=== 30B GPU RUN start Wed Dec 23 11:35:36 UTC 2026 cases=[baseline dspark] rounds=30 ===
+=== after baseline rc=0 Wed Dec 23 13:23:36 UTC 2026 ===
+=== after dspark rc=0 Wed Dec 23 15:21:58 UTC 2026 ===
+=== ALL DONE Wed Dec 23 15:21:58 UTC 2026 ===
