@@ -1,0 +1,221 @@
+ 15%|█▍        | 4/27 [00:03<00:17,  1.30microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  19%|█▊        | 5/27 [00:03<00:14,  1.54microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  22%|██▏       | 6/27 [00:04<00:11,  1.76microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  26%|██▌       | 7/27 [00:04<00:10,  1.94microbatch/s]
+[36m(VLLMEngine pid=76278)[0m (APIServer pid=76579) INFO 12-23 13:18:39 [loggers.py:335] Engine 000: Avg prompt throughput: 0.1 tokens/s, Avg generation throughput: 0.1 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 85.2%
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  30%|██▉       | 8/27 [00:05<00:09,  2.08microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  33%|███▎      | 9/27 [00:05<00:08,  2.19microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  37%|███▋      | 10/27 [00:05<00:07,  2.29microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  41%|████      | 11/27 [00:06<00:06,  2.35microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  44%|████▍     | 12/27 [00:06<00:06,  2.37microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  48%|████▊     | 13/27 [00:07<00:05,  2.41microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  52%|█████▏    | 14/27 [00:07<00:05,  2.45microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  56%|█████▌    | 15/27 [00:07<00:04,  2.50microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  59%|█████▉    | 16/27 [00:08<00:04,  2.52microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  63%|██████▎   | 17/27 [00:08<00:03,  2.53microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  67%|██████▋   | 18/27 [00:09<00:03,  2.54microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  70%|███████   | 19/27 [00:09<00:03,  2.56microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  74%|███████▍  | 20/27 [00:09<00:02,  2.56microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  78%|███████▊  | 21/27 [00:10<00:02,  2.58microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  81%|████████▏ | 22/27 [00:10<00:01,  2.60microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  85%|████████▌ | 23/27 [00:10<00:01,  2.60microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  89%|████████▉ | 24/27 [00:11<00:01,  2.60microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  93%|█████████▎| 25/27 [00:11<00:00,  2.58microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward:  96%|█████████▋| 26/27 [00:12<00:00,  2.57microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+ref forward: 100%|██████████| 27/27 [00:12<00:00,  2.68microbatch/s]
+                                                                    
+[2026-12-23 13:18:46] timer.py:32 - Timer ref_log_probs end (elapsed: 12.5s)
+[36m(MegatronTrainRayActor pid=80863)[0m [2026-12-23 13:18:47] train_metric_utils.py:135 - rollout 29: {'rollout/response_lengths': 1483.56640625, 'rollout/rewards': 0.0, 'rollout/truncated': 0.3671875, 'rollout/rollout_log_probs': -0.28194987773895264, 'rollout/raw_reward': 0.4140625, 'rollout/total_lengths': 1649.25390625, 'rollout/partition': 127.5, 'rollout/ref_log_probs': -0.2841366231441498, 'rollout/kl': 0.0, 'rollout/advantages': 0.0, 'rollout/returns': 0.0}
+[36m(MegatronTrainRayActor pid=80863)[0m [2026-12-23 13:18:47] timer.py:24 - Timer actor_train start
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:   0%|          | 0/27 [00:00<?, ?microbatch/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:   4%|▎         | 1/27 [00:00<00:09,  2.62microbatch/s]
+[36m(VLLMEngine pid=76278)[0m (APIServer pid=76579) INFO 12-23 13:18:49 [loggers.py:335] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 85.2%
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:   7%|▋         | 2/27 [00:03<00:42,  1.71s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  11%|█         | 3/27 [00:05<00:46,  1.94s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  15%|█▍        | 4/27 [00:06<00:42,  1.85s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  19%|█▊        | 5/27 [00:08<00:39,  1.78s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  22%|██▏       | 6/27 [00:10<00:36,  1.74s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  26%|██▌       | 7/27 [00:11<00:34,  1.70s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  30%|██▉       | 8/27 [00:13<00:31,  1.68s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  33%|███▎      | 9/27 [00:15<00:30,  1.67s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  37%|███▋      | 10/27 [00:16<00:28,  1.66s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  41%|████      | 11/27 [00:18<00:26,  1.66s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  44%|████▍     | 12/27 [00:20<00:24,  1.66s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  48%|████▊     | 13/27 [00:21<00:23,  1.65s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  52%|█████▏    | 14/27 [00:23<00:21,  1.66s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  56%|█████▌    | 15/27 [00:25<00:19,  1.66s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  59%|█████▉    | 16/27 [00:26<00:18,  1.66s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  63%|██████▎   | 17/27 [00:28<00:16,  1.66s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  67%|██████▋   | 18/27 [00:30<00:14,  1.66s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  70%|███████   | 19/27 [00:31<00:13,  1.65s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  74%|███████▍  | 20/27 [00:33<00:11,  1.65s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  78%|███████▊  | 21/27 [00:35<00:09,  1.66s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  81%|████████▏ | 22/27 [00:36<00:08,  1.65s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  85%|████████▌ | 23/27 [00:38<00:06,  1.65s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  89%|████████▉ | 24/27 [00:40<00:05,  1.69s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  93%|█████████▎| 25/27 [00:41<00:03,  1.73s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train:  96%|█████████▋| 26/27 [00:43<00:01,  1.76s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+actor train: 100%|██████████| 27/27 [00:45<00:00,  1.73s/microbatch]
+[36m(MegatronTrainRayActor pid=80863)[0m [2026-12-23 13:19:52] model.py:1043 - step 29: {'train/loss': -0.003788463476629868, 'train/pg_loss': -0.003788463476629868, 'train/entropy_loss': 0.30336000877451663, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/sc_correction': 1.1226270627412113e-05, 'train/sc_sampler_head_mass': 0.9997492877699168, 'train/sc_train_head_mass': 0.9997492877699168, 'train/sc_importance_weight': 1.0000253427524994, 'train/train_rollout_logprob_abs_diff': 0.013357434335529486, 'train/kl_loss': 0.0018518242186882888, 'train/ois': 1.0, 'train/tis': 1.0000505209416708, 'train/tis_clipfrac': 4.476122519372395e-05, 'train/tis_abs': 0.013311202325592493, 'train/grad_norm': 0.041125260293483734, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/lr-pg_2': 1e-06, 'train/global_batch_size': 256, 'train/step': 29}
+[36m(MegatronTrainRayActor pid=80863)[0m 
+                                                                    
+[2026-12-23 13:19:52] timer.py:32 - Timer actor_train end (elapsed: 64.9s)
+[36m(MegatronTrainRayActor pid=80863)[0m [2026-12-23 13:19:52] timer.py:32 - Timer train end (elapsed: 78.0s)
+[36m(MegatronTrainRayActor pid=80863)[0m [2026-12-23 13:19:52] timer.py:24 - Timer train_wait start
+[36m(MegatronTrainRayActor pid=80863)[0m [2026-12-23 13:19:52] train_metric_utils.py:404 - perf 29: {'perf/update_weights_time': 4.048069715499878, 'perf/data_preprocess_time': 0.8769361972808838, 'perf/train_wait_time': 124.51045680046082, 'perf/ref_log_probs_time': 12.470408916473389, 'perf/actor_train_time': 64.85050964355469, 'perf/train_time': 78.01963949203491, 'perf/ref_log_probs_tflops': 54.136881515295144, 'perf/actor_train_tflops': 31.23070521738747, 'perf/actor_train_tok_per_s': 6510.496252390858, 'perf/step_time': 202.53009629249573, 'perf/wait_time_ratio': 0.6147750832085802}
+[36m(MegatronTrainRayActor pid=80863)[0m [2026-12-23 13:19:52.721859] saving checkpoint at iteration      29 to /workspace/work/e2e_focus/bench30b_gpu_baseline/actor in torch_dist format
+[36m(MegatronTrainRayActor pid=80863)[0m Storing distributed optimizer sharded state of type dp_reshardable
+[36m(MegatronTrainRayActor pid=80863)[0m [2026-12-23 13:19:52] timer.py:24 - Timer save_model start
+[36m(MegatronTrainRayActor pid=80863)[0m [2026-12-23 13:19:52] utils.py:1218 - make_tp_sharded_tensor_for_checkpoint received extra kwargs: ['allow_shape_mismatch']
+[36m(MegatronTrainRayActor pid=81399)[0m [2026-12-23 13:19:52] checkpointing.py:938 - Per-rank parallel save is not supported for sync save. Setting args.dist_ckpt_workers to 1
+[36m(MegatronTrainRayActor pid=81398)[0m [2026-12-23 13:19:53] validation.py:355 - Rank 1 common state dict differs from rank 0 common state dict. Keys only on rank 0: [], Keys only on 1: [], Mismatched keys: [(('args',), <class 'argparse.Namespace'>, <class 'argparse.Namespace'>)]
+[36m(MegatronTrainRayActor pid=80863)[0m /usr/local/lib/python3.12/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+[36m(MegatronTrainRayActor pid=80863)[0m   return func(*args, **kwargs)
+[36m(MegatronTrainRayActor pid=81399)[0m [2026-12-23 13:19:52] utils.py:1218 - make_tp_sharded_tensor_for_checkpoint received extra kwargs: ['allow_shape_mismatch'][32m [repeated 3x across cluster][0m
+[36m(MegatronTrainRayActor pid=81400)[0m [2026-12-23 13:19:52] checkpointing.py:938 - Per-rank parallel save is not supported for sync save. Setting args.dist_ckpt_workers to 1[32m [repeated 3x across cluster][0m
+[36m(MegatronTrainRayActor pid=81399)[0m [2026-12-23 13:19:53] validation.py:355 - Rank 2 common state dict differs from rank 0 common state dict. Keys only on rank 0: [], Keys only on 2: [], Mismatched keys: [(('args',), <class 'argparse.Namespace'>, <class 'argparse.Namespace'>)][32m [repeated 2x across cluster][0m
+[36m(MegatronTrainRayActor pid=80863)[0m   [2026-12-23 13:22:52.863604] successfully saved checkpoint from iteration      29 to /workspace/work/e2e_focus/bench30b_gpu_baseline/actor [ t 1/4, gtp_remat 1/1, p 1/1 ]
+[36m(MegatronTrainRayActor pid=80863)[0m [2026-12-23 13:22:52] timer.py:32 - Timer save_model end (elapsed: 180.2s)
+[36m(MegatronTrainRayActor pid=80863)[0m [2026-12-23 13:22:52] memory_utils.py:79 - [Rank 0] Memory-Usage before TrainRayActor.clear_memory: {'gpu': '0', 'total_GB': 95.08, 'free_GB': 24.63, 'used_GB': 70.45, 'allocated_GB': 43.03, 'reserved_GB': 60.25, 'host_total_GB': 2015.47, 'host_available_GB': 1227.57, 'host_used_GB': 787.9, 'host_free_GB': 110.3}
+[36m(MegatronTrainRayActor pid=81398)[0m [2026-12-23 13:22:53] memory_utils.py:79 - [Rank 1] Memory-Usage after TrainRayActor.clear_memory: {'gpu': '1', 'total_GB': 95.08, 'free_GB': 42.88, 'used_GB': 52.2, 'allocated_GB': 43.03, 'reserved_GB': 43.44, 'host_total_GB': 2015.47, 'host_available_GB': 1227.61, 'host_used_GB': 787.86, 'host_free_GB': 110.36}
+[36m(ServingCluster pid=75032)[0m [2026-12-23 13:22:53] health_monitor.py:85 - Pausing health monitor...
+[36m(VLLMEngine pid=76278)[0m (EngineCore pid=77053) INFO 12-23 13:22:53 [scheduler.py:2967] setting pause state to PAUSED_NEW
+[36m(VLLMEngine pid=76278)[0m INFO:     127.0.0.1:33658 - "POST /pause?mode=abort&clear_cache=false HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=76278)[0m (APIServer pid=76579) INFO 12-23 13:22:53 [api_router.py:39] Resetting prefix cache...
+[36m(MegatronTrainRayActor pid=80863)[0m [2026-12-23 13:22:53] timer.py:24 - Timer update_weights start
+[36m(MegatronTrainRayActor pid=80863)[0m [2026-12-23 13:22:53] memory_utils.py:79 - [Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 95.08, 'free_GB': 41.48, 'used_GB': 53.6, 'allocated_GB': 43.03, 'reserved_GB': 43.4, 'host_total_GB': 2015.47, 'host_available_GB': 1227.74, 'host_used_GB': 787.73, 'host_free_GB': 110.48}
+[36m(VLLMEngine pid=76278)[0m (EngineCore pid=77053) INFO 12-23 13:22:53 [block_pool.py:865] Successfully reset prefix cache
+[36m(VLLMEngine pid=76278)[0m INFO:     127.0.0.1:33660 - "POST /reset_prefix_cache?reset_running_requests=true&reset_external=true HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=76278)[0m INFO:     127.0.0.1:33670 - "POST /start_weight_update HTTP/1.1" 200 OK
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:   0%|          | 0/115 [00:00<?, ?it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:   5%|▌         | 6/115 [00:00<00:01, 59.89it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  10%|█         | 12/115 [00:00<00:02, 37.78it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  15%|█▍        | 17/115 [00:00<00:03, 30.56it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  18%|█▊        | 21/115 [00:00<00:03, 30.65it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  22%|██▏       | 25/115 [00:00<00:03, 29.78it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  25%|██▌       | 29/115 [00:00<00:02, 29.31it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  29%|██▊       | 33/115 [00:01<00:02, 29.93it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  32%|███▏      | 37/115 [00:01<00:02, 29.29it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  36%|███▌      | 41/115 [00:01<00:02, 28.98it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  39%|███▉      | 45/115 [00:01<00:02, 28.76it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  43%|████▎     | 49/115 [00:01<00:02, 29.53it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  46%|████▌     | 53/115 [00:01<00:02, 29.00it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  50%|████▉     | 57/115 [00:01<00:02, 28.78it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  53%|█████▎    | 61/115 [00:02<00:01, 28.57it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  57%|█████▋    | 65/115 [00:02<00:01, 29.27it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  60%|██████    | 69/115 [00:02<00:01, 28.93it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  63%|██████▎   | 73/115 [00:02<00:01, 28.71it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  67%|██████▋   | 77/115 [00:02<00:01, 29.29it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  70%|███████   | 81/115 [00:02<00:01, 28.87it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  74%|███████▍  | 85/115 [00:02<00:01, 28.73it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  77%|███████▋  | 89/115 [00:02<00:00, 28.61it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  82%|████████▏ | 94/115 [00:03<00:00, 31.65it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  85%|████████▌ | 98/115 [00:03<00:00, 30.55it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  89%|████████▊ | 102/115 [00:03<00:00, 29.93it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  92%|█████████▏| 106/115 [00:03<00:00, 28.73it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  96%|█████████▌| 110/115 [00:03<00:00, 29.42it/s]
+[36m(ServingCluster pid=75032)[0m [2m2026-12-23 13:22:57[0m [32m INFO[0m [2mvllm_router_rs::routers::http::router[0m[2m:[0m [2msrc/routers/http/router.rs[0m[2m:[0m[2m1220:[0m Removed worker: http://127.0.1.1:15000
+[36m(ServingCluster pid=75032)[0m [2m2026-12-23 13:22:57[0m [32m INFO[0m [2mvllm_router_rs::policies::registry[0m[2m:[0m [2msrc/policies/registry.rs[0m[2m:[0m[2m124:[0m Removed policy cache_aware for model unknown (last worker removed)
+[36m(ServingCluster pid=75032)[0m [2026-12-23 13:22:57] health_monitor.py:71 - Stopping RolloutHealthMonitor...
+[36m(ServingCluster pid=75032)[0m [2026-12-23 13:22:57] health_monitor.py:79 - RolloutHealthMonitor stopped.
+[36m(VLLMEngine pid=76278)[0m INFO:     127.0.0.1:33682 - "POST /update_weights HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=76278)[0m (Worker_TP2 pid=77301) WARNING 12-23 13:22:57 [layerwise.py:266] RotaryEmbedding: Failed to load weights
+[36m(VLLMEngine pid=76278)[0m (Worker_TP1 pid=77302) WARNING 12-23 13:22:57 [layerwise.py:266] RotaryEmbedding: Failed to load weights
+[36m(VLLMEngine pid=76278)[0m (Worker_TP0 pid=77300) WARNING 12-23 13:22:57 [layerwise.py:266] RotaryEmbedding: Failed to load weights
+[36m(VLLMEngine pid=76278)[0m (Worker_TP3 pid=77303) WARNING 12-23 13:22:57 [layerwise.py:266] RotaryEmbedding: Failed to load weights
+[36m(VLLMEngine pid=76278)[0m INFO:     127.0.0.1:49538 - "POST /finish_weight_update HTTP/1.1" 200 OK
+[36m(VLLMEngine pid=76278)[0m (EngineCore pid=77053) INFO 12-23 13:22:57 [scheduler.py:2967] setting pause state to UNPAUSED
+[36m(VLLMEngine pid=76278)[0m INFO:     127.0.0.1:49542 - "POST /resume HTTP/1.1" 200 OK
+[36m(MegatronTrainRayActor pid=80863)[0m 
+Update weights:  99%|█████████▉| 114/115 [00:03<00:00, 29.06it/s]
+Update weights: 100%|██████████| 115/115 [00:03<00:00, 30.00it/s]
+[36m(MegatronTrainRayActor pid=80863)[0m [2026-12-23 13:22:57] memory_utils.py:79 - [Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 95.08, 'free_GB': 35.62, 'used_GB': 59.46, 'allocated_GB': 43.03, 'reserved_GB': 49.26, 'host_total_GB': 2015.47, 'host_available_GB': 1227.71, 'host_used_GB': 787.76, 'host_free_GB': 110.46}
+[36m(MegatronTrainRayActor pid=80863)[0m [2026-12-23 13:22:57] timer.py:32 - Timer update_weights end (elapsed: 4.0s)
+[36m(ServingCluster pid=75032)[0m [2m2026-12-23 13:22:58[0m [32m INFO[0m [2mvllm_router_rs::server[0m[2m:[0m [2msrc/server.rs[0m[2m:[0m[2m1110:[0m Received terminate signal, starting graceful shutdown
+[36m(MegatronTrainRayActor pid=81399)[0m [2026-12-23 13:22:52] memory_utils.py:79 - [Rank 2] Memory-Usage before TrainRayActor.clear_memory: {'gpu': '2', 'total_GB': 95.08, 'free_GB': 30.97, 'used_GB': 64.1, 'allocated_GB': 43.02, 'reserved_GB': 55.35, 'host_total_GB': 2015.47, 'host_available_GB': 1227.57, 'host_used_GB': 787.9, 'host_free_GB': 110.3}[32m [repeated 3x across cluster][0m
+[36m(MegatronTrainRayActor pid=80863)[0m [2026-12-23 13:22:53] memory_utils.py:79 - [Rank 0] Memory-Usage after TrainRayActor.clear_memory: {'gpu': '0', 'total_GB': 95.08, 'free_GB': 41.48, 'used_GB': 53.6, 'allocated_GB': 43.03, 'reserved_GB': 43.4, 'host_total_GB': 2015.47, 'host_available_GB': 1227.74, 'host_used_GB': 787.73, 'host_free_GB': 110.48}[32m [repeated 3x across cluster][0m
+[36m(MegatronTrainRayActor pid=81399)[0m [2026-12-23 13:22:53] memory_utils.py:79 - [Rank 2] Memory-Usage before update_weights: {'gpu': '2', 'total_GB': 95.08, 'free_GB': 43.09, 'used_GB': 51.98, 'allocated_GB': 43.02, 'reserved_GB': 43.23, 'host_total_GB': 2015.47, 'host_available_GB': 1227.74, 'host_used_GB': 787.73, 'host_free_GB': 110.48}[32m [repeated 3x across cluster][0m
+[36m(MegatronTrainRayActor pid=81399)[0m [2026-12-23 13:22:57] memory_utils.py:79 - [Rank 2] Memory-Usage after update_weights: {'gpu': '2', 'total_GB': 95.08, 'free_GB': 39.43, 'used_GB': 55.64, 'allocated_GB': 43.02, 'reserved_GB': 46.89, 'host_total_GB': 2015.47, 'host_available_GB': 1227.71, 'host_used_GB': 787.76, 'host_free_GB': 110.46}[32m [repeated 3x across cluster][0m
+2026-12-23 13:23:05,881	INFO sdk.py:520 -- WebSocket closed for job raysubmit_kZrVE9m5b8wTfVDw with close code 1000
+2026-12-23 13:23:05,893	SUCC cli.py:66 -- [32m------------------------------------------[39m
+2026-12-23 13:23:05,893	SUCC cli.py:67 -- [32mJob 'raysubmit_kZrVE9m5b8wTfVDw' succeeded[39m
+2026-12-23 13:23:05,893	SUCC cli.py:68 -- [32m------------------------------------------[39m
+=== CASE=baseline finished rc=0 Wed Dec 23 13:23:06 UTC 2026 ===
