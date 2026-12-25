@@ -1,0 +1,7 @@
+decided_at=2026-12-24 17:14:56 UTC
+smoke_ok=1
+baseline_mean_step=222.21671358744302
+dspark_mean_step=197.04277857144675
+step_speedup=1.1278
+LEN=2048
+reason=fallback to 2048 (smoke_ok=1, speedup=1.1278)
