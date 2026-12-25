@@ -1,0 +1,4 @@
+scope,n_rounds,baseline_step_s,dspark_step_s,step_speedup,baseline_rollout_s,dspark_rollout_s,rollout_speedup,baseline_tokens_gpu_s,dspark_tokens_gpu_s,accept_rate,accept_length,baseline_resp_len,dspark_resp_len
+2048_no_score_centering,30,179.37,147.90,1.2128,93.27,46.03,2.0263,986.1,2048.4,0.6658,2.996,1437,1472
+4096_smoke_no_score_centering,3,222.22,197.04,1.1278,120.53,58.47,2.0614,922.7,1922.2,0.6571,2.970,1738,1756
+2048_with_score_centering,30,196.68,217.44,0.9045,111.36,114.06,0.9764,833.4,821.5,0.6670,3.000,1448,1463
