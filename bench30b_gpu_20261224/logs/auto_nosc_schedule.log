@@ -1,0 +1,19 @@
+[2026-12-24 12:34:48 UTC] scheduler armed; target 2026-12-24 16:36:48 UTC
+[2026-12-24 13:12:47 UTC] scheduler armed; target 2026-12-24 16:36:48 UTC
+[2026-12-24 16:36:50 UTC] target reached
+[2026-12-24 16:36:50 UTC] gpu check apps=0 over3g=0 streak=1/3
+[2026-12-24 16:37:50 UTC] gpu check apps=0 over3g=0 streak=2/3
+[2026-12-24 16:38:51 UTC] gpu check apps=0 over3g=0 streak=3/3
+[2026-12-24 16:38:51 UTC] gpus free for 3 consecutive checks
+[2026-12-24 16:38:51 UTC] SMOKE start: 4096 x 3 rounds x (baseline, dspark)
+[2026-12-24 17:14:55 UTC] SMOKE script returned rc=0
+[2026-12-24 17:14:55 UTC] smoke logs: baseline steps=3 last='=== CASE=baseline finished rc=0 Thu Dec 24 16:56:59 UTC 2026 ===' | dspark steps=3 last='=== CASE=dspark finished rc=0 Thu Dec 24 17:14:25 UTC 2026 ==='
+[2026-12-24 17:14:56 UTC] smoke_ok=1 baseline_mean=222.21671358744302 dspark_mean=197.04277857144675 step_speedup(baseline/dspark)=1.1278
+[2026-12-24 17:14:56 UTC] DECISION: run 30+30 at 2048. reason: fallback to 2048 (smoke_ok=1, speedup=1.1278)
+[2026-12-24 17:14:58 UTC] gpu check apps=0 over3g=0 streak=1/3
+[2026-12-24 17:15:59 UTC] gpu check apps=0 over3g=0 streak=2/3
+[2026-12-24 17:16:59 UTC] gpu check apps=0 over3g=0 streak=3/3
+[2026-12-24 17:16:59 UTC] gpus free for 3 consecutive checks
+[2026-12-24 17:16:59 UTC] FINAL start: 2048 30+30 tag=final2048
+[2026-12-24 20:14:43 UTC] FINAL finished rc=0
+[2026-12-24 20:14:43 UTC] ALL DONE
