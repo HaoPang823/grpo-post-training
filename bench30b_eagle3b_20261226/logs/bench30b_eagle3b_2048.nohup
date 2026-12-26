@@ -1,0 +1,5 @@
+=== 30B GPU EAGLE3 RUN start Sat Dec 26 02:15:12 UTC 2026 cases=[eagle3] rounds=30 ===
+=== CASE=eagle3 gpus=8 (actor=4 rollout=4 eng_tp=4) rounds=30 2048 nonthinking Sat Dec 26 02:15:12 UTC 2026 ===
+=== CASE=eagle3 finished rc=0 Sat Dec 26 03:42:08 UTC 2026 ===
+=== after eagle3 rc=0 Sat Dec 26 03:42:39 UTC 2026 ===
+=== ALL DONE Sat Dec 26 03:42:39 UTC 2026 ===
