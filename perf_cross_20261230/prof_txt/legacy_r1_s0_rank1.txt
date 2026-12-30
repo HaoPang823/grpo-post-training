@@ -1,0 +1,86 @@
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                     record_param_comms         2.92%        2.012s         3.71%        2.562s      91.480us       11.849s        26.63%       11.873s     424.016us         28001  
+ncclDevKernel_SendRecv(ncclDevKernelArgsStorage<4096...         0.00%       0.000us         0.00%       0.000us       0.000us        7.380s        16.59%        7.380s     657.027us         11232  
+                                        nccl:all_to_all         0.00%       0.000us         0.00%       0.000us       0.000us        7.380s        16.59%        7.380s     657.027us         11232  
+                                 _GroupedLinearBackward        13.73%        9.470s        15.88%       10.952s       4.388ms        7.293s        16.39%        7.308s       2.928ms          2496  
+                                     CheckpointFunction        10.48%        7.231s        20.91%       14.427s      11.560ms        5.344s        12.01%       10.761s       8.623ms          1248  
+                                         _GroupedLinear         2.02%        1.395s         3.02%        2.081s     833.599us        4.236s         9.52%        4.236s       1.697ms          2496  
+ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsSto...         0.00%       0.000us         0.00%       0.000us       0.000us        2.400s         5.39%        2.400s     317.193us          7566  
+                                  nccl:_all_gather_base         0.00%       0.000us         0.00%       0.000us       0.000us        2.400s         5.39%        2.400s     317.193us          7566  
+ncclDevKernel_ReduceScatter_Sum_bf16_RING_LL(ncclDev...         0.00%       0.000us         0.00%       0.000us       0.000us        2.021s         4.54%        2.021s     532.315us          3796  
+                              nccl:_reduce_scatter_base         0.00%       0.000us         0.00%       0.000us       0.000us        2.021s         4.54%        2.021s     532.315us          3796  
+                nvjet_sm90_tst_64x128_64x8_2x1_v_bz_NTN         0.00%       0.000us         0.00%       0.000us       0.000us        1.922s         4.32%        1.922s      80.467us         23884  
+                                            aten::copy_         0.59%     407.371ms         2.33%        1.605s      24.225us        1.921s         4.32%        2.520s      38.042us         66238  
+                               _LayerNormLinearBackward         0.65%     451.747ms         1.25%     864.300ms     692.548us        1.916s         4.31%        2.428s       1.946ms          1248  
+         nvjet_sm90_tst_128x192_64x5_2x1_v_bz_coopB_NNN         0.00%       0.000us         0.00%       0.000us       0.000us        1.811s         4.07%        1.811s     596.806us          3035  
+                                      flash_attn_3::bwd         0.09%      61.453ms         0.26%     177.119ms     141.923us        1.639s         3.68%        1.646s       1.319ms          1248  
+void cutlass::device_kernel<flash::enable_sm90<flash...         0.00%       0.000us         0.00%       0.000us       0.000us        1.538s         3.46%        1.538s       1.233ms          1248  
+                                               aten::mm         0.01%       5.656ms         0.01%       7.149ms      91.653us        1.380s         3.10%        1.380s      17.694ms            78  
+                                             aten::add_         0.72%     496.286ms         1.41%     970.844ms      10.324us        1.370s         3.08%        1.370s      14.572us         94034  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us        1.354s         3.04%        1.354s      15.265us         88686  
+          nvjet_sm90_tst_256x96_64x4_1x1_h_bz_coopA_TNT         0.00%       0.000us         0.00%       0.000us       0.000us        1.347s         3.03%        1.347s     609.963us          2208  
+         nvjet_sm90_tst_128x192_64x5_2x1_v_bz_coopB_TNN         0.00%       0.000us         0.00%       0.000us       0.000us        1.258s         2.83%        1.258s     332.272us          3786  
+                                        _LinearBackward         0.42%     289.364ms         0.76%     524.476ms     420.253us        1.237s         2.78%        2.004s       1.606ms          1248  
+                                      flash_attn_3::fwd         0.14%      95.319ms         0.29%     201.007ms      80.532us        1.222s         2.75%        1.222s     489.594us          2496  
+void cutlass::device_kernel<flash::enable_sm90<flash...         0.00%       0.000us         0.00%       0.000us       0.000us        1.215s         2.73%        1.215s     486.628us          2496  
+               nvjet_sm90_tst_128x160_64x5_2x1_v_bz_NTT         0.00%       0.000us         0.00%       0.000us       0.000us        1.053s         2.37%        1.053s      29.241us         36004  
+         nvjet_sm90_tst_192x192_64x3_1x1_h_bz_coopB_NTN         0.00%       0.000us         0.00%       0.000us       0.000us        1.047s         2.35%        1.047s     839.031us          1248  
+                         Memcpy DtoH (Device -> Pinned)         0.00%       0.000us         0.00%       0.000us       0.000us     854.891ms         1.92%     854.891ms      63.798us         13400  
+              Optimizer.step#HybridDeviceOptimizer.step         0.00%       0.000us         0.00%       0.000us       0.000us     834.191ms         1.88%     834.191ms     417.096ms             2  
+                                       _LayerNormLinear         0.39%     267.202ms         0.74%     507.884ms     406.958us     761.078ms         1.71%        1.012s     810.983us          1248  
+                              Optimizer.step#AdamW.step         0.00%       0.000us         0.00%       0.000us       0.000us     617.239ms         1.39%     617.239ms     180.956us          3411  
+                                                _Linear         0.31%     210.516ms         0.64%     444.201ms     355.930us     609.894ms         1.37%     873.765ms     700.133us          1248  
+        nvjet_sm90_tst_128x160_64x5_2x1_v_bz_splitK_NTT         0.00%       0.000us         0.00%       0.000us       0.000us     593.603ms         1.33%     593.603ms     494.669us          1200  
+                         Memcpy HtoD (Pinned -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us     581.036ms         1.31%     581.036ms     170.342us          3411  
+                             _sort_chunks_by_map_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     553.944ms         1.25%     553.944ms      73.978us          7488  
+         nvjet_sm90_tst_192x192_64x4_1x2_h_bz_coopB_TNN         0.00%       0.000us         0.00%       0.000us       0.000us     514.734ms         1.16%     514.734ms     715.902us           719  
+         nvjet_sm90_tst_256x128_64x4_1x2_h_bz_coopA_NTT         0.00%       0.000us         0.00%       0.000us       0.000us     457.989ms         1.03%     457.989ms      17.615ms            26  
+         nvjet_sm90_tst_128x256_64x4_2x1_v_bz_coopA_TNN         0.00%       0.000us         0.00%       0.000us       0.000us     395.605ms         0.89%     395.605ms     283.791us          1394  
+                                 te_moe::chunk_sort_fwd         0.71%     490.903ms         1.68%        1.160s     232.336us     326.337ms         0.73%     662.733ms     132.759us          4992  
+     GeneratedBackwardFor_te_moe_chunk_sort_fwd_default         0.75%     514.572ms         0.86%     590.062ms     236.403us     325.567ms         0.73%     325.567ms     130.436us          2496  
+                                         cudaEventQuery         0.35%     241.340ms         0.35%     242.234ms       2.336us     315.584ms         0.71%     315.584ms       3.044us        103678  
+                            _make_chunk_sort_map_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     289.169ms         0.65%     289.169ms      57.927us          4992  
+         nvjet_sm90_tst_256x128_64x4_2x1_v_bz_coopA_TNT         0.00%       0.000us         0.00%       0.000us       0.000us     243.593ms         0.55%     243.593ms      96.130us          2534  
+                nvjet_sm90_tst_160x64_64x6_1x2_h_bz_NTN         0.00%       0.000us         0.00%       0.000us       0.000us     236.752ms         0.53%     236.752ms      19.833us         11937  
+         nvjet_sm90_tst_256x112_64x4_2x1_v_bz_coopA_TNT         0.00%       0.000us         0.00%       0.000us       0.000us     228.490ms         0.51%     228.490ms      85.641us          2668  
+                                          FusedRoPEFunc         0.12%      80.000ms         0.21%     144.802ms      29.007us     227.394ms         0.51%     227.468ms      45.567us          4992  
+void transformer_engine::fused_rope_forward_kernel<_...         0.00%       0.000us         0.00%       0.000us       0.000us     227.394ms         0.51%     227.394ms      45.552us          4992  
+         nvjet_sm90_tst_256x152_64x4_2x1_v_bz_coopA_TNT         0.00%       0.000us         0.00%       0.000us       0.000us     218.958ms         0.49%     218.958ms     107.332us          2040  
+         nvjet_sm90_tst_256x160_64x4_2x1_v_bz_coopA_TNT         0.00%       0.000us         0.00%       0.000us       0.000us     218.602ms         0.49%     218.602ms     119.979us          1822  
+         nvjet_sm90_tst_256x136_64x4_2x1_v_bz_coopA_TNT         0.00%       0.000us         0.00%       0.000us       0.000us     217.478ms         0.49%     217.478ms     107.556us          2022  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us     212.950ms         0.48%     212.950ms      28.439us          7488  
+triton_poi_fused__to_copy_add_cat_mul_rsub_sigmoid_s...         0.04%      30.805ms         0.06%      40.275ms      32.271us     212.629ms         0.48%     212.629ms     170.376us          1248  
+triton_poi_fused__to_copy_add_cat_mul_rsub_sigmoid_s...         0.00%       0.000us         0.00%       0.000us       0.000us     212.629ms         0.48%     212.629ms     170.376us          1248  
+                _OperationFuserAutogradFunctionBackward         0.51%     348.659ms         0.68%     472.248ms     125.265us     212.269ms         0.48%     212.269ms      56.305us          3770  
+         nvjet_sm90_tst_128x272_64x4_2x1_v_bz_coopA_TNT         0.00%       0.000us         0.00%       0.000us       0.000us     207.668ms         0.47%     207.668ms     209.766us           990  
+                    cudaThreadExchangeStreamCaptureMode         0.05%      37.202ms         0.05%      37.234ms       0.710us     207.347ms         0.47%     207.347ms       3.956us         52420  
+         nvjet_sm90_tst_128x256_64x4_2x1_v_bz_coopA_NNN         0.00%       0.000us         0.00%       0.000us       0.000us     201.982ms         0.45%     201.982ms     294.005us           687  
+                                 te_moe::chunk_sort_bwd         0.52%     358.138ms         0.58%     400.430ms     160.429us     191.209ms         0.43%     191.209ms      76.606us          2496  
+          nvjet_sm90_tst_256x96_64x4_2x1_v_bz_coopA_TNT         0.00%       0.000us         0.00%       0.000us       0.000us     190.779ms         0.43%     190.779ms      73.490us          2596  
+         nvjet_sm90_tst_256x144_64x4_2x1_v_bz_coopA_TNT         0.00%       0.000us         0.00%       0.000us       0.000us     189.170ms         0.43%     189.170ms     112.334us          1684  
+         nvjet_sm90_tst_256x104_64x4_2x1_v_bz_coopA_TNT         0.00%       0.000us         0.00%       0.000us       0.000us     186.104ms         0.42%     186.104ms      60.978us          3052  
+                                      _unpermute_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     184.138ms         0.41%     184.138ms      49.182us          3744  
+         nvjet_sm90_tst_256x120_64x4_2x1_v_bz_coopA_TNT         0.00%       0.000us         0.00%       0.000us       0.000us     175.295ms         0.39%     175.295ms      90.265us          1942  
+                                        _permute_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     173.149ms         0.39%     173.149ms      46.247us          3744  
+         nvjet_sm90_tst_192x192_64x4_2x1_v_bz_coopB_TNN         0.00%       0.000us         0.00%       0.000us       0.000us     172.479ms         0.39%     172.479ms     319.998us           539  
+                                             aten::div_         0.01%       6.919ms         0.02%      11.591ms      14.240us     156.634ms         0.35%     156.634ms     192.425us           814  
+void at::native::elementwise_kernel<128, 2, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us     156.634ms         0.35%     156.634ms     192.425us           814  
+                                              aten::sub         0.04%      26.812ms         0.06%      41.688ms      13.754us     152.272ms         0.34%     152.272ms      50.238us          3031  
+void at::native::elementwise_kernel<128, 2, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us     150.029ms         0.34%     150.029ms     184.311us           814  
+         nvjet_sm90_tst_128x248_64x4_2x1_v_bz_coopA_TNT         0.00%       0.000us         0.00%       0.000us       0.000us     147.726ms         0.33%     147.726ms     214.718us           688  
+         nvjet_sm90_tst_192x192_64x4_1x1_h_bz_coopB_TNN         0.00%       0.000us         0.00%       0.000us       0.000us     144.521ms         0.32%     144.521ms      62.401us          2316  
+         nvjet_sm90_tst_128x304_64x3_2x1_v_bz_coopA_TNT         0.00%       0.000us         0.00%       0.000us       0.000us     144.179ms         0.32%     144.179ms     238.708us           604  
+         nvjet_sm90_tst_192x192_64x3_1x1_h_bz_coopB_NNN         0.00%       0.000us         0.00%       0.000us       0.000us     139.061ms         0.31%     139.061ms     119.984us          1159  
+         nvjet_sm90_tst_128x216_64x4_2x1_v_bz_coopA_TNT         0.00%       0.000us         0.00%       0.000us       0.000us     137.381ms         0.31%     137.381ms     119.254us          1152  
+         nvjet_sm90_tst_256x160_64x4_1x2_h_bz_coopA_TNT         0.00%       0.000us         0.00%       0.000us       0.000us     136.013ms         0.31%     136.013ms     201.203us           676  
+               nvjet_sm90_tst_144x128_64x6_1x1_h_bz_TNN         0.00%       0.000us         0.00%       0.000us       0.000us     132.186ms         0.30%     132.186ms      53.258us          2482  
+         nvjet_sm90_tst_128x224_64x4_2x1_v_bz_coopA_TNT         0.00%       0.000us         0.00%       0.000us       0.000us     131.798ms         0.30%     131.798ms     163.116us           808  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us     131.393ms         0.30%     131.393ms      43.710us          3006  
+         nvjet_sm90_tst_128x240_64x4_2x1_v_bz_coopA_TNT         0.00%       0.000us         0.00%       0.000us       0.000us     128.427ms         0.29%     128.427ms     188.309us           682  
+                nvjet_sm90_tst_256x64_64x5_2x1_v_bz_TNT         0.00%       0.000us         0.00%       0.000us       0.000us     126.267ms         0.28%     126.267ms      42.372us          2980  
+GeneratedBackwardFor_te_moe_permute_mask_map_fwd_def...         0.57%     395.789ms         0.67%     462.733ms     370.780us     124.675ms         0.28%     124.675ms      99.900us          1248  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 68.988s
+Self CUDA time total: 44.489s
