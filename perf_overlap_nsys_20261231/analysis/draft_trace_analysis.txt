@@ -1,0 +1,47 @@
+launch correlations 6401/6401, device={0}
+target_wall                 7537.259 ms
+nccl_in_target               807.984 ms
+target_send_host            7537.259 ms
+collect_host                2801.686 ms
+train_host                  1972.592 ms
+prepare_host                1912.070 ms
+join_wait_host                 0.009 ms
+train_gpu                    625.286 ms
+nccl_x_train_gpu              22.914 ms
+gemm                           0.000 ms
+nccl_x_gemm                    0.000 ms
+WARNING: missing NCCL or GEMM matches. Check kernel names before interpreting zeros.
+Longest host API calls: duration_ms, stage, API, start_ms relative to target
+141.624 prepare cudaMemcpyAsync_v3020 6493.273
+141.53 target_send cudaEventCreateWithFlags_v3020 6493.395
+140.125 prepare cudaMemcpyAsync_v3020 6296.116
+134.732 target_send cudaEventCreateWithFlags_v3020 6301.533
+95.68 collect cudaMemcpyAsync_v3020 2404.931
+84.073 target_send cudaMalloc_v3020 2418.88
+82.584 collect cudaMemcpyAsync_v3020 1184.925
+76.683 prepare cudaMemcpyAsync_v3020 6188.714
+69.919 train cudaStreamSynchronize_v3020 4044.163
+69.789 target_send cudaDeviceSynchronize_v3020 4368.596
+69.401 train cudaStreamSynchronize_v3020 4369.959
+69.358 train cudaStreamSynchronize_v3020 3552.624
+Top kernels by union ms, launch stage, stream, name
+602.824 target_send 64 ncclDevKernel_Broadcast_RING_LL(ncclDevKernelArgsStorage<(unsigned long)4096>)
+207.008 other 92 nvjet_sm90_tst_320x128_64x3_1x2_h_bz_coopB_NNT
+201.109 train 92 nvjet_sm90_tst_320x128_64x3_1x2_h_bz_coopB_TNT
+188.905 target_send 60 ncclDevKernel_Broadcast_RING_LL(ncclDevKernelArgsStorage<(unsigned long)4096>)
+168.836 other 92 triton_tem_fused_flex_attention_backward_transpose_view_6
+135.298 other 92 nvjet_sm90_tst_128x256_64x4_2x1_v_bz_coopA_NTN
+111.873 other 92 nvjet_sm90_tst_128x128_64x6_1x2_h_bz_NNT
+107.7 train 92 nvjet_sm90_tst_128x256_64x4_2x1_v_bz_coopA_TNN
+63.679 train 92 nvjet_sm90_tst_176x128_64x5_1x2_h_bz_TNN
+62.965 other 92 nvjet_sm90_tst_128x256_64x4_2x1_v_bz_coopA_NNN
+61.148 other 92 nvjet_sm90_tst_128x128_64x6_1x2_h_bz_NTT
+50.926 train 92 loss_forward_kernel
+38.225 target_send 64 void at::native::<unnamed>::CatArrayBatchedCopy_vectorized<at::native::<unnamed>::OpaqueType<(unsigned int)1>,
+37.008 target_send 64 void at::native::<unnamed>::CatArrayBatchedCopy_vectorized<at::native::<unnamed>::OpaqueType<(unsigned int)2>,
+23.515 train 92 nvjet_sm90_tst_320x128_64x3_2x1_v_bz_coopB_TNT
+22.649 other 92 nvjet_sm90_tst_128x160_64x5_2x1_v_bz_splitK_NNT
+21.072 train 92 triton_red_fused_argmax_3
+18.176 other 92 loss_backward_kernel
+17.666 train 92 triton_tem_fused_flex_attention_12
+16.773 train 92 void at::native::<unnamed>::multi_tensor_apply_kernel<at::native::<unnamed>::TensorListScalarListMetadata<floa
