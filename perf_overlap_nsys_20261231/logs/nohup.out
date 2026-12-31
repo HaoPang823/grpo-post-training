@@ -1,0 +1,10 @@
+=== nsys experiment start Thu Dec 31 02:48:56 UTC 2026 cases=[overlap] rounds=3 nsys_version=3 ===
+=== START overlap Thu Dec 31 02:48:56 UTC 2026 ===
+=== CASE=overlap overlap=1 prefetch=0 events=0 nsys_version=3 rounds=3 gpus=8 Thu Dec 31 02:48:56 UTC 2026 ===
+=== CASE=overlap job rc=0 Thu Dec 31 03:05:00 UTC 2026 ===
+=== collect_reports overlap Thu Dec 31 03:05:00 UTC 2026 ===
+165435650   2380 -rw-rw-r--   1 root     root      2435112 Dec 31 02:59 /tmp/ray_vime_nsys/session_2026-12-31_02-49-07_459195_1669332/logs/nsight/draft_1688935.nsys-rep
+'/tmp/ray_vime_nsys/session_2026-12-31_02-49-07_459195_1669332/logs/nsight/draft_1688935.nsys-rep' -> '/workspace/work/e2e_focus/perf_overlap_nsys_20261231/nsys/overlap/draft_1688935.nsys-rep'
+'/tmp/ray_vime_nsys/session_2026-12-31_02-49-07_459195_1669332/logs/nsight/draft_1688935.nsys-rep' -> '/workspace/work/e2e_focus/perf_overlap_nsys_20261231/nsys/overlap/draft_1688935.nsys-rep'
+=== DONE overlap rc=0 Thu Dec 31 03:05:33 UTC 2026 ===
+=== ALL DONE Thu Dec 31 03:05:33 UTC 2026 ===
