@@ -1,0 +1,642 @@
+From db615a335a086226991f799cf4b464b61158a942 Mon Sep 17 00:00:00 2001
+From: HaoPang823 <154589003+HaoPang823@users.noreply.github.com>
+Date: Thu, 31 Dec 2026 15:15:43 +0800
+Subject: [PATCH] [Speculative] Add local draft early collect and e2e overlap
+ path
+
+Stage target head/embedding and rank-zero draft samples locally during actor training, keep draft snapshots device-resident, and add a single-node GPU overlap e2e script.
+---
+ scripts/run-qwen3-30B-dspark-e2e.sh           | 68 +++++++++++++++++
+ train.py                                      | 31 ++++----
+ vime/backends/megatron_utils/actor.py         | 17 +++--
+ .../hf_weight_iterator_direct.py              | 10 ++-
+ .../update_weight_from_distributed.py         | 63 ++++++---------
+ vime/ray/actor_group.py                       | 18 +----
+ vime/speculative_training/actor.py            | 76 +++++++++++++++----
+ vime/speculative_training/draft_group.py      |  1 -
+ vime/speculative_training/draft_trainer.py    |  8 +-
+ vime/speculative_training/overlap.py          | 22 +++---
+ 10 files changed, 210 insertions(+), 104 deletions(-)
+ create mode 100644 scripts/run-qwen3-30B-dspark-e2e.sh
+
+diff --git a/scripts/run-qwen3-30B-dspark-e2e.sh b/scripts/run-qwen3-30B-dspark-e2e.sh
+new file mode 100644
+index 000000000..2e05a4d23
+--- /dev/null
++++ b/scripts/run-qwen3-30B-dspark-e2e.sh
+@@ -0,0 +1,68 @@
++#!/usr/bin/env bash
++# Single-node 4+4 H20, existing Ray cluster. Run once per setting.
++set -eo pipefail
++cd "$(dirname "$0")/.."
++ROOT=${ROOT:-/workspace/work/e2e_focus}
++TARGET=${TARGET:-/data/weights/Qwen3-30B-A3B}
++DSPARK=${DSPARK:-/data/weights/CMB-Qwen3-30B-A3B-DSpark-preview}
++DATA=${DATA:-$ROOT/datasets/dapo-math-17k/dapo-math-17k.jsonl}
++OV=${VIME_DRAFT_OVERLAP:-1}
++ROUNDS=${ROUNDS:-5}
++[[ $OV =~ ^[01]$ && $ROUNDS =~ ^[1-9][0-9]*$ ]] || exit 2
++mkdir -p "$ROOT"
++OUT=$(mktemp -d "$ROOT/dspark-ov$OV.XXXXXXXX")
++mkdir -p "$OUT/actor"
++echo "Output $OUT"
++source scripts/models/qwen3-30B-A3B.sh
++unset VIME_NSYS_VERSION CUDA_LAUNCH_BLOCKING
++export no_proxy="127.0.0.1,localhost${no_proxy:+,$no_proxy}"
++export VIME_DRAFT_OVERLAP="$OV" NCCL_NVLS_ENABLE=0
++if nvidia-smi topo -m | grep -E 'NV[0-9]+' >/dev/null; then export NCCL_NVLS_ENABLE=1; fi
++export PYTHONPATH="$PWD:/root/Megatron-LM"
++RT=$(python3 - <<'PY'
++import json, os
++env = {key: os.environ[key] for key in ("PYTHONPATH", "VIME_DRAFT_OVERLAP", "NCCL_NVLS_ENABLE")}
++env.update(VIME_ACCELERATOR="cuda", CUDA_DEVICE_MAX_CONNECTIONS="1", VLLM_WORKER_MULTIPROC_METHOD="spawn",
++           VIME_PROMPT_PREFETCH="0", VIME_DRAFT_EVENTS="0", VIME_SEND_TIMERS="0", CUDA_LAUNCH_BLOCKING="0",
++           PYTHONUNBUFFERED="1", MASTER_ADDR="127.0.0.1")
++print(json.dumps({"env_vars": env}))
++PY
++)
++spec=$(python3 -c 'import json,sys; print(json.dumps(dict(method="dspark",model=sys.argv[1],num_speculative_tokens=3)))' "$DSPARK")
++args=(
++    --actor-num-nodes 1 --actor-num-gpus-per-node 4 --rollout-num-gpus 4
++    "${MODEL_ARGS[@]}"
++    --hf-checkpoint "$TARGET" --load "$TARGET" --ref-load "$TARGET" --no-load-optim
++    --prompt-data "$DATA" --input-key prompt --label-key label
++    --apply-chat-template --apply-chat-template-kwargs '{"enable_thinking":false}'
++    --rollout-shuffle --rm-type deepscaler
++    --num-rollout "$ROUNDS" --rollout-batch-size 32 --n-samples-per-prompt 8
++    --rollout-max-response-len 2048 --rollout-temperature 1 --global-batch-size 256 --balance-data
++    --tensor-model-parallel-size 4 --sequence-parallel --pipeline-model-parallel-size 1
++    --context-parallel-size 1 --expert-model-parallel-size 4 --expert-tensor-parallel-size 1
++    --recompute-granularity full --recompute-method uniform --recompute-num-layers 1
++    --use-dynamic-batch-size --log-probs-chunk-size 1024 --max-tokens-per-gpu 16384 --micro-batch-size 1
++    --advantage-estimator grpo
++    --pg-loss-type reinforce --use-tis --tis-clip-low 0 --tis-clip 2
++    --disable-grpo-std-normalization --calculate-per-token-loss
++    --use-kl-loss --kl-loss-coef 0 --kl-loss-type low_var_kl --kl-coef 0 --entropy-coef 0
++    --eps-clip 0.2 --eps-clip-high 0.28
++    --optimizer adam --lr 1e-6 --lr-decay-style constant --weight-decay 0.1
++    --adam-beta1 0.9 --adam-beta2 0.98
++    --optimizer-cpu-offload --overlap-cpu-optimizer-d2h-h2d --use-precision-aware-optimizer
++    --no-gradient-accumulation-fusion
++    --attention-dropout 0 --hidden-dropout 0 --accumulate-allreduce-grads-in-fp32
++    --attention-softmax-in-fp32 --attention-backend flash
++    --rollout-num-gpus-per-engine 4 --vllm-gpu-memory-utilization 0.7
++    --vllm-max-num-seqs 32 --vllm-max-num-batched-tokens 16384 --vllm-max-model-len 8192
++    --vllm-speculative-config "$spec"
++    --enable-external-draft-training --draft-algorithm dspark --draft-model-path "$DSPARK"
++    --draft-dspark-max-anchors 512 --draft-dspark-loss-fn '{"ce":0.1,"tv":0.9}'
++    --draft-max-samples-per-rollout-per-dp 16 --draft-max-tokens-per-rollout-per-dp 16384
++    --draft-hidden-window-tokens 512 --draft-train-steps-per-trigger 10 --draft-batch-size-per-gpu 1
++    --draft-collect-interval 1 --draft-train-interval 1 --draft-publish-interval 1
++    --draft-save-interval 100 --save "$OUT/actor" --save-interval 100
++    --update-weight-mode full --update-weight-transport nccl
++)
++ray job submit --address=http://127.0.0.1:8265 --runtime-env-json="$RT" --working-dir "$PWD" \
++    -- python3 train.py "${args[@]}" 2>&1 | tee "$OUT/job.log"
+diff --git a/train.py b/train.py
+index b218ef713..3713b2481 100644
+--- a/train.py
++++ b/train.py
+@@ -66,37 +66,36 @@ def offload_train(actor_trains_this_step):
+             actor_model.create()
+ 
+         actor_trains = (not args.use_critic) or rollout_id >= args.num_critic_only_steps
++        actor_save_due = should_run_periodic_action(
++            rollout_id, args.save_interval, num_rollout_per_epoch, args.num_rollout
++        )
++        overlap = (
++            actor_trains
++            and draft_loop is not None
++            and os.getenv("VIME_DRAFT_OVERLAP") == "1"
++            and not args.offload_train
++            and not release_train
++            and not draft_loop.should_save(rollout_id, actor_save_due)
++            and draft_loop.can_overlap(rollout_id)
++        )
++        options = {"local_draft": True} if overlap else {}
+         actor_train_results = None
+         if args.use_critic:
+             value_refs = critic_model.async_train(rollout_id, rollout_data_ref)
+             if actor_trains:
+                 actor_train_results = ray.get(
+-                    actor_model.async_train(rollout_id, rollout_data_ref, external_data=value_refs)
++                    actor_model.async_train(rollout_id, rollout_data_ref, external_data=value_refs, **options)
+                 )
+             else:
+                 ray.get(value_refs)
+         else:
+-            actor_train_results = ray.get(actor_model.async_train(rollout_id, rollout_data_ref))
++            actor_train_results = ray.get(actor_model.async_train(rollout_id, rollout_data_ref, **options))
+ 
+         # Runtime completion releases queue capacity, without claiming that the
+         # model/optimizer or this data progress have a durable joint checkpoint.
+         ray.get(rollout_manager.training_completed.remote(rollout_id))
+ 
+-        overlap = False
+-        actor_save_due = should_run_periodic_action(
+-            rollout_id, args.save_interval, num_rollout_per_epoch, args.num_rollout
+-        )
+-        # Draft stages: train.py only sequences them; interval decisions,
+-        # snapshot bookkeeping, timing and metric reporting live in
+-        # DraftTrainingLoop.
+         if draft_loop is not None and actor_trains and actor_train_results is not None:
+-            overlap = (
+-                os.getenv("VIME_DRAFT_OVERLAP") == "1"
+-                and not args.offload_train
+-                and not release_train
+-                and not draft_loop.should_save(rollout_id, actor_save_due)
+-                and draft_loop.can_overlap(rollout_id)
+-            )
+             if not overlap:
+                 draft_loop.collect(rollout_id, actor_train_results)
+             if not overlap and draft_loop.should_train(rollout_id):
+diff --git a/vime/backends/megatron_utils/actor.py b/vime/backends/megatron_utils/actor.py
+index 2b22defc5..1c64ed26b 100644
+--- a/vime/backends/megatron_utils/actor.py
++++ b/vime/backends/megatron_utils/actor.py
+@@ -424,7 +424,7 @@ def compute_log_prob(
+             if collector is not None:
+                 collector.close()
+ 
+-    def train(self, rollout_id: int, rollout_data_ref: Box, external_data=None):
++    def train(self, rollout_id: int, rollout_data_ref: Box, external_data=None, *, local_draft=False):
+         if self.args.debug_rollout_only:
+             return None
+ 
+@@ -437,7 +437,7 @@ def train(self, rollout_id: int, rollout_data_ref: Box, external_data=None):
+         if self.role == "critic":
+             result = self.train_critic(rollout_id, rollout_data)
+         else:
+-            result = self.train_actor(rollout_id, rollout_data, external_data=external_data)
++            result = self.train_actor(rollout_id, rollout_data, external_data=external_data, local_draft=local_draft)
+ 
+         if self.args.offload_train:
+             del rollout_data
+@@ -473,7 +473,7 @@ def train_critic(self, rollout_id: int, rollout_data: RolloutBatch):
+             return {"values": tensors_to_cpu(rollout_data["values"])}
+         return {}
+ 
+-    def train_actor(self, rollout_id: int, rollout_data: RolloutBatch, external_data=None):
++    def train_actor(self, rollout_id: int, rollout_data: RolloutBatch, external_data=None, *, local_draft=False):
+         # Create data iterator for log_probs and train.
+         data_iterator = get_data_iterator(rollout_data)
+         num_microbatches = rollout_data["num_microbatches"]
+@@ -594,7 +594,11 @@ def train_actor(self, rollout_id: int, rollout_data: RolloutBatch, external_data
+                 )
+             if collect_draft_features:
+                 # Both targets must match the pre-update hidden states, even when collected in train().
+-                draft_target_head_ref, draft_target_embedding_ref = self._export_draft_targets()
++                if local_draft:
++                    self._stage_local_draft_targets()
++                    draft_target_head_ref = draft_target_embedding_ref = None
++                else:
++                    draft_target_head_ref, draft_target_embedding_ref = self._export_draft_targets()
+ 
+             if self.args.compute_advantages_and_returns:
+                 compute_advantages_and_returns(self.args, rollout_data)
+@@ -646,6 +650,8 @@ def train_actor(self, rollout_id: int, rollout_data: RolloutBatch, external_data
+                 if captured:
+                     rollout_data["log_probs"] = [captured[pos] for pos in rollout_data["partition"]]
+ 
++            if local_draft and collect_draft_features and dist.get_rank() == 0:
++                draft_target_head_ref = self._stage_local_draft_samples(rollout_id)
+             self.prof.step(rollout_id=rollout_id)
+ 
+         train_data_utils.save_debug_train_data(self.args, rollout_id=rollout_id, rollout_data=rollout_data)
+@@ -675,7 +681,8 @@ def train_actor(self, rollout_id: int, rollout_data: RolloutBatch, external_data
+ 
+         if not collect_draft_features:
+             return None
+-        feature_ref = ray.put(self._draft_feature_payloads) if self._draft_feature_payloads else None
++        local_owner = local_draft and dist.get_rank() == 0
++        feature_ref = ray.put(self._draft_feature_payloads) if self._draft_feature_payloads and not local_owner else None
+         return {
+             "draft_features_ref": feature_ref,
+             "draft_target_lm_head_ref": draft_target_head_ref,
+diff --git a/vime/backends/megatron_utils/update_weight/hf_weight_iterator_direct.py b/vime/backends/megatron_utils/update_weight/hf_weight_iterator_direct.py
+index de5501698..74b40f7c8 100644
+--- a/vime/backends/megatron_utils/update_weight/hf_weight_iterator_direct.py
++++ b/vime/backends/megatron_utils/update_weight/hf_weight_iterator_direct.py
+@@ -44,6 +44,7 @@ def _full_param_shape(info: ParamInfo) -> list[int]:
+ class HfWeightIteratorDirect:
+     def __init__(self, args, model, model_name, quantization_config, transform_ue8m0=False):
+         self.args = args
++        self.sync_bucket_stream_only = False
+         self.model = model
+         self.model_name = model_name
+         self.quantization_config = quantization_config
+@@ -71,6 +72,7 @@ def get_hf_weight_chunks(
+                 megatron_local_weights,
+                 self.args.update_weight_buffer_size,
+                 self.ep_broadcast_src_rank_map,
++                stream_only=self.sync_bucket_stream_only,
+             )
+             if should_convert_chunk is None or should_convert_chunk(chunk_idx):
+                 hf_named_tensors = self._convert_to_hf_named_tensors(
+@@ -135,6 +137,8 @@ def _get_megatron_full_params(
+     megatron_local_weights,
+     broadcast_buffer_size: int,
+     ep_broadcast_src_rank_map: dict[int, int],
++    *,
++    stream_only: bool = False,
+ ) -> Sequence[torch.Tensor]:
+     pp_size = mpu.get_pipeline_model_parallel_world_size()
+     ep_size = mpu.get_expert_model_parallel_world_size()
+@@ -150,7 +154,11 @@ def _get_megatron_full_params(
+             )
+         else:
+             params.append(torch.empty(info.shape, dtype=info.dtype, device=accelerator.current_device()))
+-    accelerator.synchronize()
++    if stream_only:
++        # Wait for this bucket's copies without draining the Draft stream.
++        torch.cuda.current_stream().synchronize()
++    else:
++        accelerator.synchronize()
+     # broadcast params across pp ranks
+     if pp_size > 1:
+         handles = []
+diff --git a/vime/backends/megatron_utils/update_weight/update_weight_from_distributed.py b/vime/backends/megatron_utils/update_weight/update_weight_from_distributed.py
+index bcd052c37..508be3dc7 100644
+--- a/vime/backends/megatron_utils/update_weight/update_weight_from_distributed.py
++++ b/vime/backends/megatron_utils/update_weight/update_weight_from_distributed.py
+@@ -1,6 +1,4 @@
+-import os
+ import socket
+-import time
+ from argparse import Namespace
+ from collections.abc import Callable, Mapping, Sequence
+ from functools import partial
+@@ -113,7 +111,7 @@ def _weight_version_for_client(self) -> int:
+         return self.weight_version if pending is None else pending
+ 
+     def set_external_draft_weights(self, payload: dict[str, Any] | None, draft_version: str | None) -> None:
+-        """Stage a CPU Draft state for publication in the next Target update pause."""
++        """Stage a CPU or device-local Draft state for publication in the next Target update pause."""
+         self._external_draft_named_tensors = payload
+         self._external_draft_version = None if draft_version is None else str(draft_version)
+ 
+@@ -127,10 +125,13 @@ def _get_external_draft_named_tensors(self):
+         if not isinstance(payload, dict) or not payload.get("named_tensors"):
+             return []
+         device = accelerator.device(accelerator.current_device())
+-        return [
+-            (str(name), value.detach().to(device=device, non_blocking=False).contiguous())
+-            for name, value in payload["named_tensors"]
+-        ]
++        tensors = []
++        for name, value in payload["named_tensors"]:
++            if value.is_cuda:
++                # Allocated on the Draft stream, consumed on the sender stream.
++                value.record_stream(torch.cuda.current_stream(value.device))
++            tensors.append((str(name), value.detach().to(device=device, non_blocking=False).contiguous()))
++        return tensors
+ 
+     @torch.no_grad()
+     def update_weights(self, *, resume_generation: bool = True, job=None) -> None:
+@@ -169,31 +170,22 @@ def update_weights(self, *, resume_generation: bool = True, job=None) -> None:
+         try:
+             client = self._trainer.client
+             client.draft = False
+-            trace = os.getenv("VIME_SEND_TIMERS") == "1" and dist.get_rank() == 0
+-            started = time.perf_counter()
+-            capture = os.getenv("VIME_NSYS_VERSION") == str(next_version) and dist.get_rank() == 0
+-            if capture:
+-                from torch.cuda import profiler
+-
+-                profiler.start()
+-            try:
+-                if job is None:
+-                    if capture:
+-                        with torch.cuda.nvtx.range("VIME/target_send"):
+-                            self._trainer.send_weights()
+-                    else:
+-                        self._trainer.send_weights()
+-                    if trace:
+-                        print(f"VIME_SEND version={next_version} target_s={time.perf_counter()-started:.6f}", flush=True)
+-                else:
++            if job is None:
++                self._trainer.send_weights()
++            else:
++                iterator = self._source.iterator
++                previous = iterator.sync_bucket_stream_only
++                try:
++                    if dist.get_rank() == 0:
++                        # Complete Actor producers once before starting the Draft lane.
++                        torch.cuda.synchronize()
++                        iterator.sync_bucket_stream_only = True
+                     payload, version = job.run(self._trainer.send_weights, get_gloo_group(), self.weight_version)
+-                    self.set_external_draft_weights(payload, version)
+-                    external_draft_pending = version is not None
+-
+-            finally:
+-                if capture:
+-                    profiler.stop()
+-                    print(f"VIME_NSYS captured publish version={next_version}", flush=True)
++                finally:
++                    iterator.sync_bucket_stream_only = previous
++                self.set_external_draft_weights(payload, version)
++                del payload
++                external_draft_pending = version is not None
+ 
+             if external_draft_pending:
+                 # One full draft round through the trainer: client.draft routes
+@@ -202,14 +194,7 @@ def update_weights(self, *, resume_generation: bool = True, job=None) -> None:
+                 try:
+                     self._source.draft = True
+                     client.draft = True
+-                    if job is None:
+-                        started = time.perf_counter()
+-                        self._trainer.send_weights()
+-                        if trace:
+-                            elapsed = time.perf_counter() - started
+-                            print(f"VIME_SEND version={next_version} draft_s={elapsed:.6f}", flush=True)
+-                    else:
+-                        job.publish(self._trainer.send_weights)
++                    self._trainer.send_weights()
+                 finally:
+                     self._source.draft = False
+                     client.draft = False
+diff --git a/vime/ray/actor_group.py b/vime/ray/actor_group.py
+index 2a0715cc5..a64f67dfa 100644
+--- a/vime/ray/actor_group.py
++++ b/vime/ray/actor_group.py
+@@ -125,18 +125,7 @@ def _allocate_gpus_for_actor(self, pg, num_gpus_per_actor):
+         self._actor_handlers = []
+         master_addr, master_port = None, None
+         for rank in range(world_size):
+-            profile = {}
+-            if rank == 0 and self.role == "actor" and os.getenv("VIME_NSYS_VERSION"):
+-                env = copy.deepcopy(actor_options["runtime_env"])
+-                env["env_vars"]["VIME_NSYS_VERSION"] = os.environ["VIME_NSYS_VERSION"]
+-                env["nsight"] = {
+-                    "t": "cuda,nvtx", "sample": "none", "cpuctxsw": "none",
+-                    "capture-range": "cudaProfilerApi", "capture-range-end": "stop",
+-                    "o": "draft_%p",
+-                }
+-                profile = {"runtime_env": env}
+             actor = TrainRayActor.options(
+-                **profile,
+                 num_cpus=num_gpus_per_actor,
+                 scheduling_strategy=PlacementGroupSchedulingStrategy(
+                     placement_group=pg,
+@@ -160,7 +149,7 @@ def _allocate_gpus_for_actor(self, pg, num_gpus_per_actor):
+                 setattr(self.args, name, value)
+             self._disk_weight_version = configuration["update_weight_start_version"]
+ 
+-    def async_train(self, rollout_id, rollout_data_ref, external_data=None):
++    def async_train(self, rollout_id, rollout_data_ref, external_data=None, *, local_draft=False):
+         """Do one rollout training. Returns a list of Ray refs (one per worker).
+ 
+         For critics, each ref resolves to ``{"values": [cpu tensors...]}`` (or ``{}``
+@@ -170,14 +159,15 @@ def async_train(self, rollout_id, rollout_data_ref, external_data=None):
+         ``external_data`` may be a list (one item per worker) or a single dict
+         broadcast to all workers.
+         """
++        options = {"local_draft": True} if local_draft else {}
+         if isinstance(external_data, list):
+             assert len(external_data) == len(self._actor_handlers)
+             return [
+-                actor.train.remote(rollout_id, rollout_data_ref, external_data=ed)
++                actor.train.remote(rollout_id, rollout_data_ref, external_data=ed, **options)
+                 for actor, ed in zip(self._actor_handlers, external_data, strict=False)
+             ]
+         return [
+-            actor.train.remote(rollout_id, rollout_data_ref, external_data=external_data)
++            actor.train.remote(rollout_id, rollout_data_ref, external_data=external_data, **options)
+             for actor in self._actor_handlers
+         ]
+ 
+diff --git a/vime/speculative_training/actor.py b/vime/speculative_training/actor.py
+index ad86c01da..a245034ba 100644
+--- a/vime/speculative_training/actor.py
++++ b/vime/speculative_training/actor.py
+@@ -1,6 +1,7 @@
+ """External Draft state and Ray methods hosted by the Megatron Actor."""
+ 
+ import logging
++from dataclasses import dataclass
+ 
+ import ray
+ import torch
+@@ -9,6 +10,16 @@
+ logger = logging.getLogger(__name__)
+ 
+ 
++@dataclass(frozen=True)
++class LocalDraftBatch:
++    """Receipt for pre-update targets and rank-zero samples already staged locally."""
++
++    rollout_id: int
++    version: str
++    received: int
++    accepted: int
++
++
+ class ExternalDraftActorMixin:
+     """All TP ranks join exports. Only global rank zero owns the Draft trainer."""
+ 
+@@ -41,7 +52,35 @@ def _export_draft_targets(self):
+             )
+         return self._draft_target_cache[version]
+ 
++    def _stage_local_draft_targets(self):
++        from .feature_collector import find_target_embedding_weight, find_target_output_weight
++
++        self._draft_target_cache.clear()
++        version = str(self.weight_updater.weight_version)
++        # All ranks join both TP gathers. Rank zero copies the pre-step values
++        # directly into the trainer before the Actor optimizer can change them.
++        head = self._gather_vocab_weight(find_target_output_weight(self.model), "LM Head")
++        embedding = self._gather_vocab_weight(find_target_embedding_weight(self.model), "embedding")
++        if dist.get_rank() == 0:
++            trainer = self._require_external_draft_trainer()
++            trainer.sync_target_lm_head(head, version)
++            trainer.sync_target_embedding(embedding.to(dtype=torch.bfloat16), version)
++
++    def _stage_local_draft_samples(self, rollout_id):
++        trainer = self._require_external_draft_trainer()
++        version = str(self.weight_updater.weight_version)
++        if trainer.target_weight_version != version:
++            raise RuntimeError("Stale local Draft supervision")
++        accepted = trainer.collect(self._draft_feature_payloads, expected_version=version)
++        return LocalDraftBatch(rollout_id, version, len(self._draft_feature_payloads), accepted)
++
+     def _export_vocab_weight(self, weight, name):
++        weight = self._gather_vocab_weight(weight, name)
++        if weight is None:
++            return None
++        return ray.put(weight.to(device="cpu", dtype=torch.bfloat16).contiguous())
++
++    def _gather_vocab_weight(self, weight, name):
+         from megatron.core import mpu
+ 
+         weight = weight.detach()
+@@ -57,7 +96,7 @@ def _export_vocab_weight(self, weight, name):
+             weight = weight[:vocab]
+         if dist.get_rank() != 0:
+             return None
+-        return ray.put(weight.to(device="cpu", dtype=torch.bfloat16).contiguous())
++        return weight
+ 
+     def set_external_draft_weights(self, weights, draft_version: str | None) -> None:
+         """Stage a Draft publish snapshot for the next Target weight update."""
+@@ -88,25 +127,34 @@ def collect_external_draft_features(
+     ):
+         """Move all Actor feature manifests into the local rank-zero Draft queue."""
+         trainer = self._require_external_draft_trainer()
+-        target_lm_head = (
+-            ray.get(target_lm_head_ref) if isinstance(target_lm_head_ref, ray.ObjectRef) else target_lm_head_ref
+-        )
+-        if target_lm_head is not None:
+-            trainer.sync_target_lm_head(target_lm_head, target_version)
+-        target_embedding = (
+-            ray.get(target_embedding_ref) if isinstance(target_embedding_ref, ray.ObjectRef) else target_embedding_ref
+-        )
+-        if target_embedding is not None:
+-            trainer.sync_target_embedding(target_embedding, target_version)
++        local = isinstance(target_lm_head_ref, LocalDraftBatch)
++        if local:
++            if target_lm_head_ref.version != target_version or trainer.target_weight_version != target_version:
++                raise RuntimeError("Draft supervision version changed before publication")
++        else:
++            target_lm_head = (
++                ray.get(target_lm_head_ref) if isinstance(target_lm_head_ref, ray.ObjectRef) else target_lm_head_ref
++            )
++            if target_lm_head is not None:
++                trainer.sync_target_lm_head(target_lm_head, target_version)
++            target_embedding = (
++                ray.get(target_embedding_ref) if isinstance(target_embedding_ref, ray.ObjectRef) else target_embedding_ref
++            )
++            if target_embedding is not None:
++                trainer.sync_target_embedding(target_embedding, target_version)
++        refs = [value for value in feature_refs if isinstance(value, ray.ObjectRef)]
++        fetched = iter(ray.get(refs) if refs else ())
+         payloads = []
+         for value in feature_refs:
+-            resolved = ray.get(value) if isinstance(value, ray.ObjectRef) else value
++            resolved = next(fetched) if isinstance(value, ray.ObjectRef) else value
+             if resolved:
+                 payloads.extend(resolved)
+-        accepted = trainer.collect(payloads, expected_version=target_version)
++        accepted = trainer.collect(payloads, expected_version=target_version) if payloads else 0
++        if local:
++            accepted += target_lm_head_ref.accepted
+         return {
+             "accepted": accepted,
+-            "received": len(payloads),
++            "received": len(payloads) + (target_lm_head_ref.received if local else 0),
+             "queued": trainer.queue.count(target_version),
+             "rejected_version_mismatch": trainer.queue.rejected_version_mismatch,
+         }
+diff --git a/vime/speculative_training/draft_group.py b/vime/speculative_training/draft_group.py
+index 5a4065789..91c95c3a7 100644
+--- a/vime/speculative_training/draft_group.py
++++ b/vime/speculative_training/draft_group.py
+@@ -248,7 +248,6 @@ def publish_overlapped(self, actors, rollout_id, results):
+         self._stage_seconds.update(report["seconds"])
+         for stage in ("collect", "train"):
+             _log_draft_result(self._args, rollout_id, stage, report[stage])
+-        logger.info("Draft overlap rollout=%s %s", rollout_id, report)
+         version = report["version"]
+         if version is not None:
+             self._group.trained_draft_version = int(version)
+diff --git a/vime/speculative_training/draft_trainer.py b/vime/speculative_training/draft_trainer.py
+index 5190233d0..2e8556485 100644
+--- a/vime/speculative_training/draft_trainer.py
++++ b/vime/speculative_training/draft_trainer.py
+@@ -787,14 +787,14 @@ def train(self, rollout_id: int) -> dict[str, float | int | str]:
+                 result[name] = loss_metric_sums[name] / loss_metric_totals[name]
+         return result
+ 
+-    def prepare_publish_snapshot(self) -> dict[str, Any] | None:
++    def prepare_publish_snapshot(self, *, device="cpu") -> dict[str, Any] | None:
+         if self.rank != 0 or self.draft_version <= 0:
+             return None
+         dtype = _publish_dtype(str(self.args.draft_publish_dtype))
+         raw_model = _unwrap_model(self.model)
+         exporter = getattr(raw_model, "export_for_vllm", None)
+         if callable(exporter):
+-            exported = exporter(dtype=dtype, device="cpu")
++            exported = exporter(dtype=dtype, device=device)
+             named_tensors = list(exported.items()) if isinstance(exported, dict) else list(exported)
+         else:
+             extra = self._alg.extra_published_params
+@@ -826,7 +826,9 @@ def prepare_publish_snapshot(self) -> dict[str, Any] | None:
+                 tensor_dtype = self._alg.published_dtype(name, dtype)
+             else:
+                 tensor_dtype = dtype
+-            normalized_tensors.append((name, tensor.detach().to(device="cpu", dtype=tensor_dtype).contiguous()))
++            # Same-device .to() can alias live optimizer storage.
++            frozen = tensor.detach().to(device=device, dtype=tensor_dtype, copy=torch.device(device).type == "cuda")
++            normalized_tensors.append((name, frozen.contiguous()))
+         if not normalized_tensors:
+             raise RuntimeError("Draft publication snapshot is empty")
+         if self._alg.order_published_tensors is not None:
+diff --git a/vime/speculative_training/overlap.py b/vime/speculative_training/overlap.py
+index 52ce08d43..84804742a 100644
+--- a/vime/speculative_training/overlap.py
++++ b/vime/speculative_training/overlap.py
+@@ -1,8 +1,6 @@
+ """One synchronous rollout, two independent lanes, one publication barrier."""
+ 
+-import os
+ import time
+-from contextlib import nullcontext
+ from concurrent.futures import ThreadPoolExecutor
+ 
+ import torch
+@@ -18,15 +16,18 @@ def __init__(self, actor, rollout_id, inputs):
+ 
+     def _measure(self, name, fn):
+         start = time.perf_counter()
+-        label = "VIME/" + name
+-        with torch.cuda.nvtx.range(label) if os.getenv("VIME_NSYS_VERSION") else nullcontext():
+-            value = fn()
++        value = fn()
+         self.report["seconds"][name] = time.perf_counter() - start
+         return value
+ 
+     def _produce(self, current_version, device, ready):
+         # All Ray dependencies are from completed Actor calls. Never wait for
+         # another method on this same Actor, or issue TP collectives here.
++        from .actor import LocalDraftBatch
++
++        receipt = self.inputs[1]
++        if not isinstance(receipt, LocalDraftBatch) or receipt.rollout_id != self.rollout_id:
++            raise RuntimeError("Missing or stale rank-zero Draft batch")
+         trainer = self.actor.external_draft_trainer
+         if trainer.world_size != 1 or trainer.device_type != "cuda":
+             raise RuntimeError("Draft overlap requires a single CUDA trainer")
+@@ -51,9 +52,11 @@ def _work(self, trainer):
+             self.report["train"] = self._measure("train", lambda: trainer.train(self.rollout_id))
+         if trainer.draft_version <= max(0, trainer.published_draft_version):
+             return None
+-        snapshot = self._measure("prepare", trainer.prepare_publish_snapshot)
++        snapshot = self._measure("prepare", lambda: trainer.prepare_publish_snapshot(device=trainer.device))
+         if not snapshot or not snapshot["named_tensors"] or int(snapshot["draft_version"]) != trainer.draft_version:
+             raise RuntimeError("Missing or mismatched Draft snapshot")
++        if snapshot["trained_against_target_version"] != self.inputs[2]:
++            raise RuntimeError("Draft snapshot does not match the Actor version")
+         return snapshot
+ 
+     def _start(self, pool, version):
+@@ -73,10 +76,10 @@ def run(self, send_target, group, version):
+                     future = self._start(pool, version)
+                 except Exception as exc:
+                     packet[1] = repr(exc)
+-            self._measure("target_send", send_target)
++            send_target()
+             if rank == 0 and packet[1] is None:
+                 try:
+-                    snapshot = self._measure("join_wait", future.result)
++                    snapshot = future.result()
+                     packet[0] = snapshot["draft_version"] if snapshot is not None else None
+                 except Exception as exc:
+                     packet[1] = repr(exc)
+@@ -85,6 +88,3 @@ def run(self, send_target, group, version):
+             raise RuntimeError(f"Draft overlap failed at rollout {self.rollout_id}: {packet[1]}")
+         self.report["version"] = packet[0]
+         return snapshot, packet[0]
+-
+-    def publish(self, send_draft):
+-        self._measure("draft_send", send_draft)
