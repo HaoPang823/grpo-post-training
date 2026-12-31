@@ -1,0 +1,310 @@
+=== NVTX stages (ms relative to target_send start) ===
+target_send  tid=main  start=    0.000 end= 7537.259 dur= 7537.259
+collect      tid=draft start=    5.818 end= 2807.505 dur= 2801.686
+train        tid=draft start= 2807.557 end= 4780.149 dur= 1972.592
+prepare      tid=draft start= 4780.190 end= 6692.260 dur= 1912.070
+join_wait    tid=main  start= 7537.294 end= 7537.303 dur=    0.009
+
+=== GPU kernels: union ms by stage / category / stream ===
+ 1002.100 ms  n= 1450  stage=train        stream=  92 cat=gemm
+  602.824 ms  n=   57  stage=target_send  stream=  64 cat=nccl_broadcast
+  188.905 ms  n=  440  stage=target_send  stream=  60 cat=nccl_broadcast
+  187.594 ms  n=  150  stage=train        stream=  92 cat=attention
+   96.602 ms  n= 2540  stage=train        stream=  92 cat=other
+   96.559 ms  n=  280  stage=train        stream=  92 cat=optim_clip
+   78.469 ms  n=  846  stage=target_send  stream=  64 cat=cat_copy
+   69.103 ms  n=   50  stage=train        stream=  92 cat=loss
+   16.256 ms  n=   98  stage=target_send  stream=  68 cat=nccl_allgather
+    1.607 ms  n=  490  stage=train        stream=  92 cat=cat_copy
+
+=== kernel union per stage (all streams) ===
+train        n= 4960 union= 1453.565 ms
+target_send  n= 1441 union=  886.453 ms
+
+=== overlap metrics ===
+target_wall                  7537.259 ms
+nccl_in_target (union)        807.984 ms  (broadcast 791.728, allgather 16.256)
+train_host                   1972.592 ms
+train_gpu (stage)            1453.565 ms
+train_gpu (stream 92)        1453.565 ms
+gemm (stage, nvjet)          1002.100 ms  (stream92 1002.100)
+attention (train)             187.594 ms
+loss kernels (train)           69.103 ms
+optim/clip kernels (train)     96.559 ms
+other kernels (train)          96.602 ms
+nccl x train_gpu               44.116 ms  R2 = 0.0304
+nccl x gemm                    22.955 ms  R1 = 0.0229
+nccl active in train window   112.907 ms (any stream)
+nccl active in collect         0.000 ms
+nccl active in prepare       131.669 ms
+nccl after prepare to T1      563.367 ms
+
+=== ordering (ms relative to target_send start) ===
+first NCCL kernel          start= 2848.998 stream=60 cat=nccl_broadcast dur=0.679
+first draft kernel         start= 2848.811 stream=92 cat=cat_copy void at::native::unrolled_elementwise_kernel<at::native::dir
+first draft GEMM           start= 2852.668 stream=92 dur=0.265
+NCCL kernels started after first draft GEMM: 592
+NCCL kernels started inside train window: 172 (union 115.398 ms)
+
+=== GPU idle gaps ===
+target window: GPU busy=2293.829 ms idle=5243.429 ms
+  idle 2848.366 ms  from    0.000 to 2848.366
+  idle  142.221 ms  from 6493.270 to 6635.491
+  idle  135.601 ms  from 6302.089 to 6437.690
+  idle   62.695 ms  from 6204.044 to 6266.739
+  idle   51.402 ms  from 6060.929 to 6112.331
+  idle   46.129 ms  from 5840.630 to 5886.759
+  idle   46.062 ms  from 6123.993 to 6170.055
+  idle   45.473 ms  from 5157.522 to 5202.995
+  idle   45.460 ms  from 5500.636 to 5546.095
+  idle   45.316 ms  from 5563.370 to 5608.686
+  idle   45.229 ms  from 4942.581 to 4987.810
+  idle   45.145 ms  from 5007.346 to 5052.491
+train stream92: busy=1453.565 ms idle=519.027 ms
+  stream92 idle   42.953 ms  from 2964.335 to 3007.287
+  stream92 idle   41.254 ms  from 2807.557 to 2848.811
+  stream92 idle   39.796 ms  from 3153.807 to 3193.603
+  stream92 idle   34.873 ms  from 2880.897 to 2915.770
+  stream92 idle   27.874 ms  from 3239.625 to 3267.499
+  stream92 idle   22.399 ms  from 3035.541 to 3057.940
+  stream92 idle   22.004 ms  from 3080.425 to 3102.428
+  stream92 idle   19.425 ms  from 3216.714 to 3236.139
+  stream92 idle   14.945 ms  from 3136.224 to 3151.169
+  stream92 idle   14.817 ms  from 3018.316 to 3033.133
+draft stream host launch gaps: n=4959 >1ms=81 total>1ms=1616.160 ms
+  launch gap   70.466 ms at 4044.126 -> 4114.593
+  launch gap   69.960 ms at 4369.923 -> 4439.884
+  launch gap   69.939 ms at 3552.581 -> 3622.520
+  launch gap   68.374 ms at 4694.856 -> 4763.230
+  launch gap   67.613 ms at 3881.134 -> 3948.747
+  launch gap   67.472 ms at 4209.133 -> 4276.605
+  launch gap   66.608 ms at 3718.496 -> 3785.103
+  launch gap   66.607 ms at 4533.923 -> 4600.530
+  launch gap   49.201 ms at 4138.981 -> 4188.182
+  launch gap   47.876 ms at 4624.940 -> 4672.816
+
+=== runtime API by stage/thread (top 30 by total) ===
+ 1349.899 ms max= 141.624 n=    62 stage=prepare        thr=draft  cudaMemcpyAsync_v3020
+ 1149.726 ms max=  69.919 n=   292 stage=train          thr=draft  cudaStreamSynchronize_v3020
+ 1036.061 ms max= 141.530 n=   538 stage=target_send    thr=main   cudaEventCreateWithFlags_v3020
+  913.059 ms max=  69.789 n=   115 stage=target_send    thr=main   cudaDeviceSynchronize_v3020
+  881.007 ms max=  43.485 n=    60 stage=target_send    thr=main   cudaStreamSynchronize_v3020
+  646.234 ms max=  84.073 n=    68 stage=target_send    thr=main   cudaMalloc_v3020
+  211.945 ms max=  45.004 n=   538 stage=target_send    thr=main   cudaEventDestroy_v3020
+  181.133 ms max=  95.680 n=     5 stage=collect        thr=draft  cudaMemcpyAsync_v3020
+  165.582 ms max=   9.766 n= 16089 stage=target_send    thr=main   cudaMemcpyAsync_v3020
+   78.699 ms max=  42.906 n=   940 stage=train          thr=draft  cudaLaunchKernel_v7000
+   58.532 ms max=  41.489 n=     5 stage=train          thr=draft  cudaMalloc_v3020
+   53.832 ms max=  23.881 n=   970 stage=train          thr=helper cuLaunchKernelEx
+   53.252 ms max=  41.911 n=   680 stage=train          thr=helper cudaMemsetAsync_v3020
+   20.102 ms max=   1.965 n=   432 stage=train          thr=draft  cudaMemcpyAsync_v3020
+   12.145 ms max=   0.065 n=  1100 stage=train          thr=helper cuLaunchKernel
+   10.991 ms max=   0.114 n=   846 stage=target_send    thr=main   cudaLaunchKernel_v7000
+    8.072 ms max=   0.041 n=  1210 stage=train          thr=draft  cuLaunchKernel
+    7.081 ms max=   0.057 n=   595 stage=target_send    thr=main   cuLaunchKernelEx
+    4.122 ms max=   0.015 n=  2266 stage=target_send    thr=main   cudaStreamWaitEvent_v3020
+    3.790 ms max=   0.027 n=   540 stage=train          thr=draft  cuLaunchKernelEx
+    3.745 ms max=   0.008 n=  6169 stage=target_send    thr=main   cudaStreamIsCapturing_v10000
+    3.742 ms max=   0.073 n=  1728 stage=target_send    thr=main   cudaEventRecord_v3020
+    3.222 ms max=   0.199 n=   180 stage=train          thr=helper cudaLaunchKernel_v7000
+    2.548 ms max=   0.014 n=  1076 stage=target_send    thr=main   cudaEventRecordWithFlags_v11010
+    1.898 ms max=   0.022 n=   615 stage=prepare        thr=helper cudaEventQuery_v3020
+    1.663 ms max=   0.035 n=   280 stage=train          thr=draft  cudaMemsetAsync_v3020
+    1.425 ms max=   0.016 n=   561 stage=other          thr=helper cudaEventQuery_v3020
+    1.235 ms max=   0.025 n=   462 stage=train          thr=helper cudaEventQuery_v3020
+    1.168 ms max=   0.031 n=   595 stage=target_send    thr=main   cudaGetFuncBySymbol_v11000
+    1.015 ms max=   0.005 n=  1190 stage=target_send    thr=main   cudaStreamGetCaptureInfo_v12030
+    0.623 ms max=   0.013 n=  1900 stage=train          thr=helper cuKernelGetAttribute
+    0.371 ms max=   0.028 n=    20 stage=train          thr=helper cudaLaunchKernelExC_v11060
+    0.299 ms max=   0.006 n=   846 stage=target_send    thr=main   cuKernelGetName
+    0.290 ms max=   0.006 n=   940 stage=train          thr=draft  cuKernelGetName
+    0.239 ms max=   0.010 n=    62 stage=prepare        thr=draft  cudaStreamSynchronize_v3020
+
+=== memory allocation APIs (cudaMalloc / cudaFree / cudaMallocAsync / cudaHostAlloc) ===
+  646.234 ms max=  84.073 n=   68 stage=target_send    thr=main   cudaMalloc_v3020
+   58.532 ms max=  41.489 n=    5 stage=train          thr=draft  cudaMalloc_v3020
+concurrent alloc calls: main-target vs draft-thread overlapping pairs=0 total_overlap=0.000 ms
+target_send alloc calls started inside train window: n=46 total=390.717 ms
+
+=== sync APIs by stage/thread ===
+ 1149.726 ms max=  69.919 n=  292 stage=train          thr=draft  cudaStreamSynchronize_v3020
+  913.059 ms max=  69.789 n=  115 stage=target_send    thr=main   cudaDeviceSynchronize_v3020
+  881.007 ms max=  43.485 n=   60 stage=target_send    thr=main   cudaStreamSynchronize_v3020
+    4.122 ms max=   0.015 n= 2266 stage=target_send    thr=main   cudaStreamWaitEvent_v3020
+    1.898 ms max=   0.022 n=  615 stage=prepare        thr=helper cudaEventQuery_v3020
+    1.425 ms max=   0.016 n=  561 stage=other          thr=helper cudaEventQuery_v3020
+    1.235 ms max=   0.025 n=  462 stage=train          thr=helper cudaEventQuery_v3020
+    0.239 ms max=   0.010 n=   62 stage=prepare        thr=draft  cudaStreamSynchronize_v3020
+    0.023 ms max=   0.013 n=    2 stage=collect        thr=draft  cudaStreamSynchronize_v3020
+    0.016 ms max=   0.016 n=    1 stage=draft_other    thr=draft  cudaStreamWaitEvent_v3020
+    0.003 ms max=   0.003 n=    1 stage=draft_other    thr=draft  cudaStreamSynchronize_v3020
+top individual sync calls:
+    69.919 ms at 4044.163 stage=train        thr=draft  cudaStreamSynchronize_v3020
+    69.789 ms at 4368.596 stage=target_send  thr=main   cudaDeviceSynchronize_v3020
+    69.401 ms at 4369.959 stage=train        thr=draft  cudaStreamSynchronize_v3020
+    69.358 ms at 3552.624 stage=train        thr=draft  cudaStreamSynchronize_v3020
+    67.843 ms at 4694.892 stage=train        thr=draft  cudaStreamSynchronize_v3020
+    67.060 ms at 3881.173 stage=train        thr=draft  cudaStreamSynchronize_v3020
+    66.913 ms at 4209.169 stage=train        thr=draft  cudaStreamSynchronize_v3020
+    66.069 ms at 4533.963 stage=train        thr=draft  cudaStreamSynchronize_v3020
+    66.036 ms at 3718.536 stage=train        thr=draft  cudaStreamSynchronize_v3020
+    49.609 ms at 4201.774 stage=target_send  thr=main   cudaDeviceSynchronize_v3020
+    49.140 ms at 4139.018 stage=train        thr=draft  cudaStreamSynchronize_v3020
+    47.816 ms at 4624.977 stage=train        thr=draft  cudaStreamSynchronize_v3020
+    47.804 ms at 3810.357 stage=train        thr=draft  cudaStreamSynchronize_v3020
+    47.673 ms at 4465.390 stage=train        thr=draft  cudaStreamSynchronize_v3020
+    47.505 ms at 3976.732 stage=train        thr=draft  cudaStreamSynchronize_v3020
+
+=== CUPTI synchronization activity table ===
+ 1149.524 ms max=  69.918 n=  292 type=Stream wait sync   stage=train
+  912.715 ms max=  69.786 n=  115 type=Context sync       stage=target_send
+  883.378 ms max=  43.482 n= 2326 type=Stream wait sync   stage=target_send
+    1.453 ms max=   0.019 n=  615 type=Event sync         stage=prepare
+    1.081 ms max=   0.007 n=  561 type=Event sync         stage=other
+    0.933 ms max=   0.023 n=  462 type=Event sync         stage=train
+    0.186 ms max=   0.009 n=   62 type=Stream wait sync   stage=prepare
+    0.017 ms max=   0.017 n=    1 type=Context sync       stage=unknown
+    0.017 ms max=   0.010 n=    2 type=Stream wait sync   stage=collect
+    0.014 ms max=   0.012 n=    2 type=Stream wait sync   stage=draft_other
+
+=== memcpy by kind and stage ===
+ 1293.311 ms max= 140.334 n=   62 MB=   1527.6 kind=Device-to-Host   stage=prepare      thr=draft
+  291.161 ms max=   2.990 n= 3411 MB=  15285.5 kind=Host-to-Device   stage=target_send  thr=main
+  164.011 ms max=  82.348 n=    2 MB=   1244.7 kind=Host-to-Device   stage=collect      thr=draft
+   56.117 ms max=   0.375 n=12678 MB=  61643.2 kind=Device-to-Device stage=target_send  thr=main
+   10.250 ms max=   1.549 n=   71 MB=    126.0 kind=Host-to-Device   stage=train        thr=draft
+    1.136 ms max=   0.380 n=    3 MB=   1867.0 kind=Device-to-Device stage=collect      thr=draft
+    0.804 ms max=   0.011 n=  221 MB=      0.0 kind=Device-to-Host   stage=train        thr=draft
+    0.294 ms max=   0.049 n=  140 MB=      0.5 kind=Device-to-Device stage=train        thr=draft
+top D2H memcpy calls:
+   140.334 ms at 6493.303 stage=prepare      thr=draft  bytes=155582464
+   138.814 ms at 6296.129 stage=prepare      thr=draft  bytes=155582464
+    74.819 ms at 6188.729 stage=prepare      thr=draft  bytes=83886080
+    48.228 ms at 4872.298 stage=prepare      thr=draft  bytes=50331648
+    43.849 ms at 5991.929 stage=prepare      thr=draft  bytes=50331648
+    43.842 ms at 6060.560 stage=prepare      thr=draft  bytes=50331648
+    43.606 ms at 4941.836 stage=prepare      thr=draft  bytes=50331648
+    43.560 ms at 5156.709 stage=prepare      thr=draft  bytes=50331648
+    43.470 ms at 5435.914 stage=prepare      thr=draft  bytes=50331648
+    43.470 ms at 5840.237 stage=prepare      thr=draft  bytes=50331648
+    43.435 ms at 5006.330 stage=prepare      thr=draft  bytes=50331648
+    43.426 ms at 5284.328 stage=prepare      thr=draft  bytes=50331648
+    43.293 ms at 5499.967 stage=prepare      thr=draft  bytes=50331648
+    43.280 ms at 5712.987 stage=prepare      thr=draft  bytes=50331648
+    43.266 ms at 6124.786 stage=prepare      thr=draft  bytes=50331648
+D2H during train: n=221 total=0.804 ms bytes=0.0 MB
+
+=== long host API calls (>10ms) overlapping calls on other threads (>1ms) ===
+long calls: 157, overlapping cross-thread pairs: 70
+  overlap  141.502 ms | prepare      cudaMemcpyAsync_v3020 141.624ms @6493.273 | target_send  cudaEventCreateWithFlags_v3020 141.530ms @6493.395
+  overlap  134.708 ms | prepare      cudaMemcpyAsync_v3020 140.125ms @6296.116 | target_send  cudaEventCreateWithFlags_v3020 134.732ms @6301.533
+  overlap   81.730 ms | collect      cudaMemcpyAsync_v3020 95.680ms @2404.931 | target_send  cudaMalloc_v3020 84.073ms @2418.880
+  overlap   68.426 ms | target_send  cudaDeviceSynchronize_v3020 69.789ms @4368.596 | train        cudaStreamSynchronize_v3020 69.401ms @4369.959
+  overlap   61.652 ms | prepare      cudaMemcpyAsync_v3020 76.683ms @6188.714 | target_send  cudaEventCreateWithFlags_v3020 61.669ms @6203.744
+  overlap   46.019 ms | train        cudaStreamSynchronize_v3020 47.673ms @4465.390 | target_send  cudaDeviceSynchronize_v3020 46.019ms @4467.042
+  overlap   45.765 ms | train        cudaStreamSynchronize_v3020 46.589ms @3650.099 | target_send  cudaDeviceSynchronize_v3020 46.441ms @3650.923
+  overlap   45.571 ms | prepare      cudaMemcpyAsync_v3020 45.675ms @6060.544 | target_send  cudaEventCreateWithFlags_v3020 45.586ms @6060.649
+  overlap   45.386 ms | prepare      cudaMemcpyAsync_v3020 45.484ms @4941.820 | target_send  cudaEventCreateWithFlags_v3020 45.396ms @4941.918
+  overlap   45.187 ms | prepare      cudaMemcpyAsync_v3020 45.293ms @5840.222 | target_send  cudaEventCreateWithFlags_v3020 45.210ms @5840.328
+  overlap   45.136 ms | prepare      cudaMemcpyAsync_v3020 45.405ms @5156.692 | target_send  cudaEventCreateWithFlags_v3020 45.153ms @5156.961
+  overlap   45.127 ms | train        cudaStreamSynchronize_v3020 46.181ms @4301.250 | target_send  cudaDeviceSynchronize_v3020 45.127ms @4302.299
+  overlap   44.984 ms | prepare      cudaMemcpyAsync_v3020 45.096ms @6124.769 | target_send  cudaEventDestroy_v3020 45.004ms @6124.882
+  overlap   44.856 ms | prepare      cudaMemcpyAsync_v3020 45.112ms @5499.947 | target_send  cudaEventCreateWithFlags_v3020 44.877ms @5500.202
+  overlap   44.842 ms | prepare      cudaMemcpyAsync_v3020 45.276ms @5006.310 | target_send  cudaEventCreateWithFlags_v3020 44.855ms @5006.744
+  overlap   44.732 ms | prepare      cudaMemcpyAsync_v3020 50.053ms @4872.282 | target_send  cudaEventCreateWithFlags_v3020 44.742ms @4877.603
+  overlap   44.355 ms | prepare      cudaMemcpyAsync_v3020 44.883ms @5563.596 | target_send  cudaEventDestroy_v3020 44.376ms @5564.124
+  overlap   44.315 ms | train        cudaStreamSynchronize_v3020 47.505ms @3976.732 | target_send  cudaDeviceSynchronize_v3020 45.000ms @3979.922
+  overlap   43.346 ms | prepare      cudaMemcpyAsync_v3020 44.933ms @5776.809 | target_send  cudaEventCreateWithFlags_v3020 43.361ms @5778.396
+  overlap   42.895 ms | target_send  cudaMalloc_v3020 42.897ms @2964.380 | train        cudaLaunchKernel_v7000 42.906ms @2964.381
+
+=== draft train kernel timeline (stream 92, train window) ===
+stream92 kernels in train window: 4960; loss_forward=30 loss_backward=20
+  2944.555 dur=  2.057 loss_forward_kernel
+  2946.615 dur=  2.054 loss_forward_kernel
+  2948.674 dur=  0.978 loss_forward_kernel
+  3013.205 dur=  1.030 loss_backward_kernel
+  3014.236 dur=  0.719 loss_backward_kernel
+  3342.246 dur=  2.057 loss_forward_kernel
+  3344.304 dur=  2.057 loss_forward_kernel
+  3346.366 dur=  0.978 loss_forward_kernel
+  3353.379 dur=  1.081 loss_backward_kernel
+  3354.461 dur=  0.721 loss_backward_kernel
+  3522.425 dur=  2.060 loss_forward_kernel
+  3524.487 dur=  2.056 loss_forward_kernel
+  3526.549 dur=  0.977 loss_forward_kernel
+  3535.124 dur=  1.037 loss_backward_kernel
+  3536.163 dur=  0.717 loss_backward_kernel
+  3689.437 dur=  2.059 loss_forward_kernel
+  3691.497 dur=  2.057 loss_forward_kernel
+  3693.560 dur=  0.978 loss_forward_kernel
+  3700.226 dur=  1.069 loss_backward_kernel
+  3701.296 dur=  0.785 loss_backward_kernel
+  3850.906 dur=  2.059 loss_forward_kernel
+  3852.967 dur=  2.057 loss_forward_kernel
+  3855.030 dur=  0.978 loss_forward_kernel
+  3864.162 dur=  1.183 loss_backward_kernel
+  3865.346 dur=  0.744 loss_backward_kernel
+  4016.981 dur=  2.058 loss_forward_kernel
+  4019.041 dur=  2.055 loss_forward_kernel
+  4021.101 dur=  0.979 loss_forward_kernel
+  4027.096 dur=  1.105 loss_backward_kernel
+  4028.204 dur=  0.722 loss_backward_kernel
+  4180.910 dur=  2.059 loss_forward_kernel
+  4182.972 dur=  2.056 loss_forward_kernel
+  4185.034 dur=  0.978 loss_forward_kernel
+  4190.447 dur=  1.044 loss_backward_kernel
+  4191.492 dur=  0.719 loss_backward_kernel
+  4340.172 dur=  2.057 loss_forward_kernel
+  4342.231 dur=  2.055 loss_forward_kernel
+  4344.292 dur=  0.978 loss_forward_kernel
+  4351.904 dur=  1.036 loss_backward_kernel
+  4352.941 dur=  0.715 loss_backward_kernel
+  4505.806 dur=  2.057 loss_forward_kernel
+  4507.865 dur=  2.057 loss_forward_kernel
+  4509.929 dur=  0.979 loss_forward_kernel
+  4515.894 dur=  1.124 loss_backward_kernel
+  4517.019 dur=  0.722 loss_backward_kernel
+  4665.537 dur=  2.058 loss_forward_kernel
+  4667.597 dur=  2.062 loss_forward_kernel
+  4669.663 dur=  0.979 loss_forward_kernel
+  4678.645 dur=  1.189 loss_backward_kernel
+  4679.835 dur=  0.715 loss_backward_kernel
+per-step aggregate (using loss_forward starts as boundaries):
+  step 0: host_seg=  2.060 ms kernels=   1 busy=  2.057 gemm= 0.000 attn= 0.000 loss= 2.057 optim= 0.000 other= 0.000 idle_gaps= 0.000
+  step 1: host_seg=  2.060 ms kernels=   2 busy=  2.056 gemm= 0.000 attn= 0.000 loss= 2.054 optim= 0.000 other= 0.002 idle_gaps= 0.003
+  step 2: host_seg=393.571 ms kernels= 493 busy=141.043 gemm=99.714 attn=18.834 loss= 2.727 optim=10.102 other= 9.556 idle_gaps=252.526
+  step 3: host_seg=  2.059 ms kernels=   1 busy=  2.057 gemm= 0.000 attn= 0.000 loss= 2.057 optim= 0.000 other= 0.000 idle_gaps= 0.000
+  step 4: host_seg=  2.062 ms kernels=   2 busy=  2.059 gemm= 0.000 attn= 0.000 loss= 2.057 optim= 0.000 other= 0.002 idle_gaps= 0.002
+  step 5: host_seg=176.059 ms kernels= 493 busy=141.692 gemm=100.539 attn=18.759 loss= 2.780 optim= 9.628 other= 9.820 idle_gaps=34.365
+  step 6: host_seg=  2.063 ms kernels=   1 busy=  2.060 gemm= 0.000 attn= 0.000 loss= 2.060 optim= 0.000 other= 0.000 idle_gaps= 0.000
+  step 7: host_seg=  2.062 ms kernels=   2 busy=  2.058 gemm= 0.000 attn= 0.000 loss= 2.056 optim= 0.000 other= 0.002 idle_gaps= 0.003
+  step 8: host_seg=162.888 ms kernels= 493 busy=141.130 gemm=100.343 attn=18.697 loss= 2.731 optim= 9.442 other= 9.733 idle_gaps=21.755
+  step 9: host_seg=  2.060 ms kernels=   1 busy=  2.059 gemm= 0.000 attn= 0.000 loss= 2.059 optim= 0.000 other= 0.000 idle_gaps= 0.000
+  step 10: host_seg=  2.062 ms kernels=   2 busy=  2.059 gemm= 0.000 attn= 0.000 loss= 2.057 optim= 0.000 other= 0.002 idle_gaps= 0.002
+  step 11: host_seg=157.346 ms kernels= 493 busy=140.326 gemm=99.331 attn=18.752 loss= 2.832 optim= 9.831 other= 9.470 idle_gaps=17.019
+  step 12: host_seg=  2.061 ms kernels=   1 busy=  2.059 gemm= 0.000 attn= 0.000 loss= 2.059 optim= 0.000 other= 0.000 idle_gaps= 0.000
+  step 13: host_seg=  2.063 ms kernels=   2 busy=  2.059 gemm= 0.000 attn= 0.000 loss= 2.057 optim= 0.000 other= 0.002 idle_gaps= 0.003
+  step 14: host_seg=161.951 ms kernels= 493 busy=140.429 gemm=99.501 attn=18.679 loss= 2.905 optim= 9.457 other= 9.617 idle_gaps=21.520
+  step 15: host_seg=  2.060 ms kernels=   1 busy=  2.058 gemm= 0.000 attn= 0.000 loss= 2.058 optim= 0.000 other= 0.000 idle_gaps= 0.000
+  step 16: host_seg=  2.060 ms kernels=   2 busy=  2.057 gemm= 0.000 attn= 0.000 loss= 2.055 optim= 0.000 other= 0.002 idle_gaps= 0.002
+  step 17: host_seg=159.810 ms kernels= 493 busy=142.325 gemm=101.425 attn=18.871 loss= 2.807 optim= 9.418 other= 9.689 idle_gaps=17.484
+  step 18: host_seg=  2.061 ms kernels=   1 busy=  2.059 gemm= 0.000 attn= 0.000 loss= 2.059 optim= 0.000 other= 0.000 idle_gaps= 0.000
+  step 19: host_seg=  2.062 ms kernels=   2 busy=  2.058 gemm= 0.000 attn= 0.000 loss= 2.056 optim= 0.000 other= 0.002 idle_gaps= 0.003
+  step 20: host_seg=155.139 ms kernels= 493 busy=141.183 gemm=100.233 attn=18.760 loss= 2.741 optim= 9.793 other= 9.552 idle_gaps=13.953
+  step 21: host_seg=  2.059 ms kernels=   1 busy=  2.057 gemm= 0.000 attn= 0.000 loss= 2.057 optim= 0.000 other= 0.000 idle_gaps= 0.000
+  step 22: host_seg=  2.060 ms kernels=   2 busy=  2.058 gemm= 0.000 attn= 0.000 loss= 2.055 optim= 0.000 other= 0.002 idle_gaps= 0.002
+  step 23: host_seg=161.514 ms kernels= 493 busy=143.426 gemm=102.340 attn=18.740 loss= 2.729 optim= 9.620 other= 9.838 idle_gaps=18.087
+  step 24: host_seg=  2.059 ms kernels=   1 busy=  2.057 gemm= 0.000 attn= 0.000 loss= 2.057 optim= 0.000 other= 0.000 idle_gaps= 0.000
+  step 25: host_seg=  2.063 ms kernels=   2 busy=  2.060 gemm= 0.000 attn= 0.000 loss= 2.057 optim= 0.000 other= 0.002 idle_gaps= 0.003
+  step 26: host_seg=155.608 ms kernels= 493 busy=140.431 gemm=99.327 attn=18.770 loss= 2.825 optim= 9.830 other= 9.579 idle_gaps=15.175
+  step 27: host_seg=  2.060 ms kernels=   1 busy=  2.058 gemm= 0.000 attn= 0.000 loss= 2.058 optim= 0.000 other= 0.000 idle_gaps= 0.000
+  step 28: host_seg=  2.067 ms kernels=   2 busy=  2.064 gemm= 0.000 attn= 0.000 loss= 2.062 optim= 0.000 other= 0.002 idle_gaps= 0.002
+  step 29: host_seg=110.486 ms kernels= 310 busy= 94.878 gemm=59.519 attn=16.970 loss= 2.883 optim= 9.439 other= 5.834 idle_gaps=15.302
+
+=== streams summary ===
+stream   60: n=  440 first=2848.998 last=7438.399 cats={'nccl_broadcast': 440}
+stream   64: n=  903 first=2848.366 last=7508.328 cats={'cat_copy': 846, 'nccl_broadcast': 57}
+stream   68: n=   98 first=3237.483 last=7484.802 cats={'nccl_allgather': 98}
+stream   92: n= 4960 first=2848.811 last=4779.843 cats={'cat_copy': 490, 'other': 2540, 'gemm': 1450, 'attention': 150, 'loss': 50, 'optim_clip': 280}
+wrote /workspace/work/e2e_focus/perf_overlap_nsys_20261231/analysis/timeline_target.svg
+wrote /workspace/work/e2e_focus/perf_overlap_nsys_20261231/analysis/timeline_target_train_zoom.svg
